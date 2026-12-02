@@ -1,0 +1,55 @@
+metadata_version: 2.0.0
+title: Hugging Face model loader
+summary: "Support for inference of Hugging Face models on the marketplace."
+description: |-
+  The [Hugging Face Hub](https://huggingface.co/models) is the largest public
+  repository of pre-trained AI models.
+
+  This module integrates models from the Hub into the **AI4EOSC** Marketplace
+  dashboard. One generic container serves the model chosen at deployment time,
+  in the same way as the AI4Life loader does for the BioImage Model Zoo.
+
+  **Supported models**
+  Models of the `transformers` library for these tasks: image classification,
+  object detection, image segmentation, text classification, token
+  classification, fill-mask, zero-shot classification, feature extraction,
+  automatic speech recognition and audio classification.
+
+  A model must also be public, ship `safetensors` weights, need no custom code
+  from its repository, have a permissive licence and be below a size limit.
+
+  **Key Features**
+  - Model Discovery: list the most used models of the Hub that meet the criteria.
+  - Metadata: task, licence, exact revision and size of the served model.
+  - Seamless Deployment: one-click deployment of a model to AI4EOSC compute resources.
+  - Uniform API: the prediction form adapts to the task of the model.
+
+  **References**:
+  - Hugging Face Hub: https://huggingface.co/models
+  - Transformers pipelines: https://huggingface.co/docs/transformers/main_classes/pipelines
+dates:
+  created: '2026-11-10'
+  updated: '2026-11-10'
+links:
+  ai4_template: ai4-template-adv/2.0.1
+  source_code: https://github.com/ai4os/ai4os-hf-loader
+  docker_image: ai4oshub/ai4os-hf-loader
+tags:
+  - deep learning
+  - hugging face
+  - transformers
+  - model loader
+tasks:
+  - Computer Vision
+  - Natural Language Processing
+  - Classification
+  - Other
+categories:
+  - AI4 inference
+  - AI4 tools
+libraries:
+  - PyTorch
+data-type:
+  - Image
+  - Text
+  - Audio

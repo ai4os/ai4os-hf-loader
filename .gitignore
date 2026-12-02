@@ -1,0 +1,11 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.tox/
+htmlcov/
+bandit/
+flake8.log
+.coverage
+hf-cache/
+.venv/
+rejected.json

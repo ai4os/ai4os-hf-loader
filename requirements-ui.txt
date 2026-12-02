@@ -1,0 +1,3 @@
+# Web UI on port 80 (hfloader/ui.py); the DEEPaaS API works without it
+gradio>=4,<6
+requests

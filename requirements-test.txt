@@ -1,0 +1,6 @@
+pytest
+pytest-xdist
+pytest-cov
+pytest-mock
+flake8
+bandit

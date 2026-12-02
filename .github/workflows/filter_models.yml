@@ -1,0 +1,65 @@
+name: Filter Hugging Face models
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 0 * * 0"  # Runs every Sunday at midnight UTC
+
+permissions:
+  contents: write
+
+jobs:
+  filter_models:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout Repository
+      uses: actions/checkout@v4
+
+    - name: Set up Python
+      uses: actions/setup-python@v5
+      with:
+        python-version: 3.11
+
+    - name: Install Dependencies
+      # The filter only reads metadata from the Hub: no torch, no deepaas
+      run: |
+        python -m pip install --upgrade pip
+        pip install "huggingface_hub>=0.26"
+
+    - name: Run Filter Script
+      env:
+        # Optional read-only token: higher Hub rate limits
+        HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        # Space-separated collection slugs, set in Settings > Secrets and
+        # variables > Actions > Variables, e.g. "fluid-ai/use-case-models-0123abcd"
+        HF_COLLECTIONS: ${{ vars.HF_COLLECTIONS }}
+      run: |
+        if [ -n "$HF_COLLECTIONS" ]; then
+          # Curated: only the models of the collections, unchanged ones not re-checked
+          args=""
+          for slug in $HF_COLLECTIONS; do
+            args="$args --collection $slug"
+          done
+          python -m hfloader.filter_models $args \
+            --output models/filtered_models.json \
+            --rejected models/rejected.json
+        else
+          # No collection yet: the 25 most downloaded eligible models per task
+          python -m hfloader.filter_models --per-task 25 \
+            --output models/filtered_models.json \
+            --rejected models/rejected.json
+        fi
+
+    - name: Commit Changes
+      run: |
+        git config user.name 'github-actions[bot]'
+        git config user.email 'github-actions[bot]@users.noreply.github.com'
+        git add -f models/filtered_models.json models/rejected.json
+        git commit -m "Update filtered_models.json" || echo "No changes to commit"
+
+    - name: Push changes
+      uses: ad-m/github-push-action@master
+      with:
+        github_token: ${{ secrets.MY_RELEASE_PLEASE_TOKEN }}
+        branch: ${{ github.ref_name }}

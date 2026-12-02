@@ -1,0 +1,18 @@
+# DEEPaaS framework requirements (same versions as the ai4life loader)
+deepaas~=2.1.0
+webargs~=5.5.2
+flaat~=1.1.1
+marshmallow==3.19.0
+
+# Module requirements
+# torch and torchvision come with the base Docker image
+transformers>=4.46
+huggingface_hub>=0.26
+safetensors
+numpy
+pillow
+
+# Needed by part of the models
+timm            # vision models with timm backbones (e.g. DETR)
+sentencepiece   # tokenizers of many multilingual models
+protobuf
