@@ -1,0 +1,18 @@
+version: "3.6"
+
+services:
+  testing:
+    container_name: "${BUILD_TAG}"
+    hostname: "${BUILD_TAG}"
+    working_dir: /srv/app
+    build:
+      # Build from the repository checkout (not a git clone), so the private
+      # repository and the branch under test are what gets tested
+      context: .
+      dockerfile: .sqa/dockerfile
+      args:
+        CACHEBUST: ${BUILD_NUMBER:-1}
+    volumes:
+      - type: bind
+        source: ./
+        target: /srv/app

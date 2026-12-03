@@ -1,0 +1,12 @@
+# Keep local files out of the Docker build context and the image
+.git
+.github
+.venv
+*.egg-info
+__pycache__
+.pytest_cache
+.tox
+htmlcov
+bandit
+.coverage
+hf-cache

@@ -1,0 +1,17 @@
+# Docker image for CI testing of the Hugging Face loader (no GPU on the CI server)
+# Same base as the main Dockerfile (Python 3.11, torch 2.7.1). The code itself is
+# bind-mounted at /srv/app and installed by .sqa/config.yml before each check.
+FROM pytorch/pytorch:2.7.1-cuda12.6-cudnn9-runtime
+
+ARG CACHEBUST=1
+
+# gcc: needed by the deepaas installation in PyTorch images
+# ffmpeg: decodes audio for the audio tasks
+RUN apt-get update && apt-get install -y --no-install-recommends gcc ffmpeg \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /srv/app
+COPY requirements.txt requirements-test.txt ./
+RUN pip3 install --no-cache-dir -r requirements.txt -r requirements-test.txt
+
+CMD ["sleep", "infinity"]

@@ -1,0 +1,36 @@
+# .sqa/config.yml - jenkins-pipeline-library configuration file
+# Each criterion first installs the checked-out code (bind-mounted at /srv/app,
+# see docker-compose.yml): the tests import `api` and read the package metadata.
+sqa_criteria:
+  qc_style:
+    repos:
+      hfloader:
+        container: testing
+        commands:
+        - pip install --no-cache-dir --no-deps -e .
+        - flake8 --statistics --tee --output-file=./flake8.log --format=pylint hfloader api tests
+
+  qc_coverage:
+    repos:
+      hfloader:
+        container: testing
+        commands:
+        - pip install --no-cache-dir --no-deps -e .
+        - pytest --cov=api --cov=hfloader --cov-report=html:./htmlcov --cov-report=term-missing tests
+
+  qc_security:
+    repos:
+      hfloader:
+        container: testing
+        commands:
+        - pip install --no-cache-dir --no-deps -e .
+        - mkdir -p ./bandit
+        - bandit -r hfloader api -x tests -f html -o ./bandit/index.html
+
+environment:
+  GIT_COMMITTER_NAME: "Fahimeh Alibabaei"
+  GIT_COMMITTER_EMAIL: "khadijeh.alibabaei@kit.edu"
+  JPL_DOCKERFORCEBUILD: "True"
+  LANG: C.UTF-8
+
+timeout: 3600
