@@ -27,8 +27,8 @@ Every answer names the exact model version that produced it:
   "revision": "<40-character commit SHA>",
   "task": "token-classification",
   "predictions": [
-    {"entity_group": "PER", "score": 0.99, "word": "Fahimeh Alibabaei", "start": 0, "end": 17},
-    {"entity_group": "ORG", "score": 0.99, "word": "Karlsruhe Institute of Technology", "start": 31, "end": 64}
+    {"entity_group": "PER", "score": 0.99, "word": "Ada Lovelace", "start": 0, "end": 12},
+    {"entity_group": "ORG", "score": 0.99, "word": "Karlsruhe Institute of Technology", "start": 26, "end": 59}
   ]
 }
 ```
