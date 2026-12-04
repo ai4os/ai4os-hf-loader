@@ -123,19 +123,6 @@ out, with the reasons, so the use cases can see why.
 Set `HF_TOKEN` (a read-only token) for higher Hub rate limits; the script also
 waits and retries when the Hub answers "too many requests".
 
-## Platform integration
-
-The loader becomes a dashboard tool through two other repositories:
-
-| Repository | What it holds |
-|---|---|
-| [`ai4os/ai4-papi`](https://github.com/ai4os/ai4-papi) | `etc/tools/ai4os-hf-loader/` (form `user.yaml`, Nomad job `nomad.hcl`); in `ai4papi/utils.py`, `hf_catalog()` reads the catalogue and `check_hf_model()` checks a custom model; the deployment branch in `ai4papi/routers/v1/deployments/tools.py` |
-| [`ai4os/tools-catalog`](https://github.com/ai4os/tools-catalog) | this repository as a submodule, which lists the tool in the dashboard; the card's text comes from `ai4-metadata.yml` here |
-
-The platform API's check of a custom model is lighter than the container's: it
-checks public, task, `transformers`, safetensors and no custom code, but not the
-licence, size or security scans. Those are checked when the container starts, and a
-model that fails them stops with the reason in its log.
 
 ## Run it yourself
 
