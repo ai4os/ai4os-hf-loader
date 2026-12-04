@@ -155,8 +155,6 @@ docker run --rm -p 5000:5000 -p 8080:80 -e MODEL_NAME=dslim/bert-base-NER \
 To run a model exactly as the platform would, also set `MODEL_REVISION` (the
 commit SHA) and `HF_TASK`.
 
-**On a Mac**, port 5000 is often taken by AirPlay Receiver: use
-`--listen-port 5001` and `HFLOADER_API_URL=http://127.0.0.1:5001/v2/models/hfloader`
 for the UI. The Docker image is a Linux/CUDA image and runs slowly under emulation
 on Apple Silicon.
 
