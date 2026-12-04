@@ -1,5 +1,7 @@
 # Dockerfile may have following Arguments:
 # tag - tag for the Base image
+# branch - user repository branch to clone, i.e. test (default: main)
+#
 # To build the image:
 # $ docker build -t <dockerhub_user>/<dockerhub_repo> --build-arg arg=value .
 # or using default args:
@@ -15,6 +17,9 @@ FROM pytorch/pytorch:${tag}
 LABEL maintainer='Fahimeh Alibabaei'
 LABEL version='0.0.1'
 # Support for inference of Hugging Face models on the marketplace.
+
+# What user branch to clone [!]
+ARG branch=main
 
 # Install Ubuntu packages
 # - gcc is needed in Pytorch images because deepaas installation might break otherwise (see docs)
@@ -57,14 +62,11 @@ ENV HF_HOME=/srv/hf-cache
 # Never send usage telemetry to the Hub
 ENV HF_HUB_DISABLE_TELEMETRY=1
 
-# Install user app from the build context (the repository checkout), so the
-# image contains exactly the code being built and the repository may be
-# private. Dependencies first: this layer is reused while they do not change.
-WORKDIR /srv/ai4os-hf-loader
-COPY requirements.txt requirements-ui.txt ./
-RUN pip3 install --no-cache-dir -r requirements.txt -r requirements-ui.txt
-COPY . .
-RUN pip3 install --no-cache-dir --no-deps -e . && \
+# Install user app from GitHub (the Jenkinsfile passes the branch being built)
+RUN git clone -b $branch --depth 1 https://github.com/ai4os/ai4os-hf-loader.git && \
+    cd ai4os-hf-loader && \
+    pip3 install --no-cache-dir -e . && \
+    pip3 install --no-cache-dir -r requirements-ui.txt && \
     chmod +x entrypoint.sh
 
 # Open ports: web UI (80), DEEPaaS (5000), Monitoring (6006), Jupyter (8888)

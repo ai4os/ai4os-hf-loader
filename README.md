@@ -143,11 +143,11 @@ pip install -r requirements-ui.txt
 HFLOADER_UI_PORT=8080 python -m hfloader.ui        # once deepaas-run is up
 ```
 
-With Docker (the image is built from your checkout, so it works with a private
-repository):
+With Docker (the image installs the code from GitHub, from the branch given by
+`--build-arg branch=...`, `main` by default; push your changes before building):
 
 ```bash
-docker build --platform linux/amd64 -t ai4os-hf-loader:local .
+docker build --platform linux/amd64 --build-arg branch=main -t ai4os-hf-loader:local .
 docker run --rm -p 5000:5000 -p 8080:80 -e MODEL_NAME=dslim/bert-base-NER \
     -v ~/hf_cache:/srv/hf-cache ai4os-hf-loader:local
 ```
@@ -213,8 +213,8 @@ real models: before a release, deploy at least one model per input type
 **CI/CD.** `Jenkinsfile` (shared with the AI4Life loader) runs the checks in
 `.sqa/config.yml` (flake8, pytest with coverage, bandit) in a test container
 built from the checkout, then, for `main`, `dev`, `release/*` and tags, builds
-`Dockerfile` and pushes the image named after this repository (`latest` from
-`main`). `JenkinsConstants.groovy` sets the base image for the upstream
+`Dockerfile` for that branch (it clones the branch from GitHub) and pushes the
+image named after this repository (`latest` from `main`). `JenkinsConstants.groovy` sets the base image for the upstream
 AI4OS-Hub pipeline.
 
 ## Status and next steps
