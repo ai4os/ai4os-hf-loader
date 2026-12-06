@@ -1,0 +1,4556 @@
+{
+  "timm/tf_efficientnetv2_s.in21k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/efficientnetv2_rw_s.ra2_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/resnet18.a1_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/resnet50.a1_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "BVRA/MegaDescriptor-T-224": [
+    "library 'wildlife-datasets' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "BVRA/MegaDescriptor-B-224": [
+    "library 'wildlife-datasets' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "timm/efficientnetv2_rw_m.agc_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "amunchet/rorshark-vit-base": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "Freepik/nsfw_image_detector": [
+    "the Hub's security scan flagged model_v1.pt"
+  ],
+  "timm/efficientvit_l2.r288_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "BVRA/MegaDescriptor-L-384": [
+    "library 'wildlife-datasets' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "timm/edgenext_small.usi_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "Marqo/nsfw-image-detection-384": [
+    "library 'timm' is not allowed"
+  ],
+  "AdamCodd/vit-base-nsfw-detector": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "timm/efficientnet_b0.ra_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/resnet34.a1_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/wide_resnet50_2.racm_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/convnext_tiny.in12k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/resnet18.a3_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "BVRA/MegaDescriptor-S-224": [
+    "library 'wildlife-datasets' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "microsoft/swinv2-tiny-patch4-window16-256": [
+    "the repository has no safetensors weights"
+  ],
+  "shalev396/calorie-lens": [
+    "library 'None' is not allowed"
+  ],
+  "BVRA/MegaDescriptor-T-CNN-288": [
+    "library 'wildlife-datasets' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "timm/mobilenetv4_conv_small.e2400_r224_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/vit_small_patch16_224.augreg_in21k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/vit_base_patch8_224.augreg2_in21k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "nateraw/vit-age-classifier": [
+    "the model declares no licence"
+  ],
+  "timm/convnext_base.fb_in22k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/regnety_032.ra_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/vit_base_patch16_224.augreg2_in21k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/vit_tiny_patch16_224.augreg_in21k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/vit_base_patch16_384.augreg_in21k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/repvgg_a0.rvgg_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "giacomoarienti/nsfw-classifier": [
+    "licence 'cc-by-nc-nd-4.0' is not allowed"
+  ],
+  "chriamue/bird-species-classifier": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "timm/deit_small_patch16_224.fb_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/tf_efficientnetv2_s.in21k": [
+    "library 'timm' is not allowed"
+  ],
+  "ISxOdin/vit-base-oxford-iiit-pets": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "timm/convnext_tiny.fb_in22k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/mobilenetv3_small_100.lamb_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "BVRA/MegaDescriptor-DINOv2-518": [
+    "library 'wildlife-datasets' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "BVRA/MegaDescriptor-L-224": [
+    "library 'wildlife-datasets' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "timm/convnextv2_large.fcmae_ft_in22k_in1k_384": [
+    "library 'timm' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "timm/convnextv2_tiny.fcmae_ft_in1k": [
+    "library 'timm' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "timm/resnet50.fb_swsl_ig1b_ft_in1k": [
+    "library 'timm' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "timm/swin_tiny_patch4_window7_224.ms_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "google/mobilenet_v2_1.0_224": [
+    "licence 'other' is not allowed"
+  ],
+  "rizvandwiki/gender-classification-2": [
+    "the model declares no licence"
+  ],
+  "timm/beitv2_base_patch16_224.in1k_ft_in22k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/deit_tiny_patch16_224.fb_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "rizvandwiki/gender-classification": [
+    "the model declares no licence"
+  ],
+  "timm/densenet201.tv_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "nvidia/mit-b0": [
+    "licence 'other' is not allowed"
+  ],
+  "Anzhc/Race-Classification-FairFace-YOLOv8": [
+    "library 'ultralytics' is not allowed",
+    "licence 'agpl-3.0' is not allowed"
+  ],
+  "timm/mobilenetv3_large_100.ra_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "docling-project/DocumentFigureClassifier-v2.5": [
+    "library 'None' is not allowed"
+  ],
+  "timm/test_resnet.r160_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/convnext_small.fb_in22k_ft_in1k_384": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/tf_mobilenetv3_large_minimal_100.in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/swin_base_patch4_window7_224.ms_in22k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "facebook/deit-tiny-patch16-224": [
+    "the repository has no safetensors weights"
+  ],
+  "timm/caformer_s36.sail_in22k_ft_in1k_384": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/convnextv2_tiny.fcmae_ft_in22k_in1k": [
+    "library 'timm' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "timm/efficientnet_b3.ra2_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/inception_v4.tf_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/convnext_small.fb_in22k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/twins_svt_large.in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/swinv2_cr_tiny_ns_224.sw_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/eva_large_patch14_196.in22k_ft_in22k_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/vit_base_patch16_224.augreg_in21k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/vit_base_patch16_224.augreg_in21k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/resnest14d.gluon_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/fastvit_t8.apple_in1k": [
+    "library 'timm' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "umm-maybe/AI-image-detector": [
+    "the repository has no safetensors weights"
+  ],
+  "optimum-intel-internal-testing/tiny-random-vit": [
+    "the model declares no licence"
+  ],
+  "smp-hub/resnet34.imagenet": [
+    "library 'segmentation-models-pytorch' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "timm/inception_resnet_v2.tf_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/repvit_m1.dist_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "BVRA/MegaDescriptor-CLIP-336": [
+    "library 'wildlife-datasets' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "timm/convnext_pico.d1_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/vit_tiny_r_s16_p8_224.augreg_in21k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/vit_large_patch16_224.augreg_in21k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/deit_base_patch16_224.fb_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/convnext_tiny.fb_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "nvidia/mit-b2": [
+    "licence 'other' is not allowed"
+  ],
+  "timm/tf_mobilenetv3_small_minimal_100.in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/resnet18.tv_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/densenet121.ra_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/mobilenetv2_100.ra_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "smp-hub/efficientnet-b3.imagenet": [
+    "library 'segmentation-models-pytorch' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "timm/convnextv2_pico.fcmae_ft_in1k": [
+    "library 'timm' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "timm/convnext_large_mlp.clip_laion2b_soup_ft_in12k_in1k_384": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/eva02_large_patch14_448.mim_m38m_ft_in22k_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "microsoft/dit-base-finetuned-rvlcdip": [
+    "the repository has no safetensors weights"
+  ],
+  "google/vit-large-patch16-384": [
+    "the repository has no safetensors weights"
+  ],
+  "timm/swinv2_tiny_window16_256.ms_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/convnext_base.clip_laion2b_augreg_ft_in12k_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "smp-hub/resnet18.imagenet": [
+    "library 'segmentation-models-pytorch' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "timm/mobilevit_s.cvnets_in1k": [
+    "library 'timm' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "timm/convnextv2_base.fcmae_ft_in22k_in1k": [
+    "library 'timm' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "timm/tf_efficientnet_b0.ns_jft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/vit_small_patch16_384.augreg_in21k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "dima806/facial_emotions_image_detection": [
+    "the Hub's security scan flagged checkpoint-1180/rng_state.pth, checkpoint-8260/training_args.bin, checkpoint-8260/rng_state.pth, checkpoint-5388/rng_state.pth, checkpoint-5388/training_args.bin, checkpoint-3148/rng_state.pth, checkpoint-3148/training_args.bin, checkpoint-15740/rng_state.pth, checkpoint-15740/training_args.bin, checkpoint-1180/training_args.bin"
+  ],
+  "timm/convnext_small.in12k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/convnextv2_nano.fcmae_ft_in22k_in1k": [
+    "library 'timm' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "timm/convnext_tiny.fb_in22k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/convnext_base.fb_in22k_ft_in1k_384": [
+    "library 'timm' is not allowed"
+  ],
+  "dima806/closed_eyes_image_detection": [
+    "the Hub's security scan flagged checkpoint-2148/rng_state.pth, checkpoint-2148/training_args.bin, checkpoint-1209/rng_state.pth, checkpoint-1209/training_args.bin"
+  ],
+  "timm/hrnet_w18.ms_aug_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/rexnet_150.nav_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/mobilenetv3_small_050.lamb_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/convnext_atto.d2_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/convnext_nano.in12k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/pvt_v2_b2.in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/resnet34d.ra2_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/tf_efficientnet_lite0.in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/swin_base_patch4_window12_384.ms_in22k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "cvmil/dinov2-base_rice-leaf-disease-augmented_fft": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "dima806/man_woman_face_image_detection": [
+    "the Hub's security scan flagged checkpoint-28722/rng_state.pth, checkpoint-7956/rng_state.pth, checkpoint-1326/rng_state.pth, checkpoint-9945/training_args.bin, checkpoint-7956/training_args.bin, checkpoint-9945/rng_state.pth, checkpoint-33509/training_args.bin, checkpoint-33509/rng_state.pth, checkpoint-1326/training_args.bin, checkpoint-28722/training_args.bin"
+  ],
+  "timm/mobilenetv4_conv_medium.e500_r256_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "litert-community/Silent-Face-Anti-Spoofing-LiteRT": [
+    "library 'litert' is not allowed"
+  ],
+  "dima806/fairface_age_image_detection": [
+    "the Hub's security scan flagged checkpoint-32/rng_state.pth, checkpoint-32/training_args.bin, checkpoint-9376/training_args.bin, checkpoint-8752/rng_state.pth, checkpoint-8752/training_args.bin"
+  ],
+  "timm/eva02_base_patch14_448.mim_in22k_ft_in22k_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "smp-hub/resnet50.imagenet": [
+    "library 'segmentation-models-pytorch' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "timm/resnet34.tv_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/vit_small_patch16_224.augreg_in21k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/convnextv2_base.fcmae_ft_in22k_in1k_384": [
+    "library 'timm' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "timm/efficientnet_b4.ra2_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/swin_small_patch4_window7_224.ms_in22k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/efficientnet_b2.ra_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "facebook/convnext-tiny-224": [
+    "the repository has no safetensors weights"
+  ],
+  "timm/convnextv2_large.fcmae_ft_in22k_in1k": [
+    "library 'timm' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "abhilash88/age-gender-prediction": [
+    "library 'pytorch' is not allowed"
+  ],
+  "timm/regnety_002.pycls_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/vit_large_patch16_224.augreg_in21k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/levit_256.fb_dist_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/resnext50_32x4d.a1h_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "microsoft/swinv2-base-patch4-window12to16-192to256-22kto1k-ft": [
+    "the repository has no safetensors weights"
+  ],
+  "timm/mixer_b16_224.goog_in21k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/resnet50d.ra2_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/tf_efficientnetv2_m.in21k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/convnext_small.fb_in22k": [
+    "library 'timm' is not allowed"
+  ],
+  "apple/mobilevit-small": [
+    "licence 'other' is not allowed"
+  ],
+  "peft-internal-testing/tiny-random-ResNetForImageClassification": [
+    "the model declares no licence"
+  ],
+  "timm/densenet161.tv_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/resnet50.tv_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/tf_efficientnet_b3.ns_jft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/mobilenetv3_small_075.lamb_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/densenet121.tv_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/seresnext50_32x4d.racm_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/convnextv2_atto.fcmae_ft_in1k": [
+    "library 'timm' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "timm/vgg16.tv_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/swin_tiny_patch4_window7_224.ms_in22k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/mixer_l16_224.goog_in21k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/hrnet_w32.ms_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/inception_v3.tv_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/tf_efficientnet_b1.ns_jft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/swinv2_base_window12to16_192to256.ms_in22k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "Qdrant/clip-ViT-B-32-vision": [
+    "the repository has no safetensors weights"
+  ],
+  "timm/vit_base_r50_s16_384.orig_in21k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/swinv2_base_window12_192.ms_in22k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/tf_efficientnetv2_b0.in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/resnet50_gn.a1h_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/wide_resnet50_2.tv_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/ghostnet_100.in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/convnext_tiny.fb_in22k_ft_in1k_384": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/visformer_small.in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/swinv2_tiny_window8_256.ms_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/convnext_large.fb_in22k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/eva02_large_patch14_448.mim_in22k_ft_in22k_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "BVRA/vit_base_patch16_224.ft_df20m_224": [
+    "library 'DanishFungi' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "anonauthors/stanford_cars-ConvNeXt-base": [
+    "the model declares no licence"
+  ],
+  "timm/swin_large_patch4_window12_384.ms_in22k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/tiny_vit_5m_224.dist_in22k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/hgnetv2_b2.ssld_stage1_in22k_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/tf_efficientnet_lite1.in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/vit_tiny_patch16_224.augreg_in21k": [
+    "library 'timm' is not allowed"
+  ],
+  "joshuandwilliams/AutoCDAScorer_Models": [
+    "library 'keras' is not allowed"
+  ],
+  "timm/dm_nfnet_f0.dm_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/mobilenetv4_conv_medium.e500_r224_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "facebook/deit-base-patch16-224": [
+    "the repository has no safetensors weights"
+  ],
+  "timm/tf_efficientnet_b4.ns_jft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/tf_efficientnetv2_l.in21k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/convnext_femto.d1_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/deit_base_distilled_patch16_224.fb_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "lerobot/resnet10": [
+    "library 'pytorch' is not allowed",
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "pixai-labs/pixai-tagger-v1.0": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "timm/beit_base_patch16_224.in22k_ft_in22k_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/convnext_base.fb_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/vit_base_patch16_224.augreg_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/maxvit_tiny_tf_224.in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/swinv2_small_window16_256.ms_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "facebook/convnext-base-224-22k": [
+    "the repository has no safetensors weights"
+  ],
+  "timm/convnext_base.clip_laion2b_augreg_ft_in12k_in1k_384": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/coatnet_nano_rw_224.sw_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/pvt_v2_b0.in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/regnety_008.pycls_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/repvgg_a2.rvgg_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "apple/mobilevit-xx-small": [
+    "licence 'other' is not allowed"
+  ],
+  "timm/vit_small_patch16_224.augreg_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/repvit_m0_9.dist_300e_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/fastvit_t8.apple_dist_in1k": [
+    "library 'timm' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "timm/inception_v3.tf_adv_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/nfnet_l0.ra2_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "microsoft/beit-base-patch16-224-pt22k-ft22k": [
+    "the repository has no safetensors weights"
+  ],
+  "nvidia/mit-b5": [
+    "licence 'other' is not allowed"
+  ],
+  "timm/resnet18d.ra2_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/caformer_b36.sail_in22k_ft_in1k_384": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/hgnetv2_b4.ssld_stage1_in22k_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "google/efficientnet-b7": [
+    "the repository has no safetensors weights"
+  ],
+  "timm/efficientnet_b1.ra4_e3600_r240_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/tf_efficientnet_b5.ns_jft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "Ateeqq/ai-vs-human-image-detector": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "timm/hrnet_w48.ms_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/cait_m48_448.fb_dist_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/resnet50.ram_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/resnet101.a1h_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/resnet50.tv2_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/deit3_base_patch16_224.fb_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "facebook/deit-small-patch16-224": [
+    "the repository has no safetensors weights"
+  ],
+  "timm/mobilenetv4_conv_small_050.e3000_r224_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/maxvit_large_tf_384.in21k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/convnext_large.fb_in22k_ft_in1k_384": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/swin_large_patch4_window7_224.ms_in22k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/caformer_m36.sail_in22k_ft_in1k_384": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/mobilenetv4_conv_medium.e250_r384_in12k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/convnext_base.fb_in22k": [
+    "library 'timm' is not allowed"
+  ],
+  "optimum-intel-internal-testing/mobilenet_v1_0.75_192": [
+    "licence 'other' is not allowed"
+  ],
+  "timm/mobilenetv4_conv_medium.e250_r384_in12k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "NTQAI/pedestrian_gender_recognition": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "fxmarty/resnet-tiny-beans": [
+    "the repository has no safetensors weights",
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "prithivMLmods/Gender-Classifier-Mini": [
+    "the Hub's security scan flagged checkpoint-157/rng_state.pth, checkpoint-314/rng_state.pth, checkpoint-157/training_args.bin"
+  ],
+  "timm/tf_efficientnet_b2.ns_jft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/mobilevitv2_050.cvnets_in1k": [
+    "library 'timm' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "software-mansion/EfficientNetV2-S-ExecuTorch": [
+    "library 'executorch' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "nvidia/mit-b3": [
+    "licence 'other' is not allowed"
+  ],
+  "timm/repvit_m0_9.dist_450e_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/swin_base_patch4_window7_224.ms_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/swinv2_base_window12to24_192to384.ms_in22k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/coatnet_0_rw_224.sw_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/repvit_m1_5.dist_450e_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "smp-hub/mobilenet_v2.imagenet": [
+    "library 'segmentation-models-pytorch' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "timm/vit_large_patch16_384.augreg_in21k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/resnet18.fb_swsl_ig1b_ft_in1k": [
+    "library 'timm' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "timm/resnetv2_50.a1h_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/efficientnet_lite0.ra_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "microsoft/swinv2-base-patch4-window12-192-22k": [
+    "the repository has no safetensors weights"
+  ],
+  "timm/naflexvit_base_patch16_gap.e300_s576_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/convnextv2_tiny.fcmae_ft_in22k_in1k_384": [
+    "library 'timm' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "prithivMLmods/Face-Mask-Detection": [
+    "the Hub's security scan flagged checkpoint-738/rng_state.pth, checkpoint-369/rng_state.pth, checkpoint-369/training_args.bin"
+  ],
+  "timm/vgg19.tv_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "google/vit-large-patch32-384": [
+    "the repository has no safetensors weights"
+  ],
+  "timm/efficientnet_b5.sw_in12k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/resnet10t.c3_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/hgnetv2_b1.ssld_stage1_in22k_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/tinynet_a.in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/mobilevit_xxs.cvnets_in1k": [
+    "library 'timm' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "nvidia/mit-b1": [
+    "licence 'other' is not allowed"
+  ],
+  "DBD-research-group/ConvNeXT-Base-BirdSet-XCL": [
+    "the model declares no licence"
+  ],
+  "microsoft/swinv2-tiny-patch4-window8-256": [
+    "the repository has no safetensors weights"
+  ],
+  "Xenova/facial_emotions_image_detection": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "timm/convnext_small.fb_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/edgenext_xx_small.in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/efficientvit_l2.r384_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/tiny_vit_5m_224.dist_in22k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/eva02_large_patch14_clip_336.merged2b_ft_inat21": [
+    "library 'timm' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "timm/resnet101.a1_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/pnasnet5large.tf_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "Organika/sdxl-detector": [
+    "licence 'cc-by-nc-3.0' is not allowed"
+  ],
+  "timm/wide_resnet101_2.tv_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/efficientvit_b0.r224_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/poolformerv2_s12.sail_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/deit3_small_patch16_224.fb_in22k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "onnx-community/nsfw_image_detection-ONNX": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "timm/focalnet_tiny_srf.ms_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/efficientnetv2_rw_t.ra2_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "qcf568/DefakerOne2": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "abacusai/Smaug-AI-Image-Detector": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "timm/mobilenetv3_large_100.ra4_e3600_r224_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/fbnetc_100.rmsp_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "porntech/sex-position": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/caformer_s18.sail_in22k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/hgnetv2_b0.ssld_stage2_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/regnetx_002.pycls_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "litert-community/MediaPipe-GestureRecognizer": [
+    "library 'mediapipe' is not allowed"
+  ],
+  "timm/tf_efficientnetv2_s.in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/test_convnext.r160_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/ecaresnet50t.a1_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "prithivMLmods/siglip2-x256-explicit-content": [
+    "the Hub's security scan flagged checkpoint-828/rng_state.pth, checkpoint-1656/rng_state.pth, checkpoint-1656/training_args.bin, checkpoint-2484/rng_state.pth"
+  ],
+  "roychowdhuryresearch/HFO-artifact": [
+    "library 'None' is not allowed"
+  ],
+  "roychowdhuryresearch/HFO-spkHFO": [
+    "library 'None' is not allowed"
+  ],
+  "timm/hgnetv2_b2.ssld_stage2_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "mradermacher/VIGOR-flash-GGUF": [
+    "the repository has no safetensors weights"
+  ],
+  "smp-hub/mit_b3.imagenet": [
+    "library 'segmentation-models-pytorch' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "timm/vit_base_patch32_224.augreg_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/mobilenetv1_100.ra4_e3600_r224_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/efficientnet_b1.ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/mobilenetv2_050.lamb_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/nextvit_small.bd_ssld_6m_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/volo_d1_224.sail_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "google/vit-large-patch16-224": [
+    "the repository has no safetensors weights"
+  ],
+  "timm/tf_efficientnetv2_b2.in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "roychowdhuryresearch/HFO-eHFO": [
+    "library 'None' is not allowed"
+  ],
+  "sharmajai901/UL_base_classification": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "timm/eva02_small_patch14_336.mim_in22k_ft_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "nvidia/MambaVision-T-1K": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'other' is not allowed"
+  ],
+  "timm/ghostnetv2_100.in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/swinv2_base_window8_256.ms_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/cait_s24_224.fb_dist_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "timm/deit3_small_patch16_224.fb_in1k": [
+    "library 'timm' is not allowed"
+  ],
+  "Ultralytics/YOLOv8": [
+    "library 'ultralytics' is not allowed",
+    "licence 'agpl-3.0' is not allowed"
+  ],
+  "morsetechlab/yolov11-license-plate-detection": [
+    "library 'ultralytics' is not allowed",
+    "licence 'agpl-3.0' is not allowed"
+  ],
+  "Anzhc/Anzhcs_YOLOs": [
+    "library 'ultralytics' is not allowed",
+    "licence 'agpl-3.0' is not allowed"
+  ],
+  "esapzoi/litter-detection-yolov8": [
+    "library 'ultralytics' is not allowed"
+  ],
+  "Ultralytics/YOLO11": [
+    "library 'ultralytics' is not allowed",
+    "licence 'agpl-3.0' is not allowed"
+  ],
+  "p4ulbr4dl3y/eskd-yolo26": [
+    "library 'ultralytics' is not allowed",
+    "licence 'agpl-3.0' is not allowed"
+  ],
+  "Ultralytics/YOLO26": [
+    "library 'ultralytics' is not allowed",
+    "licence 'agpl-3.0' is not allowed"
+  ],
+  "Xenova/yolos-tiny": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "Xenova/detr-resnet-50": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "Fuyucchi/yolov8_animeface": [
+    "library 'ultralytics' is not allowed",
+    "licence 'agpl-3.0' is not allowed"
+  ],
+  "LibreYOLO/LibreYOLO9t": [
+    "library 'libreyolo' is not allowed"
+  ],
+  "jameslahm/yoloe": [
+    "library 'ultralytics' is not allowed",
+    "licence 'agpl-3.0' is not allowed"
+  ],
+  "Enos-123/traffic-accident-detection-yolo11x": [
+    "library 'ultralytics' is not allowed"
+  ],
+  "allenai/WildDet3D": [
+    "library 'wilddet3d' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "iitolstykh/YOLO-Face-Person-Detector": [
+    "library 'ultralytics' is not allowed",
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'agpl-3.0' is not allowed"
+  ],
+  "Piero2411/YOLOV8s-Barcode-Detection": [
+    "library 'ultralytics' is not allowed",
+    "licence 'agpl-3.0' is not allowed"
+  ],
+  "killuminati1/construction-ppe-yolov8": [
+    "library 'ultralytics' is not allowed"
+  ],
+  "keremberke/yolov5m-license-plate": [
+    "library 'yolov5' is not allowed"
+  ],
+  "rabahdev/fire-smoke-yolov8n": [
+    "library 'ultralytics' is not allowed",
+    "licence 'agpl-3.0' is not allowed"
+  ],
+  "litert-community/MediaPipe-ObjectDetector-EfficientDet-Lite0": [
+    "library 'litert' is not allowed"
+  ],
+  "lag25/libreyolo9p2-s-thieves-gun-knife-mask": [
+    "library 'libreyolo' is not allowed"
+  ],
+  "litert-community/MediaPipe-FaceDetector-BlazeFace-Short-Range": [
+    "library 'litert' is not allowed"
+  ],
+  "mudler/locate-anything.cpp-gguf": [
+    "library 'gguf' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "mradermacher/WeVisOne-VL-4B-GGUF": [
+    "the repository has no safetensors weights"
+  ],
+  "ZhengPeng7/BiRefNet": [
+    "library 'birefnet' is not allowed",
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "mattmdjaga/segformer_b2_clothes": [
+    "licence 'other' is not allowed"
+  ],
+  "facebook/mask2former-swin-large-ade-semantic": [
+    "licence 'other' is not allowed"
+  ],
+  "briaai/RMBG-2.0": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'other' is not allowed"
+  ],
+  "nvidia/segformer-b2-finetuned-ade-512-512": [
+    "licence 'other' is not allowed"
+  ],
+  "nvidia/segformer-b0-finetuned-ade-512-512": [
+    "licence 'other' is not allowed"
+  ],
+  "shi-labs/oneformer_cityscapes_swin_large": [
+    "the repository has no safetensors weights"
+  ],
+  "briaai/RMBG-1.4": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'other' is not allowed"
+  ],
+  "facebook/mask2former-swin-tiny-coco-instance": [
+    "licence 'other' is not allowed"
+  ],
+  "facebook/mask2former-swin-large-mapillary-vistas-panoptic": [
+    "licence 'other' is not allowed"
+  ],
+  "PramaLLC/BEN2": [
+    "library 'ben2' is not allowed"
+  ],
+  "jonathandinu/face-parsing": [
+    "the model declares no licence"
+  ],
+  "nvidia/segformer-b3-finetuned-ade-512-512": [
+    "licence 'other' is not allowed"
+  ],
+  "Xenova/segformer-b0-finetuned-ade-512-512": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "briaai/RMBG-3.0-Comfy": [
+    "library 'diffusion-single-file' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "Xenova/modnet": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "nvidia/segformer-b5-finetuned-ade-640-640": [
+    "licence 'other' is not allowed"
+  ],
+  "shi-labs/oneformer_ade20k_swin_large": [
+    "the repository has no safetensors weights"
+  ],
+  "facebook/mask2former-swin-large-mapillary-vistas-semantic": [
+    "licence 'other' is not allowed"
+  ],
+  "ZhengPeng7/BiRefNet-portrait": [
+    "library 'birefnet' is not allowed",
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "ZhengPeng7/BiRefNet_HR": [
+    "library 'birefnet' is not allowed",
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "onnx-community/ormbg-ONNX": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "fashn-ai/fashn-human-parser": [
+    "licence 'other' is not allowed"
+  ],
+  "ZhengPeng7/BiRefNet_HR-matting": [
+    "library 'birefnet' is not allowed",
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "shi-labs/oneformer_coco_swin_large": [
+    "the repository has no safetensors weights"
+  ],
+  "ZhengPeng7/BiRefNet-matting": [
+    "library 'birefnet' is not allowed",
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "ZhengPeng7/BiRefNet_lite": [
+    "library 'birefnet' is not allowed",
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "studioludens/birefnet-lite-512": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "MykolaL/DelineateAnything": [
+    "library 'ultralytics' is not allowed",
+    "licence 'agpl-3.0' is not allowed"
+  ],
+  "facebook/mask2former-swin-small-coco-instance": [
+    "licence 'other' is not allowed"
+  ],
+  "onnx-community/BiRefNet_lite-ONNX": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "nvidia/segformer-b4-finetuned-ade-512-512": [
+    "licence 'other' is not allowed"
+  ],
+  "nvidia/segformer-b5-finetuned-cityscapes-1024-1024": [
+    "licence 'other' is not allowed"
+  ],
+  "finloop/yolov8s-seg-solar-panels": [
+    "library 'ultralytics' is not allowed"
+  ],
+  "Xenova/segformer-b2-finetuned-ade-512-512": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "nvidia/segformer-b1-finetuned-ade-512-512": [
+    "licence 'other' is not allowed"
+  ],
+  "PaddlePaddle/PP-DocLayoutV3": [
+    "library 'PaddleOCR' is not allowed"
+  ],
+  "nvidia/segformer-b2-finetuned-cityscapes-1024-1024": [
+    "licence 'other' is not allowed"
+  ],
+  "facebook/mask2former-swin-large-coco-instance": [
+    "licence 'other' is not allowed"
+  ],
+  "shi-labs/oneformer_ade20k_swin_tiny": [
+    "the repository has no safetensors weights"
+  ],
+  "nvidia/segformer-b0-finetuned-cityscapes-1024-1024": [
+    "licence 'other' is not allowed"
+  ],
+  "openmmlab/upernet-convnext-small": [
+    "the repository has no safetensors weights"
+  ],
+  "facebook/mask2former-swin-base-ade-semantic": [
+    "licence 'other' is not allowed"
+  ],
+  "ZhengPeng7/BiRefNet_dynamic": [
+    "library 'birefnet' is not allowed",
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "facebook/mask2former-swin-large-coco-panoptic": [
+    "licence 'other' is not allowed"
+  ],
+  "facebook/sapiens2-seg-0.4b": [
+    "library 'sapiens2' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "facebook/mask2former-swin-base-coco-panoptic": [
+    "licence 'other' is not allowed"
+  ],
+  "egeorcun/lucida": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "facebook/mask2former-swin-tiny-coco-panoptic": [
+    "licence 'other' is not allowed"
+  ],
+  "Xenova/segformer_b2_clothes": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "facebook/mask2former-swin-large-cityscapes-semantic": [
+    "licence 'other' is not allowed"
+  ],
+  "blackbeedrones/sae-2026-hang-all-yolo26n-seg-v2-960": [
+    "library 'ultralytics' is not allowed"
+  ],
+  "facebook/mask2former-swin-small-ade-semantic": [
+    "licence 'other' is not allowed"
+  ],
+  "ZhengPeng7/BiRefNet-DIS5K": [
+    "library 'birefnet' is not allowed",
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "facebook/maskformer-swin-tiny-coco": [
+    "licence 'other' is not allowed"
+  ],
+  "facebook/sapiens2-seg-1b": [
+    "library 'sapiens2' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "mayocream/koharu-layout-highres": [
+    "library 'rfdetr' is not allowed"
+  ],
+  "Xenova/segformer_b0_clothes": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "facebook/mask2former-swin-tiny-ade-semantic": [
+    "licence 'other' is not allowed"
+  ],
+  "VictorButoi/flexray": [
+    "library 'flexray' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "facebook/sapiens2-matting-1b": [
+    "library 'sapiens2' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "onnx-community/BEN2-ONNX": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "onnx-community/mediapipe_selfie_segmentation_landscape": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "sayeed99/segformer-b3-fashion": [
+    "licence 'other' is not allowed"
+  ],
+  "facebook/detr-resnet-50-panoptic": [
+    "the repository has no safetensors weights"
+  ],
+  "ShadowB/Manga109-panel-balloon-text-yolov26-segmentation": [
+    "library 'ultralytics' is not allowed"
+  ],
+  "nvidia/segformer-b0-finetuned-cityscapes-512-1024": [
+    "licence 'other' is not allowed"
+  ],
+  "facebook/mask2former-swin-tiny-cityscapes-semantic": [
+    "licence 'other' is not allowed"
+  ],
+  "facebook/sapiens2-seg-5b": [
+    "library 'sapiens2' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "facebook/sapiens-seg-0.3b-torchscript": [
+    "library 'sapiens' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "1038lab/RMBG-3.0": [
+    "library 'diffusers' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "facebook/mask2former-swin-tiny-cityscapes-instance": [
+    "licence 'other' is not allowed"
+  ],
+  "BritishWerewolf/U-2-Netp": [
+    "the repository has no safetensors weights"
+  ],
+  "facebook/mask2former-swin-small-coco-panoptic": [
+    "licence 'other' is not allowed"
+  ],
+  "facebook/mask2former-swin-large-ade-panoptic": [
+    "licence 'other' is not allowed"
+  ],
+  "facebook/sapiens-seg-1b-torchscript": [
+    "library 'sapiens' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "Xenova/detr-resnet-50-panoptic": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "litert-community/MediaPipe-ImageSegmenter-Selfie-Multiclass": [
+    "library 'litert' is not allowed"
+  ],
+  "cyberagent/layerd-birefnet": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "Eyened/vascx": [
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "facebook/mask2former-swin-tiny-cityscapes-panoptic": [
+    "licence 'other' is not allowed"
+  ],
+  "suzukimain/AnimeSeg": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "software-mansion/YOLO26-seg-ExecuTorch": [
+    "library 'executorch' is not allowed",
+    "licence 'agpl-3.0' is not allowed"
+  ],
+  "litert-community/MediaPipe-ImageSegmenter-DeepLab-V3": [
+    "library 'litert' is not allowed"
+  ],
+  "camenduru/RMBG-2.0": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'other' is not allowed"
+  ],
+  "onnx-community/BiRefNet-ONNX": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "litert-community/MediaPipe-ImageSegmenter-Selfie-Square": [
+    "library 'litert' is not allowed"
+  ],
+  "chendelong/DirectSAM-1800px-0424": [
+    "the model declares no licence"
+  ],
+  "JaumeLab/TissueQC": [
+    "library 'segmentation-models-pytorch' is not allowed"
+  ],
+  "Intel/dpt-large-ade": [
+    "the repository has no safetensors weights"
+  ],
+  "openmmlab/upernet-convnext-large": [
+    "the repository has no safetensors weights"
+  ],
+  "michaelyuanqwq/roboengine-sam": [
+    "library 'None' is not allowed"
+  ],
+  "bwittmann/vesselFM": [
+    "licence 'other' is not allowed"
+  ],
+  "Acly/BiRefNet-GGUF": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "nvidia/segformer-b1-finetuned-cityscapes-1024-1024": [
+    "licence 'other' is not allowed"
+  ],
+  "AlfredQin/sonobase": [
+    "library 'sam2' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "shi-labs/oneformer_ade20k_dinat_large": [
+    "the repository has no safetensors weights"
+  ],
+  "facebook/maskformer-swin-base-coco": [
+    "licence 'other' is not allowed"
+  ],
+  "xrds/isnet-general-onnx-int8": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "cocktailpeanut/rm": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'other' is not allowed"
+  ],
+  "facebook/maskformer-swin-base-ade": [
+    "licence 'other' is not allowed"
+  ],
+  "Xenova/face-parsing": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "ZhengPeng7/BiRefNet_lite-matting": [
+    "library 'birefnet' is not allowed",
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "nvidia/segformer-b4-finetuned-cityscapes-1024-1024": [
+    "licence 'other' is not allowed"
+  ],
+  "ZhengPeng7/BiRefNet_dynamic-matting": [
+    "library 'birefnet' is not allowed",
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "onnx-community/ISNet-ONNX": [
+    "library 'transformers.js' is not allowed",
+    "licence 'agpl-3.0' is not allowed"
+  ],
+  "mudasir13cs/floorcad-yolov8n-seg": [
+    "library 'ultralytics' is not allowed",
+    "licence 'agpl-3.0' is not allowed"
+  ],
+  "facebook/mask2former-swin-large-cityscapes-panoptic": [
+    "licence 'other' is not allowed"
+  ],
+  "facebook/mask2former-swin-base-coco-instance": [
+    "licence 'other' is not allowed"
+  ],
+  "jiabins0303/birefnet-lite-1024-webgpu": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "subhashhhhhh/lumen-cutout": [
+    "library 'litert' is not allowed"
+  ],
+  "tue-mps/videomt-dinov2-small-ytvis2019": [
+    "the model declares no licence"
+  ],
+  "huyvux3005/manga109-segmentation-bubble": [
+    "library 'ultralytics' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "BVRA/TurtleDetector": [
+    "library 'ultralytics' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "matei-dorian/segformer-b5-finetuned-human-parsing": [
+    "licence 'other' is not allowed"
+  ],
+  "facebook/sapiens2-seg-0.8b": [
+    "library 'sapiens2' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "facebook/mask2former-swin-small-cityscapes-semantic": [
+    "licence 'other' is not allowed"
+  ],
+  "Applied-Artificial-Intelligence-Eurecat/TerraMind-v1-Tiny-TiM-Sen1Floods11": [
+    "library 'terratorch' is not allowed"
+  ],
+  "Ko033/isnet-general-use-onnx": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "Xenova/clipseg-rd64-refined": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "giswqs/whu-building-unetplusplus-efficientnet-b4": [
+    "library 'segmentation-models-pytorch' is not allowed"
+  ],
+  "qualcomm/Segment-Anything-Model": [
+    "library 'pytorch' is not allowed"
+  ],
+  "onnx-community/mediapipe_selfie_segmentation": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "commaai/comma10k-segnet": [
+    "library 'segmentation-models-pytorch' is not allowed"
+  ],
+  "openmmlab/upernet-swin-tiny": [
+    "the repository has no safetensors weights"
+  ],
+  "Xenova/segformer-b5-finetuned-ade-640-640": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "facebook/maskformer-swin-tiny-ade": [
+    "licence 'other' is not allowed"
+  ],
+  "software-mansion/FCN-ExecuTorch": [
+    "library 'executorch' is not allowed"
+  ],
+  "PramaLLC/BEN3": [
+    "library 'pytorch' is not allowed"
+  ],
+  "faisal-shohag/fashn-human-parser-onnx": [
+    "library 'transformers.js' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "smp-hub/dpt-large-ade20k": [
+    "library 'segmentation-models-pytorch' is not allowed"
+  ],
+  "YoussefMoNader/ink-8um-v8in": [
+    "library 'pytorch' is not allowed"
+  ],
+  "mayocream/speech-bubble-segmentation": [
+    "library 'candle' is not allowed",
+    "licence 'gpl-3.0' is not allowed"
+  ],
+  "apple/deeplabv3-mobilevit-xx-small": [
+    "licence 'other' is not allowed"
+  ],
+  "litert-community/MediaPipe-ImageSegmenter-Hair": [
+    "library 'litert' is not allowed"
+  ],
+  "nvidia/segformer-b3-finetuned-cityscapes-1024-1024": [
+    "licence 'other' is not allowed"
+  ],
+  "VBoussot/TotalSegmentator-KonfAI": [
+    "library 'konfai' is not allowed"
+  ],
+  "nxp/deeplabv3-ade20k-imx": [
+    "library 'litert' is not allowed"
+  ],
+  "apple/coreml-detr-semantic-segmentation": [
+    "library 'coreml' is not allowed"
+  ],
+  "Xenova/segformer-b2-finetuned-cityscapes-1024-1024": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "AbrahamPJ/rmbg-3.0-q4_0-gguf": [
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "software-mansion/FastSAM-ExecuTorch": [
+    "library 'executorch' is not allowed",
+    "licence 'agpl-3.0' is not allowed"
+  ],
+  "Xpitfire/segformer-finetuned-segments-cmp-facade": [
+    "the repository has no safetensors weights",
+    "the Hub's security scan flagged training_args.bin, rng_state.pth"
+  ],
+  "MaticFuc/anomalyvfm_radio": [
+    "library 'None' is not allowed",
+    "the model declares no licence"
+  ],
+  "BritishWerewolf/IS-Net": [
+    "the repository has no safetensors weights"
+  ],
+  "ZhengPeng7/BiRefNet_512x512": [
+    "library 'birefnet' is not allowed",
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "onnx-community/BiRefNet-portrait-ONNX": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "software-mansion/MediaPipe-Selfie-Segmentation-ExecuTorch": [
+    "library 'executorch' is not allowed"
+  ],
+  "briaai/RMBG-3.0": [
+    "library 'diffusers' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "nvidia/segformer-b0-finetuned-cityscapes-768-768": [
+    "licence 'other' is not allowed"
+  ],
+  "litert-community/MediaPipe-ImageSegmenter-Selfie-Landscape": [
+    "library 'litert' is not allowed"
+  ],
+  "Xenova/segformer-b1-finetuned-ade-512-512": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "gabTriv/FoundYou": [
+    "library 'pytorch' is not allowed"
+  ],
+  "shanexf/car-panel-yolo11s-seg-scratch": [
+    "library 'ultralytics' is not allowed"
+  ],
+  "shozebDev/birefnet-lite-512-onnx": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "ZhengPeng7/BiRefNet_lite-2K": [
+    "library 'birefnet' is not allowed",
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "facebook/mask2former-swin-base-IN21k-cityscapes-semantic": [
+    "licence 'other' is not allowed"
+  ],
+  "mudler/rfdetr-cpp-seg-nano": [
+    "library 'rfdetr.cpp' is not allowed"
+  ],
+  "software-mansion/DeepLabV3-ExecuTorch": [
+    "library 'executorch' is not allowed"
+  ],
+  "wonfy/BiRefNet_lite-ONNX-webgpu": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "ZhengPeng7/BiRefNet-HRSOD": [
+    "library 'birefnet' is not allowed",
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "microsoft/beit-base-finetuned-ade-640-640": [
+    "the repository has no safetensors weights"
+  ],
+  "refiners/sam.vit_h": [
+    "library 'refiners' is not allowed"
+  ],
+  "pirocheto/schp-atr-18": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "thedemons/mirayu-models": [
+    "library 'onnx' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "litert-community/CLIPSeg-rd64-LiteRT": [
+    "library 'litert' is not allowed"
+  ],
+  "Decizez/yolov-corrosion-detection": [
+    "library 'ultralytics' is not allowed"
+  ],
+  "joelseytre/toonout": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "mudler/rfdetr-cpp-seg-2xlarge": [
+    "library 'rfdetr.cpp' is not allowed"
+  ],
+  "swedishtech/RAQEEB-CCTV": [
+    "library 'ultralytics' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "mudler/rfdetr-cpp-seg-xlarge": [
+    "library 'rfdetr.cpp' is not allowed"
+  ],
+  "BAAI/bge-reranker-v2-m3": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "Arunavaonly/Bangla-twoclass-Sentiment-Analyzer": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "ProsusAI/finbert": [
+    "licence 'cc-by-nc-sa-4.0' is not allowed"
+  ],
+  "cardiffnlp/twitter-roberta-base-sentiment-latest": [
+    "the repository has no safetensors weights"
+  ],
+  "BAAI/bge-reranker-base": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "lxyuan/distilbert-base-multilingual-cased-sentiments-student": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "livekit/turn-detector": [
+    "licence 'other' is not allowed"
+  ],
+  "Qwen/Qwen2.5-Math-PRM-7B": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'other' is not allowed"
+  ],
+  "Xenova/ms-marco-MiniLM-L-6-v2": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "ncbi/MedCPT-Cross-Encoder": [
+    "licence 'other' is not allowed"
+  ],
+  "MilaNLProc/xlm-emo-t": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "pysentimiento/robertuito-sentiment-analysis": [
+    "library 'pysentimiento' is not allowed"
+  ],
+  "cis-lmu/glotlid": [
+    "library 'fasttext' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "yiyanghkust/finbert-tone": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "protectai/deberta-v3-base-prompt-injection-v2": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "j-hartmann/emotion-english-distilroberta-base": [
+    "the repository has no safetensors weights",
+    "the model declares no licence",
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "abhishek085/spark-s1-4b-v6-GGUF": [
+    "library 'gguf' is not allowed"
+  ],
+  "facebook/fasttext-language-identification": [
+    "library 'fasttext' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "E-MIMIC/inclusively-classification": [
+    "licence 'cc-by-nc-sa-4.0' is not allowed"
+  ],
+  "oliverguhr/german-sentiment-bert": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "cardiffnlp/twitter-xlm-roberta-base-sentiment": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "finiteautomata/bertweet-base-sentiment-analysis": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "ptouch/phishing-distilbert-cyber207": [
+    "the model declares no licence",
+    "the Hub's security scan flagged log_reg_model.joblib, tfidf_vectorizer.joblib"
+  ],
+  "cointegrated/rubert-tiny-sentiment-balanced": [
+    "the model declares no licence"
+  ],
+  "cardiffnlp/twitter-roberta-base-sentiment": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "GuardrailsAI/prompt-saturation-attack-detector": [
+    "the model declares no licence",
+    "the Hub's security scan flagged prompt_saturation_v3_1_final.pth"
+  ],
+  "martin-ha/toxic-comment-model": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "ahmedrachid/FinancialBERT-Sentiment-Analysis": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "BAAI/bge-reranker-v2-minicpm-layerwise": [
+    "library 'sentence-transformers' is not allowed",
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "circulus/koelectra-polite-v1": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "BAAI/bge-reranker-v2.5-gemma2-lightweight": [
+    "library 'sentence-transformers' is not allowed",
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'gemma' is not allowed"
+  ],
+  "cardiffnlp/twitter-xlm-roberta-base-sentiment-multilingual": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "crypter70/IndoBERT-Sentiment-Analysis": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "thoriqfy/indobert-emotion-classification": [
+    "the model declares no licence"
+  ],
+  "christian-phu/bert-finetuned-japanese-sentiment": [
+    "licence 'cc-by-sa-4.0' is not allowed"
+  ],
+  "hfmlsoc/ncii-guard-v02": [
+    "the model declares no licence"
+  ],
+  "iarfmoose/bert-base-cased-qa-evaluator": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "optimum-intel-internal-testing/tiny-random-distilbert": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "Seethal/sentiment_analysis_generic_dataset": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "meta-llama/Llama-Prompt-Guard-2-86M": [
+    "licence 'other' is not allowed"
+  ],
+  "CAMeL-Lab/bert-base-arabic-camelbert-mix-sentiment": [
+    "the repository has no safetensors weights"
+  ],
+  "routellm/bert_gpt4_augmented": [
+    "the model declares no licence",
+    "the Hub's security scan flagged rng_state.pth, training_args.bin"
+  ],
+  "zgpu-ai/zlm-v1-iab-classify-edge": [
+    "library 'onnx' is not allowed"
+  ],
+  "JungleLee/bert-toxic-comment-classification": [
+    "licence 'afl-3.0' is not allowed"
+  ],
+  "pysentimiento/bert-it-sentiment": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "agufsamudra/indo-sentiment-analysis": [
+    "library 'None' is not allowed"
+  ],
+  "vibhorag101/roberta-base-suicide-prediction-phr": [
+    "the repository has no safetensors weights",
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "trl-internal-testing/tiny-Qwen2ForSequenceClassification-2.5": [
+    "the model declares no licence"
+  ],
+  "j-hartmann/sentiment-roberta-large-english-3-classes": [
+    "the repository has no safetensors weights",
+    "the model declares no licence",
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "microsoft/deberta-large-mnli": [
+    "the repository has no safetensors weights"
+  ],
+  "mrm8488/bert-tiny-finetuned-sms-spam-detection": [
+    "the model declares no licence",
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "qandos0/SentimentArEng": [
+    "the model declares no licence",
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "vectara/hallucination_evaluation_model": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "michelleli99/emotion_text_classifier": [
+    "the repository has no safetensors weights",
+    "the model declares no licence",
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "zgpu-ai/zlm-v1-moderation-edge": [
+    "library 'onnx' is not allowed",
+    "licence 'openrail' is not allowed"
+  ],
+  "circulus/koelectra-sentiment-v1": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "circulus/koelectra-wellness-v1": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "nickmuchi/finbert-tone-finetuned-finance-topic-classification": [
+    "the model is gated (set HF_TOKEN to use it)",
+    "the repository has no safetensors weights",
+    "the model declares no licence",
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "mrm8488/distilroberta-finetuned-financial-news-sentiment-analysis": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "patrickquick/BERTicelli": [
+    "the repository has no safetensors weights"
+  ],
+  "microsoft/deberta-xlarge-mnli": [
+    "the repository has no safetensors weights"
+  ],
+  "AdamCodd/tinybert-emotion-balanced": [
+    "the repository has no safetensors weights"
+  ],
+  "Bencode92/tradepulse-finbert-sentiment": [
+    "library 'None' is not allowed",
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "zgpu-ai/zlm-v1-iab-domain-classifier-edge": [
+    "library 'onnx' is not allowed"
+  ],
+  "yiyanghkust/finbert-fls": [
+    "the repository has no safetensors weights",
+    "the model declares no licence",
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "microsoft/MiniLM-L12-H384-uncased": [
+    "the repository has no safetensors weights"
+  ],
+  "nikolamilosevic/SCIFACT_xlm_roberta_large": [
+    "licence 'agpl-3.0' is not allowed"
+  ],
+  "gpustack/bge-reranker-v2-m3-GGUF": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "michiyasunaga/BioLinkBERT-base": [
+    "the repository has no safetensors weights"
+  ],
+  "unitary/unbiased-toxic-roberta": [
+    "the repository has no safetensors weights"
+  ],
+  "microsoft/Multilingual-MiniLM-L12-H384": [
+    "the repository has no safetensors weights"
+  ],
+  "tals/albert-xlarge-vitaminc-mnli": [
+    "the model declares no licence"
+  ],
+  "autotrust/AutoTrust-Decider-Mini-9B": [
+    "the weights are 16.7 GB, the limit is 5 GB"
+  ],
+  "facebook/roberta-hate-speech-dynabench-r4-target": [
+    "the model declares no licence"
+  ],
+  "orbis-marianne/deberta-v3-sta-rel": [
+    "the model declares no licence"
+  ],
+  "orbis-marianne/deberta-v3-rel-class": [
+    "the model declares no licence"
+  ],
+  "orbis-marianne/deberta-v3-sta-class": [
+    "the model declares no licence"
+  ],
+  "tabularisai/multilingual-sentiment-analysis": [
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "autotrust/GEV-26B-Decide": [
+    "the weights are 48.1 GB, the limit is 5 GB"
+  ],
+  "madhurjindal/autonlp-Gibberish-Detector-492513457": [
+    "the Hub's security scan flagged sample_input.pkl"
+  ],
+  "jason9693/Qwen2.5-1.5B-apeach": [
+    "the model declares no licence",
+    "the weights are 5.8 GB, the limit is 5 GB"
+  ],
+  "finiteautomata/beto-sentiment-analysis": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "s-nlp/roberta_toxicity_classifier": [
+    "licence 'openrail++' is not allowed"
+  ],
+  "Wellcome/WellcomeBertMesh": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "Qwen/Qwen2.5-Math-RM-72B": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'other' is not allowed"
+  ],
+  "danielchalef/Qwen3-Reranker-4B-seq-cls-vllm-fixed": [
+    "library 'None' is not allowed",
+    "the weights are 15.0 GB, the limit is 5 GB"
+  ],
+  "avichr/heBERT_sentiment_analysis": [
+    "the repository has no safetensors weights",
+    "the model declares no licence",
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "autotrust/AutoTrust-Decider-Pro-Vision-27B-v1.1": [
+    "library 'vllm' is not allowed"
+  ],
+  "autotrust/AutoTrust-Decider-Pro-35B": [
+    "the repository has no safetensors weights"
+  ],
+  "autotrust/AutoTrust-Decider-Pro-35B-NVFP4": [
+    "the weights are 23.9 GB, the limit is 5 GB"
+  ],
+  "uer/roberta-base-finetuned-dianping-chinese": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "leolee99/PIGuard": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "snunlp/KR-FinBert-SC": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "wonrax/phobert-base-vietnamese-sentiment": [
+    "the repository has no safetensors weights"
+  ],
+  "autotrust/AutoTrust-Decider-Pro-27B": [
+    "the weights are 50.1 GB, the limit is 5 GB"
+  ],
+  "Elron/bleurt-tiny-512": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "onnx-community/bge-reranker-v2-m3-ONNX": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "autotrust/GEV-26B-Decide-NVFP4": [
+    "the weights are 17.5 GB, the limit is 5 GB"
+  ],
+  "cardiffnlp/twitter-roberta-base-irony": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "Hello-SimpleAI/chatgpt-detector-roberta": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "lytang/MiniCheck-Flan-T5-Large": [
+    "the repository has no safetensors weights"
+  ],
+  "bhadresh-savani/albert-base-v2-emotion": [
+    "the repository has no safetensors weights"
+  ],
+  "knowledgator/gliclass-modern-base-v3.0": [
+    "library 'None' is not allowed"
+  ],
+  "protectai/deberta-v3-base-prompt-injection": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "lucas-leme/FinBERT-PT-BR": [
+    "the repository has no safetensors weights"
+  ],
+  "desert-ant-labs/emo": [
+    "library 'litert' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "ggml-org/Kev-4B-GGUF": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "fakespot-ai/roberta-base-ai-text-detection-v1": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "trl-internal-testing/tiny-LlamaForSequenceClassification-3.2": [
+    "the model declares no licence"
+  ],
+  "internlm/internlm2-1_8b-reward": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'other' is not allowed"
+  ],
+  "ynie/roberta-large-snli_mnli_fever_anli_R1_R2_R3-nli": [
+    "the repository has no safetensors weights"
+  ],
+  "echarlaix/distilbert-base-uncased-finetuned-sst-2-english-openvino": [
+    "the repository has no safetensors weights"
+  ],
+  "TrustSafeAI/RADAR-Vicuna-7B": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "microsoft/deberta-base-mnli": [
+    "the repository has no safetensors weights"
+  ],
+  "peft-internal-testing/tiny-random-RobertaForSequenceClassification": [
+    "the model declares no licence"
+  ],
+  "siebert/sentiment-roberta-large-english": [
+    "the repository has no safetensors weights",
+    "the model declares no licence",
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "meta-llama/Prompt-Guard-86M": [
+    "licence 'llama3.1' is not allowed"
+  ],
+  "blanchefort/rubert-base-cased-sentiment": [
+    "the model declares no licence"
+  ],
+  "MilaNLProc/bert-base-uncased-ear-misogyny": [
+    "licence 'gpl-3.0' is not allowed"
+  ],
+  "w11wo/indonesian-roberta-base-posp-tagger": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "StanfordAIMI/stanford-deidentifier-base": [
+    "the repository has no safetensors weights"
+  ],
+  "flair/ner-german-large": [
+    "library 'flair' is not allowed"
+  ],
+  "dbmdz/bert-large-cased-finetuned-conll03-english": [
+    "the model declares no licence"
+  ],
+  "oliverguhr/fullstop-punctuation-multilang-large": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "kredor/punctuate-all": [
+    "the repository has no safetensors weights",
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "segment-any-text/sat-3l-sm": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "Babelscape/wikineural-multilingual-ner": [
+    "licence 'cc-by-nc-sa-4.0' is not allowed"
+  ],
+  "segment-any-text/sat-12l-sm": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "iiiorg/piiranha-v1-detect-personal-information": [
+    "licence 'cc-by-nc-nd-4.0' is not allowed"
+  ],
+  "flair/ner-english": [
+    "library 'flair' is not allowed"
+  ],
+  "microsoft/mdeberta-v3-base": [
+    "the repository has no safetensors weights"
+  ],
+  "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract-fulltext": [
+    "the repository has no safetensors weights"
+  ],
+  "emilyalsentzer/Bio_ClinicalBERT": [
+    "the repository has no safetensors weights"
+  ],
+  "microsoft/deberta-v3-base": [
+    "the repository has no safetensors weights"
+  ],
+  "nlpaueb/legal-bert-base-uncased": [
+    "licence 'cc-by-sa-4.0' is not allowed"
+  ],
+  "neuralmind/bert-large-portuguese-cased": [
+    "the repository has no safetensors weights"
+  ],
+  "Musixmatch/umberto-commoncrawl-cased-v1": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "microsoft/deberta-v3-large": [
+    "the repository has no safetensors weights"
+  ],
+  "neuralmind/bert-base-portuguese-cased": [
+    "the repository has no safetensors weights"
+  ],
+  "albert/albert-base-v2": [
+    "the Hub's security scan flagged rust_model.ot"
+  ],
+  "aubmindlab/bert-base-arabertv02": [
+    "the model declares no licence"
+  ],
+  "tohoku-nlp/bert-base-japanese-whole-word-masking": [
+    "licence 'cc-by-sa-4.0' is not allowed"
+  ],
+  "dccuchile/bert-base-spanish-wwm-uncased": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "microsoft/deberta-v3-small": [
+    "the repository has no safetensors weights"
+  ],
+  "jhu-clsp/mmBERT-base": [
+    "the repository has no safetensors weights"
+  ],
+  "julien-c/dummy-unknown": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract": [
+    "the repository has no safetensors weights"
+  ],
+  "InstaDeepAI/nucleotide-transformer-500m-human-ref": [
+    "licence 'cc-by-nc-sa-4.0' is not allowed"
+  ],
+  "biohub/ESMC-300M": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "kykim/albert-kor-base": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "hfl/chinese-bert-wwm": [
+    "the repository has no safetensors weights"
+  ],
+  "yikuan8/Clinical-Longformer": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "microsoft/infoxlm-large": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "airesearch/wangchanberta-base-att-spm-uncased": [
+    "the model declares no licence"
+  ],
+  "seyonec/ChemBERTa-zinc-base-v1": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "emilyalsentzer/Bio_Discharge_Summary_BERT": [
+    "the repository has no safetensors weights"
+  ],
+  "faisalq/bert-base-arapoembert": [
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "cross-encoder/nli-deberta-v3-small": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "HAL-X-AI/THX-02": [
+    "library 'thx02' is not allowed"
+  ],
+  "MoritzLaurer/deberta-v3-large-zeroshot-v2.0": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "cross-encoder/nli-deberta-v3-base": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "cross-encoder/nli-MiniLM2-L6-H768": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "typeform/distilbert-base-uncased-mnli": [
+    "the model declares no licence",
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "cross-encoder/nli-deberta-v3-large": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "MoritzLaurer/bge-m3-zeroshot-v2.0": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "cross-encoder/nli-deberta-v3-xsmall": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "MoritzLaurer/deberta-v3-base-zeroshot-v2.0": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "cointegrated/rubert-base-cased-nli-threeway": [
+    "the model declares no licence"
+  ],
+  "Xenova/nli-deberta-v3-xsmall": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "Xenova/bart-large-mnli": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "MoritzLaurer/deberta-v3-xsmall-zeroshot-v1.1-all-33": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "cross-encoder/nli-distilroberta-base": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "MoritzLaurer/deberta-v3-large-zeroshot-v1.1-all-33": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "MoritzLaurer/deberta-v3-base-zeroshot-v1.1-all-33": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "ggml-org/Bespoke-Nimble-9B-v3-GGUF": [
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "Xenova/mobilebert-uncased-mnli": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "valhalla/distilbart-mnli-12-1": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "ggml-org/lev-GGUF": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "hivetrace/gliner-guard-omni": [
+    "library 'gliner2' is not allowed"
+  ],
+  "MoritzLaurer/xtremedistil-l6-h256-zeroshot-v1.1-all-33": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "vllm-sr/d3-flash": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "wfzyx/von": [
+    "library 'von-sdk' is not allowed"
+  ],
+  "cmarkea/bloomz-560m-nli": [
+    "licence 'bigscience-bloom-rail-1.0' is not allowed"
+  ],
+  "Raffix/routing_module_action_question_conversation_move_hack_debertav3_nli": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "vllm-sr/d3-mini": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "vllm-sr/d3-nano": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "MoritzLaurer/roberta-base-zeroshot-v2.0-c": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "vllm-sr/d3": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "vllm-sr/d3-lite": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "Xenova/distilbert-base-uncased-mnli": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "Xenova/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "vllm-sr/d3-edge": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "microsoft/LLM2CLIP-Llama-3-8B-Instruct-CC-Finetuned": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "Xenova/nli-deberta-v3-small": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "cross-encoder/nli-roberta-base": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "knowledgator/gliclass-v4-edge": [
+    "library 'gliclass' is not allowed"
+  ],
+  "openjev/OpenJev-Flash-9B-GGUF": [
+    "library 'gguf' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "Recognai/bert-base-spanish-wwm-cased-xnli": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "typeform/mobilebert-uncased-mnli": [
+    "the model declares no licence"
+  ],
+  "microsoft/LLM2CLIP-Openai-L-14-336": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "MoritzLaurer/DeBERTa-v3-base-mnli": [
+    "the model declares no licence"
+  ],
+  "vllm-sr/d3-ultra": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "quincyqiang/chinese-decision-2b-gguf": [
+    "library 'gguf' is not allowed"
+  ],
+  "Soulfate24/GLiDE-0.8B-Paretrix-GGUF": [
+    "licence 'other' is not allowed"
+  ],
+  "sallani/ELISARCyberAIEdge7B-LoRA-GGUF": [
+    "the repository has no safetensors weights"
+  ],
+  "chuhac/BiomedCLIP-vit-bert-hf": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "vllm-sr/d3-turbo": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "kakaocorp/kanana-2-v-decide-3b-2611": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'other' is not allowed"
+  ],
+  "FastFlowLM/D3-Lite-NPU2": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "mlx-community/clef-flash-4bit": [
+    "library 'mlx' is not allowed"
+  ],
+  "Sahajtomar/German_Zeroshot": [
+    "the repository has no safetensors weights",
+    "the model declares no licence",
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "onnx-community/multilingual-MiniLMv2-L6-mnli-xnli-ONNX": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "valhalla/distilbart-mnli-12-3": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "quincyqiang/chinese-decision-0.8b-gguf": [
+    "library 'gguf' is not allowed"
+  ],
+  "Xenova/deberta-v3-base-tasksource-nli": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "Soulfate24/GLiDE-2B-Paretrix-GGUF": [
+    "licence 'other' is not allowed"
+  ],
+  "vllm-sr/vela3-fast": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "iapp/OpenThai-SystemOne": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "MoritzLaurer/roberta-large-zeroshot-v2.0-c": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "Xenova/nli-deberta-v3-base": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "vllm-sr/Vela-2.0-0.8B": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "quincyqiang/chinese-decision-4b-gguf": [
+    "library 'gguf' is not allowed"
+  ],
+  "onnx-community/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7-ONNX": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "Livesport/d3-flash-GGUF": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "vllm-sr/Vela-2.0-0.3B": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "vllm-sr/d3-NVFP4": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "knowledgator/gliclass-small-v1.0": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "akiFQC/bert-base-japanese-v3_nli-jsnli-jnli-jsick": [
+    "library 'sentence-transformers' is not allowed",
+    "licence 'cc-by-sa-4.0' is not allowed"
+  ],
+  "MoritzLaurer/deberta-v3-large-zeroshot-v2.0-c": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "vllm-sr/Decision-2.0-Vega-27B-GGUF": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "symanto/xlm-roberta-base-snli-mnli-anli-xnli": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "valhalla/distilbart-mnli-12-6": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "dleemiller/finecat-nli-v2-l": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "openjev/OpenJev-1.1-GGUF": [
+    "library 'gguf' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "mlx-community/clef-flash-8bit": [
+    "library 'mlx' is not allowed"
+  ],
+  "vllm-sr/Decision-2.0-Eos-0.8B-GGUF": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "cointegrated/rubert-tiny-bilingual-nli": [
+    "the model declares no licence"
+  ],
+  "manjunathshiva/opendecider-small-GGUF": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "vllm-sr/Decision-2.0-Kai-0.6B": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "mlx-community/clef-4bit": [
+    "library 'mlx' is not allowed"
+  ],
+  "Narsil/deberta-large-mnli-zero-cls": [
+    "the repository has no safetensors weights"
+  ],
+  "openjev/openjev": [
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "MoritzLaurer/bge-m3-zeroshot-v2.0-c": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "MoritzLaurer/deberta-v3-base-zeroshot-v2.0-c": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "mlx-community/clef-8bit": [
+    "library 'mlx' is not allowed"
+  ],
+  "vllm-sr/Decision-2.0-Nox-4B": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "vllm-sr/Decision-2.0-Nox-4B-GGUF": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "mradermacher/d3-GGUF": [
+    "the repository has no safetensors weights"
+  ],
+  "vllm-sr/Decision-2.0-Kai-0.6B-GGUF": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "nace-ai/drex-max-v1": [
+    "library 'pytorch' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "Hansda/Julia-2-GGUF": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "vllm-sr/d3.1-nano": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "mradermacher/d3-i1-GGUF": [
+    "the repository has no safetensors weights"
+  ],
+  "Xenova/DeBERTa-v3-base-mnli-fever-anli": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "manjunathshiva/opendecider-small-td-GGUF": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "cross-encoder/nli-deberta-base": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "dleemiller/finecat-nli-l": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "protectai/MoritzLaurer-roberta-base-zeroshot-v2.0-c-onnx": [
+    "the repository has no safetensors weights"
+  ],
+  "mradermacher/paper-classifier-2B-GGUF": [
+    "the repository has no safetensors weights"
+  ],
+  "yan2026/drex-max-v1-GGUF": [
+    "library 'gguf' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "vllm-sr/Decision-2.0-Sol-2B-GGUF": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "vllm-sr/Decision-2.0-Eos-0.8B": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "manjunathshiva/opendecider-nano": [
+    "library 'opendecider' is not allowed"
+  ],
+  "interfaze-ai/lev": [
+    "library 'peft' is not allowed"
+  ],
+  "vllm-sr/vela3-mini": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "tasksource/UltraBERT-150M-nli": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "vllm-sr/vela3-lite": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "openjev/openjev-FP8": [
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "vllm-sr/Decision-2.0-Sol-2B": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "ken-jo/QEV-0.8B": [
+    "library 'qev' is not allowed"
+  ],
+  "protectai/fmops-distilbert-prompt-injection-onnx": [
+    "the repository has no safetensors weights"
+  ],
+  "vllm-sr/Decision-2.0-Vega-27B": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "vllm-sr/Decision-2.0-Lux-9B": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "vllm-sr/Decision-2.0-Lux-9B-GGUF": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "hivetrace/gliner-guard-uniencoder": [
+    "library 'gliner2' is not allowed"
+  ],
+  "jaesang-lee/kanana-2-v-decide-3b-2611-GGUF": [
+    "library 'gguf' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "lm-kit/vllm-d3-lite-lmk": [
+    "library 'lm-kit' is not allowed"
+  ],
+  "vllm-sr/d3-turbo-NVFP4": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "vllm-sr/d3-ultra-NVFP4": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "lm-kit/vllm-d3-mini-lmk": [
+    "library 'lm-kit' is not allowed"
+  ],
+  "alibiserikbay/JevK5-Lite": [
+    "library 'None' is not allowed"
+  ],
+  "vllm-sr/vela3.1-pico-150m": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "FastFlowLM/D3-Mini-NPU2": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "vllm-sr/vela3.1-fast": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "vllm-sr/d3-ultra-FP8": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "FastFlowLM/D3-Nano-NPU2": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "FastFlowLM/D3-Edge-NPU2": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "34zY/Kairos": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "mradermacher/elythros-decider-0.6b-GGUF": [
+    "the repository has no safetensors weights"
+  ],
+  "23donge/bge-m3-zeroshot-v2.0-onnx-int8": [
+    "the repository has no safetensors weights"
+  ],
+  "BAAI/bge-small-en-v1.5": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "BAAI/bge-large-en-v1.5": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "BAAI/bge-base-en-v1.5": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "ibm-granite/granite-embedding-small-english-r2": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "intfloat/multilingual-e5-large": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "Xenova/all-MiniLM-L6-v2": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "Qwen/Qwen3-Embedding-0.6B": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "microsoft/wavlm-large": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "Xenova/bge-base-en-v1.5": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "Qwen/Qwen3-Embedding-8B": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "intfloat/multilingual-e5-large-instruct": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "mixedbread-ai/mxbai-embed-large-v1": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "Qwen/Qwen3-Embedding-4B": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "Xenova/bge-small-en-v1.5": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "laion/clap-htsat-unfused": [
+    "the repository has no safetensors weights"
+  ],
+  "jinaai/jina-embeddings-v3": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "unslothai/1": [
+    "the model declares no licence"
+  ],
+  "allenai/specter2_base": [
+    "the repository has no safetensors weights"
+  ],
+  "jinaai/jina-embeddings-v2-small-en": [
+    "library 'sentence-transformers' is not allowed",
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "WhereIsAI/UAE-Large-V1": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "unslothai/repeat": [
+    "the model declares no licence"
+  ],
+  "conservationxlabs/miewid-msv3": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "eustlb/higgs-audio-v2-tokenizer": [
+    "the model declares no licence"
+  ],
+  "ai-forever/FRIDA": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "Xenova/multilingual-e5-small": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "microsoft/wavlm-base-plus": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "mixedbread-ai/deepset-mxbai-embed-de-large-v1": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "unsloth/bge-small-en-v1.5": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "YituTech/conv-bert-base": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "nlpai-lab/KURE-v1": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "laion/larger_clap_general": [
+    "the repository has no safetensors weights"
+  ],
+  "unslothai/lambda": [
+    "the model declares no licence"
+  ],
+  "unslothai/vram-16": [
+    "the model declares no licence"
+  ],
+  "mesolitica/llama2-embedding-1b-8k": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "skt/kobert-base-v1": [
+    "the model declares no licence"
+  ],
+  "naver/splade-cocondenser-ensembledistil": [
+    "library 'sentence-transformers' is not allowed",
+    "licence 'cc-by-nc-sa-4.0' is not allowed"
+  ],
+  "onnx-community/embeddinggemma-2-ONNX": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "Xenova/paraphrase-multilingual-MiniLM-L12-v2": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "BAAI/bge-large-zh-v1.5": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "jinaai/jina-embeddings-v5-omni-small": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "nvidia/llama-nemotron-embed-1b-v2": [
+    "library 'sentence-transformers' is not allowed",
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'other' is not allowed"
+  ],
+  "jinaai/jina-embeddings-v2-base-en": [
+    "library 'sentence-transformers' is not allowed",
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "OrdalieTech/Solon-embeddings-large-0.1": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "OpenMOSS-Team/MOSS-Audio-Tokenizer-Nano": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "alexliap/Qwen3-Embedding-8B-NVFP4": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "unslothai/other": [
+    "the model declares no licence"
+  ],
+  "MongoDB/voyage-4-nano": [
+    "library 'sentence-transformers' is not allowed",
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "jinaai/jina-clip-v1": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "microsoft/unixcoder-base": [
+    "the repository has no safetensors weights"
+  ],
+  "naver/splade-cocondenser-selfdistil": [
+    "library 'sentence-transformers' is not allowed",
+    "licence 'cc-by-nc-sa-4.0' is not allowed"
+  ],
+  "facebook/hubert-large-ll60k": [
+    "the repository has no safetensors weights"
+  ],
+  "laion/larger_clap_music_and_speech": [
+    "the repository has no safetensors weights"
+  ],
+  "ibm-granite/granite-embedding-97m-multilingual-r2": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "allegro/herbert-base-cased": [
+    "the repository has no safetensors weights"
+  ],
+  "nvidia/dragon-multiturn-query-encoder": [
+    "licence 'other' is not allowed"
+  ],
+  "nvidia/dragon-multiturn-context-encoder": [
+    "licence 'other' is not allowed"
+  ],
+  "jinaai/jina-embeddings-v3-hf": [
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "nvidia/NV-Embed-v2": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "cambridgeltl/SapBERT-UMLS-2020AB-all-lang-from-XLMR": [
+    "the model declares no licence"
+  ],
+  "indobenchmark/indobert-base-p1": [
+    "the repository has no safetensors weights"
+  ],
+  "unsloth/Qwen3-Embedding-4B": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "unslothai/vram-40": [
+    "the model declares no licence"
+  ],
+  "rrivera1849/LUAR-MUD": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "nreimers/TinyBERT_L-4_H-312_v2": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "ibm-granite/granite-speech-4.1-2b-nar": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "microsoft/codebert-base": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "braindecode/duin-pretrained": [
+    "library 'braindecode' is not allowed"
+  ],
+  "facebook/hubert-base-ls960": [
+    "the repository has no safetensors weights"
+  ],
+  "microsoft/harrier-oss-v1-0.6b": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "second-state/All-MiniLM-L6-v2-Embedding-GGUF": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "ibm-research/MoLFormer-XL-both-10pct": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "laion/larger_clap_music": [
+    "the repository has no safetensors weights"
+  ],
+  "BAAI/bge-base-zh-v1.5": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "jinaai/jina-embeddings-v2-base-de": [
+    "library 'sentence-transformers' is not allowed",
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "ChristianAzinn/mxbai-embed-large-v1-gguf": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "unslothai/vram-96": [
+    "the model declares no licence"
+  ],
+  "descript/dac_44khz": [
+    "the model declares no licence"
+  ],
+  "unslothai/vram-24": [
+    "the model declares no licence"
+  ],
+  "unslothai/vram-80": [
+    "the model declares no licence"
+  ],
+  "chandar-lab/NeoBERT": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "microsoft/harrier-oss-v1-270m": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "jinaai/jina-embeddings-v2-base-code": [
+    "library 'sentence-transformers' is not allowed",
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "conservationxlabs/miewid-msv2": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "DeepPavlov/rubert-base-cased": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "Supabase/gte-small": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "ggml-org/embeddinggemma-2-GGUF": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "unsloth/embeddinggemma-2-GGUF": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "naver/splade-v3": [
+    "library 'sentence-transformers' is not allowed",
+    "licence 'cc-by-nc-sa-4.0' is not allowed"
+  ],
+  "opensearch-project/opensearch-neural-sparse-encoding-doc-v2-distill": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "Xenova/gte-small": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "jinaai/jina-embeddings-v5-text-nano": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "BM-K/KoSimCSE-roberta": [
+    "the model declares no licence"
+  ],
+  "arkohut/jina-embeddings-v2-base-en": [
+    "library 'sentence-transformers' is not allowed",
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "Xenova/bge-small-zh-v1.5": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "Xenova/jina-embeddings-v2-small-en": [
+    "library 'transformers.js' is not allowed",
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "sentence-transformers/distilbert-base-nli-mean-tokens": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "jinaai/jina-embeddings-v5-text-small": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "Xenova/all-mpnet-base-v2": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "brain-bzh/reve-base": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'other' is not allowed"
+  ],
+  "jinaai/jina-clip-v2": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "brain-bzh/reve-positions": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "BAAI/bge-multilingual-gemma2": [
+    "library 'sentence-transformers' is not allowed",
+    "licence 'gemma' is not allowed"
+  ],
+  "michaelfeil/bge-small-en-v1.5": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "OpenMOSS-Team/MOSS-Audio-Tokenizer": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "unslothai/colabpro": [
+    "the model declares no licence"
+  ],
+  "onnx-community/gte-multilingual-base": [
+    "library 'transformers.js' is not allowed",
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "mlsa-iai-msu-lab/sci-rus-tiny3": [
+    "the model declares no licence"
+  ],
+  "audio-cpp/SheetSage2-GGUF": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "google/muril-large-cased": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "optimum-intel-internal-testing/tiny-random-bigbird_pegasus": [
+    "the model declares no licence"
+  ],
+  "nreimers/MiniLM-L3-H384-uncased": [
+    "the repository has no safetensors weights"
+  ],
+  "ibm-granite/granite-embedding-311m-multilingual-r2": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "unslothai/aws": [
+    "the model declares no licence"
+  ],
+  "unslothai/kaggle": [
+    "the model declares no licence"
+  ],
+  "ibm-granite/granite-embedding-english-r2": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "unslothai/vram-48": [
+    "the model declares no licence"
+  ],
+  "taroyz/timeout_prediction_model": [
+    "the model declares no licence",
+    "the weights are 5.8 GB, the limit is 5 GB"
+  ],
+  "bosonai/higgs-audio-v2-tokenizer": [
+    "licence 'other' is not allowed"
+  ],
+  "unslothai/azure": [
+    "the model declares no licence"
+  ],
+  "Xenova/bge-m3": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "naver/efficient-splade-VI-BT-large-doc": [
+    "library 'sentence-transformers' is not allowed",
+    "licence 'cc-by-nc-sa-4.0' is not allowed"
+  ],
+  "unslothai/colab": [
+    "the model declares no licence"
+  ],
+  "facebook/bart-large": [
+    "the repository has no safetensors weights"
+  ],
+  "unslothai/2": [
+    "the model declares no licence"
+  ],
+  "intfloat/e5-mistral-7b-instruct": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "facebook/encodec_24khz": [
+    "the model declares no licence"
+  ],
+  "ai-forever/ru-en-RoSBERTa": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "yky-h/japanese-hubert-base": [
+    "library 'None' is not allowed",
+    "the Hub's security scan flagged fairseq/model.pt"
+  ],
+  "mixedbread-ai/mxbai-embed-xsmall-v1": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "codefuse-ai/F2LLM-v2-4B": [
+    "the weights are 7.5 GB, the limit is 5 GB"
+  ],
+  "unslothai/vram-8": [
+    "the model declares no licence"
+  ],
+  "TechWolf/JobBERT-v3": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "optimum-intel-internal-testing/tiny-random-qwen3-dflash": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "ente-ai/embeddinggemma-300m-gguf": [
+    "licence 'gemma' is not allowed"
+  ],
+  "ggml-org/embeddinggemma-300m-qat-q8_0-GGUF": [
+    "library 'sentence-transformers' is not allowed",
+    "licence 'gemma' is not allowed"
+  ],
+  "boboliu/Qwen3-Embedding-4B-W4A16-G128": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "unsloth/bge-small-en-v1.5-GGUF": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "unslothai/runpod": [
+    "the model declares no licence"
+  ],
+  "GPTCache/paraphrase-albert-small-v2": [
+    "the repository has no safetensors weights"
+  ],
+  "perplexity-ai/pplx-embed-v1-0.6b": [
+    "library 'sentence-transformers' is not allowed",
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "AbeHou/SemStamp-c4-sbert": [
+    "the repository has no safetensors weights",
+    "the model declares no licence",
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "Xenova/e5-small-v2": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "sonoisa/sentence-bert-base-ja-mean-tokens-v2": [
+    "library 'sentence-transformers' is not allowed",
+    "licence 'cc-by-sa-4.0' is not allowed"
+  ],
+  "ncbi/MedCPT-Article-Encoder": [
+    "licence 'other' is not allowed"
+  ],
+  "line-corporation/clip-japanese-base": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "labhamlet/gramt-binaural-time": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "owkin/phikon": [
+    "licence 'other' is not allowed"
+  ],
+  "onnx-community/Qwen3-Embedding-0.6B-ONNX": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "sparse-encoder-testing/splade-bert-tiny-nq": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "optimum-intel-internal-testing/bge-small-en-v1.5": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "ncbi/MedCPT-Query-Encoder": [
+    "licence 'other' is not allowed"
+  ],
+  "OpenMOSS-Team/MOSS-Audio-Tokenizer-v2": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "facebook/encodec_32khz": [
+    "the model declares no licence"
+  ],
+  "Xenova/multilingual-e5-base": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "Xenova/paraphrase-multilingual-mpnet-base-v2": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "cointegrated/LaBSE-en-ru": [
+    "the model declares no licence"
+  ],
+  "peft-internal-testing/tiny-random-BertModel": [
+    "the model declares no licence"
+  ],
+  "BM-K/KoSimCSE-roberta-multitask": [
+    "the model declares no licence"
+  ],
+  "mixedbread-ai/mxbai-embed-2d-large-v1": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "jinaai/jina-code-embeddings-0.5b": [
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "microsoft/wavlm-base": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "Salesforce/SFR-Embedding-Mistral": [
+    "library 'sentence-transformers' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "optimum-intel-internal-testing/tiny-random-squeezebert": [
+    "the model declares no licence"
+  ],
+  "princeton-nlp/sup-simcse-bert-base-uncased": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "epwalsh/bert-xsmall-dummy": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "labhamlet/wavjepa-base": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "dicta-il/dictabert-joint": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "utter-project/mHuBERT-147": [
+    "licence 'cc-by-nc-sa-4.0' is not allowed"
+  ],
+  "megagonlabs/transformers-ud-japanese-electra-base-ginza-510": [
+    "the repository has no safetensors weights"
+  ],
+  "braindecode/DIVER-1-1s-small": [
+    "library 'braindecode' is not allowed"
+  ],
+  "opensearch-project/opensearch-neural-sparse-encoding-v2-distill": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "cnmoro/nomic-embed-text-v2-moe-distilled-high-quality": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "elix3r/gemma4-12b-with-proj-ltx-2.5-GGUF": [
+    "library 'comfyui' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "m-a-p/YuE2-Vae": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "Salesforce/SFR-Embedding-2_R": [
+    "library 'sentence-transformers' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "m-a-p/SheetSage2": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "jinmang2/kpfbert": [
+    "the model declares no licence"
+  ],
+  "CofeAI/Tele-FLM": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "prithivida/Splade_PP_en_v1": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "naver/splade_v2_distil": [
+    "library 'sentence-transformers' is not allowed",
+    "licence 'cc-by-nc-sa-4.0' is not allowed"
+  ],
+  "jhu-clsp/ettin-encoder-32m": [
+    "the repository has no safetensors weights"
+  ],
+  "optimum-intel-internal-testing/tiny-random-EuroBertModel": [
+    "the model declares no licence"
+  ],
+  "structure-epflai/MoLFormer-XL-both-10pct": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "michaelfeil/Qwen3-Embedding-0.6B-auto": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "Xenova/nomic-embed-text-v1": [
+    "library 'transformers.js' is not allowed",
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "facebook/dpr-question_encoder-single-nq-base": [
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "unslothai/gcp": [
+    "the model declares no licence"
+  ],
+  "minishlab/blink-code-16M-int8": [
+    "library 'model2vec' is not allowed"
+  ],
+  "ZhuYuhan/VideoJev-4B": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "peft-internal-testing/tiny-random-RobertaModel": [
+    "the model declares no licence"
+  ],
+  "Xenova/multilingual-e5-large": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "braindecode/BaRISTA-coords": [
+    "library 'braindecode' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "castorini/wiki-all-8-4-multi-dpr2-query-encoder": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "jinaai/jina-embeddings-v2-base-zh": [
+    "library 'sentence-transformers' is not allowed",
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "maidalun1020/bce-embedding-base_v1": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "optimum-intel-internal-testing/tiny-random-deberta": [
+    "the model declares no licence"
+  ],
+  "braindecode/popt-pretrained": [
+    "library 'braindecode' is not allowed",
+    "licence 'unknown' is not allowed"
+  ],
+  "MERaLiON/MERaLiON-SER-v1": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'other' is not allowed"
+  ],
+  "hf-tiny-model-private/tiny-random-MCTCTModel": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "nreimers/MiniLM-L6-H384-uncased": [
+    "the repository has no safetensors weights"
+  ],
+  "nvidia/llama-embed-nemotron-8b": [
+    "library 'sentence-transformers' is not allowed",
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'other' is not allowed"
+  ],
+  "nvidia/C-RADIOv4-SO400M": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'other' is not allowed"
+  ],
+  "unslothai/8": [
+    "the model declares no licence"
+  ],
+  "BAAI/bge-small-zh": [
+    "the repository has no safetensors weights"
+  ],
+  "facebook/fasttext-fr-vectors": [
+    "library 'fasttext' is not allowed",
+    "licence 'cc-by-sa-3.0' is not allowed"
+  ],
+  "TencentGameMate/chinese-hubert-base": [
+    "the repository has no safetensors weights",
+    "the Hub's security scan flagged chinese-hubert-base-fairseq-ckpt.pt"
+  ],
+  "dmis-lab/biobert-v1.1": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "facebook/data2vec-audio-large": [
+    "the repository has no safetensors weights"
+  ],
+  "facebook/contriever-msmarco": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "opensearch-project/opensearch-neural-sparse-encoding-doc-v3-gte": [
+    "library 'sentence-transformers' is not allowed",
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "m-a-p/MERT-v2-FullSong": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "peft-internal-testing/tiny-random-DebertaV2Model": [
+    "the model declares no licence"
+  ],
+  "peft-internal-testing/tiny-random-DebertaModel": [
+    "the model declares no licence"
+  ],
+  "trl-internal-testing/tiny-BartModel": [
+    "the model declares no licence"
+  ],
+  "Wataru/sfi_w2v2_distill_ears": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "sonoisa/sentence-luke-japanese-base-lite": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "Xenova/clap-htsat-unfused": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "jhu-clsp/ettin-encoder-1b": [
+    "the repository has no safetensors weights"
+  ],
+  "sonoisa/sentence-bert-base-ja-mean-tokens": [
+    "library 'sentence-transformers' is not allowed",
+    "licence 'cc-by-sa-4.0' is not allowed"
+  ],
+  "sparse-encoder/splade-camembert-base-v2": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "gpahal/bge-m3-onnx-int8": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "orca-zhang/bge-small-en-v1.5-int8": [
+    "library 'onnxruntime' is not allowed"
+  ],
+  "laion/clap2-small-audioxl-s1B": [
+    "library 'open_clip' is not allowed"
+  ],
+  "tencent/WeMM-Embedding-2B": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'other' is not allowed"
+  ],
+  "haisongzhang/roberta-tiny-cased": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "LiquidAI/Liquid-Codec": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'other' is not allowed"
+  ],
+  "onnx-community/bge-small-en-v1.5-ONNX": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "jinaai/jina-embeddings-v2-base-es": [
+    "library 'sentence-transformers' is not allowed",
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "naver-clova-ocr/bros-base-uncased": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "unsloth/Qwen3-Embedding-0.6B": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "Tochka-AI/ruRoPEBert-e5-base-2k": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "Xenova/distiluse-base-multilingual-cased-v2": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "microsoft/harrier-oss-v1-27b": [
+    "library 'sentence-transformers' is not allowed"
+  ],
+  "argmaxinc/whisperkit-coreml": [
+    "library 'whisperkit' is not allowed"
+  ],
+  "jonatasgrosman/wav2vec2-large-xlsr-53-japanese": [
+    "the repository has no safetensors weights"
+  ],
+  "Systran/faster-whisper-small": [
+    "library 'ctranslate2' is not allowed"
+  ],
+  "pyannote/speaker-diarization-3.1": [
+    "library 'pyannote-audio' is not allowed"
+  ],
+  "pyannote/speaker-diarization-community-1": [
+    "library 'pyannote-audio' is not allowed"
+  ],
+  "jonatasgrosman/wav2vec2-large-xlsr-53-portuguese": [
+    "the repository has no safetensors weights"
+  ],
+  "handy-computer/Qwen3-ASR-1.7B-gguf": [
+    "library 'transcribe.cpp' is not allowed"
+  ],
+  "handy-computer/parakeet-ultra-gguf": [
+    "library 'transcribe.cpp' is not allowed"
+  ],
+  "mlx-community/parakeet-tdt-0.6b-v3": [
+    "library 'mlx' is not allowed"
+  ],
+  "Systran/faster-whisper-base": [
+    "library 'ctranslate2' is not allowed"
+  ],
+  "jonatasgrosman/wav2vec2-large-xlsr-53-russian": [
+    "the repository has no safetensors weights"
+  ],
+  "Systran/faster-whisper-medium": [
+    "library 'ctranslate2' is not allowed"
+  ],
+  "MahmoudAshraf/mms-300m-1130-forced-aligner": [
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "Systran/faster-whisper-tiny": [
+    "library 'ctranslate2' is not allowed"
+  ],
+  "handy-computer/parakeet-unified-en-0.6b-gguf": [
+    "library 'transcribe.cpp' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "Systran/faster-whisper-small.en": [
+    "library 'ctranslate2' is not allowed"
+  ],
+  "Systran/faster-whisper-base.en": [
+    "library 'ctranslate2' is not allowed"
+  ],
+  "Qwen/Qwen3-ASR-1.7B": [
+    "library 'None' is not allowed"
+  ],
+  "Systran/faster-whisper-large-v3": [
+    "library 'ctranslate2' is not allowed"
+  ],
+  "mistralai/Voxtral-Mini-4B-Realtime-2602": [
+    "library 'vllm' is not allowed"
+  ],
+  "handy-computer/whisper-large-v3-gguf": [
+    "library 'transcribe.cpp' is not allowed"
+  ],
+  "handy-computer/parakeet-tdt-0.6b-v3-gguf": [
+    "library 'transcribe.cpp' is not allowed"
+  ],
+  "kresnik/wav2vec2-large-xlsr-korean": [
+    "the Hub's security scan flagged rng_state.pth, training_args.bin"
+  ],
+  "jonatasgrosman/wav2vec2-large-xlsr-53-polish": [
+    "the repository has no safetensors weights"
+  ],
+  "jonatasgrosman/wav2vec2-large-xlsr-53-chinese-zh-cn": [
+    "the repository has no safetensors weights"
+  ],
+  "Xenova/whisper-tiny.en": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "facebook/wav2vec2-xlsr-53-espeak-cv-ft": [
+    "the repository has no safetensors weights"
+  ],
+  "handy-computer/whisper-large-v3-turbo-gguf": [
+    "library 'transcribe.cpp' is not allowed"
+  ],
+  "mlx-community/parakeet-tdt-0.6b-v2": [
+    "library 'mlx' is not allowed"
+  ],
+  "microsoft/VibeVoice-ASR": [
+    "the weights are 16.2 GB, the limit is 5 GB"
+  ],
+  "handy-computer/Qwen3-ASR-0.6B-gguf": [
+    "library 'transcribe.cpp' is not allowed"
+  ],
+  "handy-computer/canary-1b-v2-gguf": [
+    "library 'transcribe.cpp' is not allowed"
+  ],
+  "facebook/wav2vec2-large-960h-lv60-self": [
+    "the repository has no safetensors weights"
+  ],
+  "facebook/wav2vec2-lv-60-espeak-cv-ft": [
+    "the repository has no safetensors weights"
+  ],
+  "pyannote/voice-activity-detection": [
+    "library 'pyannote-audio' is not allowed"
+  ],
+  "Systran/faster-whisper-tiny.en": [
+    "library 'ctranslate2' is not allowed"
+  ],
+  "jonatasgrosman/wav2vec2-large-xlsr-53-arabic": [
+    "the repository has no safetensors weights"
+  ],
+  "jonatasgrosman/wav2vec2-large-xlsr-53-dutch": [
+    "the repository has no safetensors weights"
+  ],
+  "handy-computer/cohere-transcribe-03-2026-gguf": [
+    "library 'transcribe.cpp' is not allowed"
+  ],
+  "nyralabs/CrisperWhisper": [
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "handy-computer/nemotron-3.5-asr-streaming-0.6b-gguf": [
+    "library 'transcribe.cpp' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "Systran/faster-whisper-medium.en": [
+    "library 'ctranslate2' is not allowed"
+  ],
+  "mlx-community/whisper-large-v3-turbo": [
+    "library 'mlx' is not allowed"
+  ],
+  "ai-sage/GigaAM-v3": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "facebook/seamless-m4t-v2-large": [
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "handy-computer/Voxtral-Mini-4B-Realtime-2602-gguf": [
+    "library 'transcribe.cpp' is not allowed"
+  ],
+  "Qwen/Qwen3-ForcedAligner-0.6B": [
+    "library 'None' is not allowed"
+  ],
+  "airesearch/wav2vec2-large-xlsr-53-th": [
+    "licence 'cc-by-sa-4.0' is not allowed"
+  ],
+  "nvidia/nemotron-3.5-asr-streaming-0.6b": [
+    "library 'nemo' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "pyannote/speaker-diarization": [
+    "library 'pyannote-audio' is not allowed"
+  ],
+  "deepdml/faster-whisper-large-v3-turbo-ct2": [
+    "library 'ctranslate2' is not allowed"
+  ],
+  "mpoyraz/wav2vec2-xls-r-300m-cv7-turkish": [
+    "the repository has no safetensors weights"
+  ],
+  "onnx-community/whisper-base": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "FluidInference/parakeet-tdt-0.6b-v3-coreml": [
+    "library 'nemo' is not allowed"
+  ],
+  "mlx-community/whisper-small-mlx": [
+    "library 'mlx' is not allowed"
+  ],
+  "facebook/mms-1b-all": [
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "indonesian-nlp/wav2vec2-indonesian-javanese-sundanese": [
+    "the repository has no safetensors weights"
+  ],
+  "handy-computer/cohere-transcribe-arabic-07-2026-gguf": [
+    "library 'transcribe.cpp' is not allowed"
+  ],
+  "handy-computer/Voxtral-Mini-3B-2507-gguf": [
+    "library 'transcribe.cpp' is not allowed"
+  ],
+  "jonatasgrosman/wav2vec2-large-xlsr-53-greek": [
+    "the repository has no safetensors weights"
+  ],
+  "Xenova/whisper-tiny": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "audio-cpp/Audio-Flamingo-GGUF": [
+    "licence 'other' is not allowed"
+  ],
+  "Qwen/Qwen3-ASR-0.6B": [
+    "library 'None' is not allowed"
+  ],
+  "handy-computer/parakeet-tdt-0.6b-v2-gguf": [
+    "library 'transcribe.cpp' is not allowed"
+  ],
+  "Jmica/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-GGUF": [
+    "licence 'other' is not allowed"
+  ],
+  "nvidia/canary-1b-v2": [
+    "library 'nemo' is not allowed"
+  ],
+  "ai4bharat/indic-conformer-600m-multilingual": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "jonatasgrosman/wav2vec2-large-xlsr-53-spanish": [
+    "the repository has no safetensors weights"
+  ],
+  "onnx-community/whisper-tiny.en": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "pyannote/speaker-diarization-3.0": [
+    "library 'pyannote-audio' is not allowed"
+  ],
+  "theainerd/Wav2Vec2-large-xlsr-hindi": [
+    "the model declares no licence"
+  ],
+  "handy-computer/Fun-ASR-MLT-Nano-2512-gguf": [
+    "library 'transcribe.cpp' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "argmaxinc/parakeetkit-pro": [
+    "library 'whisperkit' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "handy-computer/whisper-medium-gguf": [
+    "library 'transcribe.cpp' is not allowed"
+  ],
+  "onnx-community/whisper-small": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "vumichien/wav2vec2-large-xlsr-japanese-hiragana": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "comodoro/wav2vec2-xls-r-300m-cs-250": [
+    "the Hub's security scan flagged rng_state.pth"
+  ],
+  "audio-cpp/Index-Echo-S2TT-GGUF": [
+    "library 'audio.cpp' is not allowed"
+  ],
+  "NbAiLab/nb-wav2vec2-1b-nynorsk": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "jonatasgrosman/wav2vec2-large-xlsr-53-french": [
+    "the repository has no safetensors weights"
+  ],
+  "imvladikon/wav2vec2-xls-r-300m-hebrew": [
+    "the model declares no licence",
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "onnx-community/whisper-tiny": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "vasista22/whisper-tamil-small": [
+    "the repository has no safetensors weights",
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "Systran/faster-whisper-large-v2": [
+    "library 'ctranslate2' is not allowed"
+  ],
+  "jonatasgrosman/wav2vec2-large-xlsr-53-german": [
+    "the repository has no safetensors weights"
+  ],
+  "Xenova/whisper-base": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "gigant/romanian-wav2vec2": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "ARTPARK-IISc/SraVaani-0.5-live": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "handy-computer/gigaam-v3-e2e-rnnt-gguf": [
+    "library 'transcribe.cpp' is not allowed"
+  ],
+  "Khalsuu/filipino-wav2vec2-l-xls-r-300m-official": [
+    "the repository has no safetensors weights",
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "CohereLabs/cohere-transcribe-arabic-07-2026": [
+    "the model is gated (set HF_TOKEN to use it)"
+  ],
+  "cahya/wav2vec2-large-xlsr-indonesian": [
+    "the repository has no safetensors weights"
+  ],
+  "handy-computer/canary-qwen-2.5b-gguf": [
+    "library 'transcribe.cpp' is not allowed"
+  ],
+  "tristayqc/my_zh_CN_asr_cv13_model": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "Xenova/whisper-base.en": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "audio-cpp/VibeVoice-ASR-Streaming-7B-GGUF": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "nvidia/parakeet-tdt-0.6b-v2": [
+    "library 'nemo' is not allowed"
+  ],
+  "onnx-community/whisper-base_timestamped": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "christopherthompson81/VibeVoice-ASR-Streaming-1.5B-GGUF": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "nyralabs/CrisperWhisper2.0_turbo": [
+    "library 'crisperwhisper' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "jonatasgrosman/wav2vec2-large-xlsr-53-hungarian": [
+    "the repository has no safetensors weights"
+  ],
+  "litert-community/parakeet-tdt-0.6b-v3": [
+    "library 'litert-lm' is not allowed"
+  ],
+  "ibm-granite/granite-speech-5.0-470m-turboctc-nc": [
+    "licence 'cc-by-nc-sa-4.0' is not allowed"
+  ],
+  "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-FP8": [
+    "library 'nemo' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "mlx-community/whisper-large-v3-mlx": [
+    "library 'mlx' is not allowed"
+  ],
+  "nvidia/nemotron-speech-streaming-en-0.6b": [
+    "library 'nemo' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "FunAudioLLM/Fun-ASR-Nano-2512-GGUF": [
+    "library 'audio.cpp' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "nguyenvulebinh/wav2vec2-base-vi-vlsp2020": [
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "openai/whisper-large-v2": [
+    "the weights are 5.7 GB, the limit is 5 GB"
+  ],
+  "microsoft/VibeVoice-ASR-BitNet": [
+    "library 'ggml' is not allowed"
+  ],
+  "FluidInference/parakeet-ctc-110m-coreml": [
+    "library 'nemo' is not allowed"
+  ],
+  "facebook/mms-1b-fl102": [
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "jonatasgrosman/wav2vec2-large-xlsr-53-italian": [
+    "the repository has no safetensors weights"
+  ],
+  "bond005/wav2vec2-large-ru-golos": [
+    "the repository has no safetensors weights"
+  ],
+  "classla/wav2vec2-xls-r-parlaspeech-hr": [
+    "the model declares no licence",
+    "the Hub's security scan flagged rng_state.pth, training_args.bin"
+  ],
+  "davidxifeng/Confucius4-R2T2-gguf": [
+    "library 'audio.cpp' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "onnx-community/whisper-base.en": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "Cactus-Compute/whistle": [
+    "library 'cactus-compute' is not allowed"
+  ],
+  "mohammedaly22/QwenCleo-ASR-GGUF": [
+    "library 'audio.cpp' is not allowed"
+  ],
+  "istupakov/parakeet-tdt-0.6b-v3-onnx": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "ggml-org/Qwen3-ASR-1.7B-GGUF": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "jonatasgrosman/wav2vec2-large-xlsr-53-persian": [
+    "the repository has no safetensors weights"
+  ],
+  "CohereLabs/cohere-transcribe-03-2026": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "nvidia/parakeet-tdt-1.1b": [
+    "library 'nemo' is not allowed"
+  ],
+  "AtomicChat/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-GGUF": [
+    "library 'gguf' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "microsoft/Phi-4-multimodal-instruct": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "onnx-community/moonshine-base-ONNX": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "kingabzpro/wav2vec2-large-xls-r-300m-Urdu": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "software-mansion/whisper-tiny.en-ExecuTorch": [
+    "library 'executorch' is not allowed"
+  ],
+  "facebook/hubert-large-ls960-ft": [
+    "the repository has no safetensors weights"
+  ],
+  "lightware-dev/parakeet-tdt-0.6b-v3": [
+    "library 'nemo' is not allowed"
+  ],
+  "argmaxinc/speakerkit-coreml": [
+    "library 'whisperkit' is not allowed"
+  ],
+  "Systran/faster-distil-whisper-large-v3": [
+    "library 'ctranslate2' is not allowed"
+  ],
+  "jonatasgrosman/wav2vec2-large-xlsr-53-finnish": [
+    "the repository has no safetensors weights"
+  ],
+  "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B-GGUF": [
+    "licence 'other' is not allowed"
+  ],
+  "nvidia/diar_sortformer_4spk-v1": [
+    "library 'nemo' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "softcatala/wav2vec2-large-xlsr-catala": [
+    "the repository has no safetensors weights"
+  ],
+  "onnx-community/whisper-small_timestamped": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "argmaxinc/qwenasrkit-pro": [
+    "library 'whisperkit' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "handy-computer/canary-180m-flash-gguf": [
+    "library 'transcribe.cpp' is not allowed"
+  ],
+  "anuragshas/wav2vec2-large-xlsr-53-telugu": [
+    "the repository has no safetensors weights"
+  ],
+  "ivrit-ai/whisper-large-v3-turbo-ct2": [
+    "library 'ctranslate2' is not allowed"
+  ],
+  "onnx-community/whisper-large-v3-turbo": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "mudler/parakeet-cpp-gguf": [
+    "library 'parakeet.cpp' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "NbAiLab/nb-wav2vec2-1b-bokmaal-v2": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "handy-computer/whisper-small-gguf": [
+    "library 'transcribe.cpp' is not allowed"
+  ],
+  "Xenova/whisper-small": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "handy-computer/Breeze-ASR-25-gguf": [
+    "library 'transcribe.cpp' is not allowed"
+  ],
+  "jonatasgrosman/wav2vec2-xls-r-1b-portuguese": [
+    "the repository has no safetensors weights"
+  ],
+  "nguyenvulebinh/wav2vec2-base-vietnamese-250h": [
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "handy-computer/granite-speech-5.0-470m-turboctc-gguf": [
+    "library 'transcribe.cpp' is not allowed"
+  ],
+  "nvidia/NVIDIA-Nemotron-3.5-Transcribe-30B-A4B": [
+    "library 'nemo' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "FluidInference/parakeet-realtime-eou-120m-coreml": [
+    "library 'nemo' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "FunAudioLLM/SenseVoiceSmall-GGUF-audiocpp": [
+    "library 'gguf' is not allowed"
+  ],
+  "Nairod785/Confucius4-R2T2-Q4_K_M-GGUF": [
+    "library 'transcribe.cpp' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "Harveenchadha/vakyansh-wav2vec2-tamil-tam-250": [
+    "the repository has no safetensors weights"
+  ],
+  "arijitx/wav2vec2-xls-r-300m-bengali": [
+    "the repository has no safetensors weights",
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "handy-computer/gigaam-v3-e2e-ctc-gguf": [
+    "library 'transcribe.cpp' is not allowed"
+  ],
+  "ggml-org/Qwen3-ASR-0.6B-GGUF": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "comodoro/wav2vec2-xls-r-300m-sk-cv8": [
+    "the repository has no safetensors weights"
+  ],
+  "nvidia/parakeet-ctc-1.1b": [
+    "library 'nemo' is not allowed"
+  ],
+  "jiwon65/whisper-small_korean-zeroth": [
+    "the repository has no safetensors weights"
+  ],
+  "gvs/wav2vec2-large-xlsr-malayalam": [
+    "the repository has no safetensors weights"
+  ],
+  "mesolitica/wav2vec2-xls-r-300m-mixed": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "facebook/wav2vec2-large-es-voxpopuli": [
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "infinitejoy/wav2vec2-large-xls-r-300m-welsh": [
+    "the repository has no safetensors weights",
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "facebook/wav2vec2-large-960h": [
+    "the repository has no safetensors weights"
+  ],
+  "onnx-community/whisper-tiny_timestamped": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "istupakov/gigaam-v3-onnx": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "nijatzeynalov/wav2vec2-large-mms-1b-azerbaijani-common_voice15.0": [
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "audeering/wav2vec2-large-robust-24-ft-age-gender": [
+    "licence 'cc-by-nc-sa-4.0' is not allowed"
+  ],
+  "alefiury/wav2vec2-large-xlsr-53-gender-recognition-librispeech": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "facebook/audiobox-aesthetics": [
+    "library 'None' is not allowed"
+  ],
+  "handy-computer/silero-vad-v6.2-gguf": [
+    "library 'transcribe.cpp' is not allowed"
+  ],
+  "audeering/wav2vec2-large-robust-12-ft-emotion-msp-dim": [
+    "licence 'cc-by-nc-sa-4.0' is not allowed"
+  ],
+  "OpenMuQ/MuQ-large-msd-iter": [
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "prithivMLmods/Common-Voice-Gender-Detection": [
+    "the Hub's security scan flagged checkpoint-3272/training_args.bin, checkpoint-3272/rng_state.pth"
+  ],
+  "onecxi/open-vakgyata": [
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "OpenMuQ/MuQ-MuLan-large": [
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "facebook/mms-lid-1024": [
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "speechbrain/lang-id-voxlingua107-ecapa": [
+    "library 'speechbrain' is not allowed"
+  ],
+  "handy-computer/lang-id-voxlingua107-ecapa-gguf": [
+    "library 'transcribe.cpp' is not allowed"
+  ],
+  "m-a-p/MERT-v1-330M": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "m-a-p/MERT-v1-95M": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "Jzuluaga/accent-id-commonaccent_ecapa": [
+    "library 'speechbrain' is not allowed"
+  ],
+  "superb/hubert-base-superb-er": [
+    "the repository has no safetensors weights"
+  ],
+  "Speech-Arena-2025/DF_Arena_1B_V_1": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'other' is not allowed"
+  ],
+  "justin1983/wav2vec2-base-finetuned-amd": [
+    "the repository has no safetensors weights"
+  ],
+  "facebook/mms-lid-4017": [
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "superb/wav2vec2-base-superb-er": [
+    "the repository has no safetensors weights"
+  ],
+  "mo-thecreator/Deepfake-audio-detection": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "Xenova/ast-finetuned-audioset-10-10-0.4593": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "audeering/wav2vec2-large-robust-6-ft-age-gender": [
+    "licence 'cc-by-nc-sa-4.0' is not allowed"
+  ],
+  "jakeBland/wav2vec-vm-finetune": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "facebook/mms-lid-256": [
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "dima806/english_accents_classification": [
+    "the Hub's security scan flagged checkpoint-14632/training_args.bin, checkpoint-14632/rng_state.pth, checkpoint-2195/training_args.bin, checkpoint-43671/rng_state.pth"
+  ],
+  "awsaf49/sonics-spectttra-alpha-120s": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "prithivMLmods/Common-Voice-Gender-Detection-ONNX": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "mispeech/ced-tiny": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "aufklarer/WeSpeaker-ResNet34-LM-MLX": [
+    "library 'mlx' is not allowed"
+  ],
+  "Jzuluaga/accent-id-commonaccent_xlsr-en-english": [
+    "library 'speechbrain' is not allowed"
+  ],
+  "superb/wav2vec2-large-superb-er": [
+    "the repository has no safetensors weights"
+  ],
+  "speechbrain/emotion-recognition-wav2vec2-IEMOCAP": [
+    "library 'speechbrain' is not allowed"
+  ],
+  "desert-ant-labs/uhm": [
+    "library 'litert' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "anantoj/wav2vec2-xls-r-300m-adult-child-cls": [
+    "the repository has no safetensors weights"
+  ],
+  "speechbrain/spkrec-xvect-voxceleb": [
+    "library 'speechbrain' is not allowed"
+  ],
+  "aufklarer/Qwen3-ForcedAligner-0.6B-4bit": [
+    "library 'mlx' is not allowed"
+  ],
+  "alkove-ai/alkove-timbre-1": [
+    "library 'alkove' is not allowed"
+  ],
+  "facebook/mms-lid-126": [
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "mispeech/ced-base": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "3loi/SER-Odyssey-Baseline-WavLM-Multi-Attributes": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "facebook/mms-lid-2048": [
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "Alice-Sabrina-Ivy/voice-gender-classifier-onnx-q8-v2": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "mudler/ced-gguf": [
+    "library 'ced.cpp' is not allowed"
+  ],
+  "bookbot/distil-wav2vec2-adult-child-cls-37m": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "MelodyMachine/Deepfake-audio-detection-V2": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "ehcalabres/wav2vec2-lg-xlsr-en-speech-emotion-recognition": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "onnx-community/wav2vec2-base-Speech_Emotion_Recognition-ONNX": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "aufklarer/Silero-VAD-v6.2.1-MLX": [
+    "library 'mlx' is not allowed"
+  ],
+  "espnet/voxcelebs12_rawnet3": [
+    "library 'espnet' is not allowed"
+  ],
+  "musetric/beat-this-onnx": [
+    "library 'onnxruntime-web' is not allowed"
+  ],
+  "Gustking/wav2vec2-large-xlsr-deepfake-audio-classification": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "espnet/voxcelebs12_ecapa_wavlm_joint": [
+    "library 'espnet' is not allowed"
+  ],
+  "superb/wav2vec2-base-superb-ks": [
+    "the repository has no safetensors weights"
+  ],
+  "superb/hubert-large-superb-er": [
+    "the repository has no safetensors weights"
+  ],
+  "litert-community/MediaPipe-AudioClassifier-YAMNet": [
+    "library 'litert' is not allowed"
+  ],
+  "orcasound/orcahello-srkw-detector-v1": [
+    "library 'orcahello' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "mlx-community/silero-vad-v6": [
+    "library 'mlx-audio' is not allowed"
+  ],
+  "onnx-community/ast-finetuned-audioset-10-10-0.4593-ONNX": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "mtg-upf/discogs-maest-30s-pw-129e-519l": [
+    "the model declares no licence"
+  ],
+  "pipecat-ai/voice-reader": [
+    "library 'onnx' is not allowed"
+  ],
+  "ronyfadel/voxlingua107-coreml": [
+    "library 'coreml' is not allowed"
+  ],
+  "amiriparian/ExHuBERT": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'cc-by-nc-sa-4.0' is not allowed"
+  ],
+  "waveletdeboshir/whisper-base-ser-dusha": [
+    "the model declares no licence"
+  ],
+  "mispeech/ced-mini": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "awsaf49/sonics-spectttra-beta-120s": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "griko/gender_cls_svm_ecapa_voxceleb": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights",
+    "the Hub's security scan flagged scaler.joblib"
+  ],
+  "funasr/campplus": [
+    "library 'funasr' is not allowed"
+  ],
+  "AI-Music-Detection/ai_music_detection_large_60s": [
+    "the model declares no licence",
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "awsaf49/sonics-spectttra-gamma-5s": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "alkove-ai/alkove-timbre-1-preview": [
+    "library 'alkove' is not allowed"
+  ],
+  "waiv/FinVoc2Vec": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "tiantiaf/whisper-large-v3-narrow-accent": [
+    "licence 'openrail' is not allowed"
+  ],
+  "mispeech/dasheng-base": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "prj-beatrice/utmos22-torch-native": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "awsaf49/sonics-spectttra-gamma-120s": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "mtg-upf/discogs-maest-30s-pw-129e": [
+    "licence 'cc-by-nc-sa-4.0' is not allowed"
+  ],
+  "bookbot/wav2vec2-xls-r-adult-child-cls": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "anyreach-ai/dualturn-qwen2.5-mimi-0.5B": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "anton-l/wav2vec2-random-tiny-classifier": [
+    "the repository has no safetensors weights",
+    "the model declares no licence"
+  ],
+  "awsaf49/sonics-spectttra-alpha-5s": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "DBD-research-group/AST-BirdSet-XCL": [
+    "the model declares no licence"
+  ],
+  "thelou1s/yamnet": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "awsaf49/sonics-spectttra-beta-5s": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "DBD-research-group/AudioProtoPNet-5-BirdSet-XCL": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "DBD-research-group/AudioProtoPNet-20-BirdSet-XCL": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "ylacombe/accent-classifier": [
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "xmj2002/hubert-base-ch-speech-emotion-recognition": [
+    "the repository has no safetensors weights"
+  ],
+  "firdhokk/speech-emotion-recognition-with-openai-whisper-large-v3": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "DBD-research-group/Bird-MAE-Huge": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "musetric/chordmini-onnx": [
+    "library 'onnxruntime-web' is not allowed"
+  ],
+  "zencastr/laughter-detection": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "mlx-community/silero-vad": [
+    "library 'mlx-audio' is not allowed"
+  ],
+  "TuneJury/tunejury": [
+    "library 'tunejury' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "cstr/beat-this-GGUF": [
+    "library 'crispasr' is not allowed"
+  ],
+  "audio-cpp/Audio-Decision": [
+    "library 'audio.cpp' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "tiantiaf/voxlect-french-dialect-whisper-small": [
+    "licence 'openrail' is not allowed"
+  ],
+  "mispeech/dasheng-0.6B": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "AbijahKaj/whisper-telephony-amd": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "dima806/music_genres_classification": [
+    "the Hub's security scan flagged checkpoint-4800/rng_state.pth, checkpoint-2600/rng_state.pth, training_args.bin, checkpoint-2600/training_args.bin"
+  ],
+  "DBD-research-group/Wav2Vec2-Base-BirdSet-XCL": [
+    "the model declares no licence"
+  ],
+  "tiantiaf/whisper-large-v3-broad-accent": [
+    "licence 'openrail' is not allowed"
+  ],
+  "aufklarer/Pyannote-Community-1-CoreML": [
+    "library 'coremltools' is not allowed"
+  ],
+  "laion/audio-data-filter": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'other' is not allowed"
+  ],
+  "charcot-ai/marimba": [
+    "library 'marimba' is not allowed"
+  ],
+  "mtg-upf/discogs-maest-30s-pw-73e-ts": [
+    "licence 'cc-by-nc-sa-4.0' is not allowed"
+  ],
+  "AntResearch/AntSpeaker": [
+    "library 'mect' is not allowed",
+    "licence 'cc-by-nc-sa-4.0' is not allowed"
+  ],
+  "FluidInference/campplus-coreml": [
+    "library 'coreml' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "onnx-community/Speech-Emotion-Classification-ONNX": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "somosnlp-hackathon-2022/wav2vec2-base-finetuned-sentiment-classification-MESD": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "KELONMYOSA/wav2vec2-xls-r-300m-emotion-ru": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "samthehugenerd/Smart-Turn-Topo": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "bookbot/wav2vec2-adult-child-cls": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "alkove-ai/alkove-spot-1": [
+    "library 'alkove' is not allowed"
+  ],
+  "facebook/mms-lid-512": [
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "mispeech/ced-small": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "cstr/btc-chords-GGUF": [
+    "library 'crispasr' is not allowed",
+    "licence 'cc-by-nc-sa-4.0' is not allowed"
+  ],
+  "7wolf/wav2vec2-base-gender-classification": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "tiantiaf/wavlm-large-narrow-accent": [
+    "licence 'openrail' is not allowed"
+  ],
+  "speechbrain/lang-id-commonlanguage_ecapa": [
+    "library 'speechbrain' is not allowed"
+  ],
+  "mispeech/dasheng-1.2B": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "zhudi2825/MuQ-Eval-A1": [
+    "library 'pytorch' is not allowed"
+  ],
+  "UMUTeam/w2v-bert-emotion-es": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "gaunernst/vit_base_patch16_1024_128.audiomae_as2m_ft_as20k": [
+    "library 'timm' is not allowed"
+  ],
+  "musetric/skey-onnx": [
+    "library 'onnxruntime-web' is not allowed"
+  ],
+  "hzhongresearch/yamnetp_ahead_ds": [
+    "library 'keras' is not allowed",
+    "licence 'cc-by-sa-4.0' is not allowed"
+  ],
+  "cstr/titanet-large-GGUF": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "3loi/SER-Odyssey-Baseline-WavLM-Categorical": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "desert-ant-labs/ear": [
+    "library 'litert' is not allowed",
+    "licence 'other' is not allowed"
+  ],
+  "FireRedTeam/FireRedLID": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "cstr/wespeaker-resnet34-lm-GGUF": [
+    "library 'ggml' is not allowed"
+  ],
+  "cstr/ecapa-lid-107-GGUF": [
+    "library 'speechbrain' is not allowed"
+  ],
+  "padmalcom/wav2vec2-large-nonverbalvocalization-classification": [
+    "the repository has no safetensors weights",
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "tiantiaf/wavlm-large-age-sex": [
+    "licence 'openrail' is not allowed"
+  ],
+  "onnx-community/Musical-Instrument-Classification-ONNX": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "handy-computer/smart-turn-v3.2-gguf": [
+    "library 'transcribe.cpp' is not allowed"
+  ],
+  "abhishtagatya/wav2vec2-base-960h-itw-deepfake": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "DBD-research-group/Bird-MAE-Large": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "DBD-research-group/Bird-MAE-Base": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "Jzuluaga/accent-id-commonaccent_xlsr-es-spanish": [
+    "library 'speechbrain' is not allowed"
+  ],
+  "thangtrungnguyen/vietnamese-regional-accent-classification-model": [
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "TalTechNLP/voxlingua107-epaca-tdnn": [
+    "library 'speechbrain' is not allowed"
+  ],
+  "Bhaveen/Musical-Instrument-Classification": [
+    "the Hub's security scan flagged checkpoint-1800/rng_state.pth, checkpoint-1800/training_args.bin"
+  ],
+  "cstr/tabcnn-GGUF": [
+    "library 'gguf' is not allowed"
+  ],
+  "Arm/neudecide-int4-executorch": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "mythicinfinity/speech-truncation-detection-12M": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "StanislavKo28/music_moods_classification": [
+    "library 'None' is not allowed",
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "davethaler/whale-call-detector": [
+    "the Hub's security scan flagged checkpoint-400/rng_state.pth, checkpoint-560/rng_state.pth, checkpoint-440/training_args.bin, checkpoint-800/rng_state.pth, checkpoint-40/rng_state.pth, checkpoint-680/rng_state.pth, checkpoint-184/rng_state.pth, checkpoint-230/rng_state.pth, checkpoint-480/rng_state.pth, checkpoint-120/rng_state.pth, checkpoint-357/rng_state.pth, checkpoint-760/rng_state.pth, checkpoint-46/rng_state.pth, checkpoint-520/rng_state.pth, checkpoint-100/rng_state.pth, checkpoint-120/training_args.bin, checkpoint-205/rng_state.pth, checkpoint-280/rng_state.pth, checkpoint-720/rng_state.pth, checkpoint-640/rng_state.pth, checkpoint-440/rng_state.pth, checkpoint-600/rng_state.pth, checkpoint-306/rng_state.pth, checkpoint-160/rng_state.pth, checkpoint-360/rng_state.pth, checkpoint-320/rng_state.pth, checkpoint-280/training_args.bin, checkpoint-123/training_args.bin, checkpoint-408/rng_state.pth, checkpoint-80/rng_state.pth, checkpoint-138/rng_state.pth"
+  ],
+  "Om-Parab/distilhubert-finetuned-audio-deepfake-in-the-wild": [
+    "the model declares no licence"
+  ],
+  "nxp/micro-speech-lstm-imx": [
+    "library 'litert' is not allowed"
+  ],
+  "MattyB95/AST-ASVspoof5-Synthetic-Voice-Detection": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "tiantiaf/wavlm-large-msp-podcast-emotion-dim": [
+    "licence 'openrail' is not allowed"
+  ],
+  "Bagus/wav2vec2-xlsr-japanese-speech-emotion-recognition": [
+    "the model declares no licence",
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "wsntxxn/cnn8rnn-audioset-sed": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "tiantiaf/voxlect-english-dialect-whisper-large-v3": [
+    "licence 'openrail' is not allowed"
+  ],
+  "Xenova/wav2vec2-large-xlsr-53-gender-recognition-librispeech": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "cstr/silero-lid-lang95-GGUF": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "anton-l/wav2vec2-base-superb-sv": [
+    "the repository has no safetensors weights"
+  ],
+  "aufklarer/WeSpeaker-ResNet34-LM-CoreML": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "classla/wav2vecbert2-filledPause": [
+    "library 'None' is not allowed",
+    "the Hub's security scan flagged training_args.bin, rng_state.pth"
+  ],
+  "aufklarer/ReDimNet2-B6-CoreML": [
+    "library 'coreml' is not allowed"
+  ],
+  "cstr/mt3-GGUF": [
+    "library 'ggml' is not allowed"
+  ],
+  "auriankelen/matpac_music": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "bookbot/distil-ast-audioset": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "TUaxhuiax/filesystem_terminal_huggingface_5007_sonora_release_k7x2": [
+    "library 'None' is not allowed"
+  ],
+  "mtg-upf/discogs-maest-10s-pw-129e": [
+    "licence 'cc-by-nc-sa-4.0' is not allowed"
+  ],
+  "cstr/basic-pitch-GGUF": [
+    "library 'ggml' is not allowed"
+  ],
+  "Aniemore/wav2vec2-xlsr-53-russian-emotion-recognition": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "aufklarer/Smart-Turn-v3.2-CoreML": [
+    "library 'coreml' is not allowed"
+  ],
+  "qualcomm/YamNet": [
+    "library 'pytorch' is not allowed"
+  ],
+  "duclvQ/smad": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "saurabhati/DASS_medium_AudioSet_50.2": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "alkove-ai/alkove-spot-1-preview": [
+    "library 'alkove' is not allowed"
+  ],
+  "lofcz/ai-music-detector": [
+    "library 'None' is not allowed"
+  ],
+  "tiantiaf/whisper-large-v3-msp-podcast-emotion": [
+    "licence 'openrail' is not allowed"
+  ],
+  "superb/hubert-base-superb-sid": [
+    "the repository has no safetensors weights"
+  ],
+  "aufklarer/CamPlusPlus-Speaker-CoreML": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "gertelrina/aadd": [
+    "library 'pytorch' is not allowed"
+  ],
+  "ardneebwar/wav2vec2-animal-sounds-finetuned-hubert-finetuned-animals": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "DBD-research-group/AudioProtoPNet-10-BirdSet-XCL": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "superb/hubert-base-superb-ks": [
+    "the repository has no safetensors weights"
+  ],
+  "DavidCombei/wavLM-base-Deepfake_V2": [
+    "the repository has no safetensors weights",
+    "the model declares no licence",
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "AustinXiao/voxturn": [
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "prj-beatrice/utmosv2-torch-native": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'other' is not allowed"
+  ],
+  "tvosch/Qwen3-ASR-0.6B-Jev-Dutch": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "rmayormartins/speech-accent-pt-br-classifier": [
+    "licence 'ecl-2.0' is not allowed"
+  ],
+  "aufklarer/Qwen3-ForcedAligner-0.6B-CoreML-INT8": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "Mappyzza/sortformer-v2-ccby-gguf": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "tiantiaf/voxlect-spanish-dialect-whisper-large-v3": [
+    "licence 'openrail' is not allowed"
+  ],
+  "Hemgg/Deepfake-audio-detection": [
+    "the Hub's security scan flagged training_args.bin"
+  ],
+  "aufklarer/Sortformer-Diarization-CoreML": [
+    "library 'coreml' is not allowed"
+  ],
+  "cstr/piano-transcription-GGUF": [
+    "library 'None' is not allowed",
+    "the repository has no safetensors weights"
+  ],
+  "alefiury/wav2vec2-xls-r-300m-pt-br-spontaneous-speech-emotion-recognition": [
+    "the repository has no safetensors weights"
+  ],
+  "tuyentinh22/alo-bong-wakeword": [
+    "library 'tflite' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "ernensbjorn/perch-v2-int8-tflite": [
+    "library 'tflite' is not allowed"
+  ],
+  "litert-community/Basic-Pitch-LiteRT": [
+    "library 'litert' is not allowed"
+  ],
+  "tiantiaf/wavlm-large-categorical-emotion": [
+    "licence 'openrail' is not allowed"
+  ],
+  "onnx-community/wav2vec2-base-superb-er-ONNX": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "tiantiaf/wavlm-large-voice-quality": [
+    "licence 'openrail' is not allowed"
+  ],
+  "thangquang09/wav2vec2-base-vi-accent-classification": [
+    "library 'None' is not allowed"
+  ],
+  "onnx-community/wav2vec2-emotion-recognition-ONNX": [
+    "library 'transformers.js' is not allowed"
+  ],
+  "tiantiaf/voxlect-spanish-dialect-whisper-small": [
+    "licence 'openrail' is not allowed"
+  ],
+  "Scicom-intl/Melati-AudioSet-EAT-Large": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs"
+  ],
+  "sarulab-speech/UTMOST": [
+    "library 'pytorch' is not allowed",
+    "licence 'cc-by-nc-4.0' is not allowed"
+  ],
+  "SpeechAntiSpoofingBenchmarks/DF_Arena_1B_V_1": [
+    "the model needs code from its repository (trust_remote_code), which the loader never runs",
+    "licence 'other' is not allowed"
+  ]
+}
