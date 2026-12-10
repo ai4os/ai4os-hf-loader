@@ -63,6 +63,19 @@ def test_predict_audio_passes_bytes(
     assert calls[0][0] == b"RIFFdata"
 
 
+def test_predict_video_passes_the_path(
+    make_info, hub_returns, fake_pipeline, tmp_path
+):
+    hub_returns(make_info(pipeline_tag="video-classification"))
+    calls = fake_pipeline(lambda d, **k: [{"label": "dance", "score": 1.0}])
+    path = tmp_path / "clip.mp4"
+    path.write_bytes(b"video")
+
+    hfloader.predict(input_file=str(path))
+
+    assert calls[0][0] == str(path)
+
+
 def test_missing_file(make_info, hub_returns, fake_pipeline):
     hub_returns(make_info(pipeline_tag="object-detection"))
     fake_pipeline(lambda d, **k: [])

@@ -34,13 +34,14 @@ Usage::
 import argparse
 import collections
 import dataclasses
+import itertools
 import json
 import logging
 import re
 import sys
 import time
 
-from hfloader import config, hub, tasks
+from hfloader import backends, config, hub, tasks
 
 logger = logging.getLogger(__name__)
 
@@ -65,12 +66,27 @@ def _list_models(api, task, limit):
     filters match tags, and e.g. every timm model is also tagged
     "transformers"), so the library is checked on each result instead.
     """
-    kwargs = {"pipeline_tag": task, "sort": "downloads", "limit": limit}
+    return itertools.chain.from_iterable(
+        _list_hub_task(api, name, limit) for name in tasks.hub_task_names(task)
+    )
+
+
+def _list_hub_task(api, name, limit):
+    """The models the Hub lists under one task name (pipeline_tag)."""
+    kwargs = {"pipeline_tag": name, "sort": "downloads", "limit": limit}
     try:
         # Older huggingface_hub versions sort ascending without this.
         return iter(api.list_models(direction=-1, **kwargs))
     except TypeError:  # newer versions always sort descending
         return iter(api.list_models(**kwargs))
+
+
+def _default_library(task):
+    """An allowed library that can serve `task`, for models that name none."""
+    for library in backends.libraries_for_task(task):
+        if library in config.ALLOWED_LIBRARIES:
+            return library
+    return None
 
 
 def _precheck(candidate, task):
@@ -85,7 +101,7 @@ def _precheck(candidate, task):
     spec = dataclasses.replace(
         spec,
         task=task,
-        library=spec.library or next(iter(config.ALLOWED_LIBRARIES), None),
+        library=spec.library or _default_library(task),
         license=spec.license or next(iter(config.ALLOWED_LICENSES), None),
         has_safetensors=True,
         size_bytes=None,

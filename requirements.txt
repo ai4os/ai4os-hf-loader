@@ -12,7 +12,16 @@ safetensors
 numpy
 pillow
 
-# Needed by part of the models
-timm            # vision models with timm backbones (e.g. DETR)
+# Backends for other Hub libraries (hfloader/backends.py)
+timm>=1.0                    # timm models; also timm backbones in transformers
+                             # (e.g. DETR). Tested with 1.0.31 ("local-dir:")
+sentence-transformers>=3.0   # sentence-transformers models
+
+# Needed by part of the models and tasks
 sentencepiece   # tokenizers of many multilingual models
 protobuf
+pandas          # table-question-answering
+av              # video-classification (PyAV decodes the video)
+torchcodec      # video-classification with models that have a video
+                # processor (e.g. V-JEPA 2); its version must match torch
+pytesseract     # document-question-answering (OCR; needs tesseract-ocr)

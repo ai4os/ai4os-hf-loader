@@ -92,3 +92,19 @@ def test_ui_follows_describe(make_info, hub_returns):
     option = info["options"]["aggregation_strategy"]
     assert option["choices"] == ["none", "simple", "first", "average", "max"]
     assert "acme/tiny-model" in ui.header_markdown(info)
+
+
+def test_audio_file_saves_the_wav():
+    import base64
+
+    answer = {
+        "predictions": {
+            "format": "wav",
+            "data": base64.b64encode(b"RIFFwav").decode("ascii"),
+        }
+    }
+    path = ui.audio_file(answer)
+    with open(path, "rb") as file:
+        assert file.read() == b"RIFFwav"
+    assert ui.audio_file({"predictions": [{"label": "x"}]}) is None
+    assert ui.audio_file({"error": "boom"}) is None

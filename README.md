@@ -4,6 +4,17 @@ Deploy models from the [Hugging Face Hub](https://huggingface.co/models) on the
 [AI4OS / AI4EOSC](https://dashboard.cloud.ai4eosc.eu) platform with one click,
 without writing a module for each model.
 
+This loader is an adaptation of the
+[Hugging Face Inference Toolkit](https://github.com/huggingface/huggingface-inference-toolkit)
+(the server behind Hugging Face Inference Endpoints) to the AI4OS platform.
+It keeps the toolkit's idea: one container image serves any Hub model, chosen
+with environment variables (model, version, task) and run through the
+library's own pipeline. It adapts it to the platform: the DEEPaaS API and a
+web UI with a form per task, the dashboard catalogue, FAIR4ML metadata, and
+checks on every model before it is loaded. Unlike the toolkit, it never runs
+code or installs packages from a custom model repository (`handler.py`,
+`requirements.txt`, remote code).
+
 ## What a user does
 
 1. In the dashboard's **Tools** catalogue, the user opens *Hugging Face model loader*
@@ -11,12 +22,17 @@ without writing a module for each model.
 2. In the form, they either pick a model from the **Hugging Face model** dropdown,
    or type any other public model in **Custom Hugging Face model (advanced)**,
    as `owner/name` (`dslim/bert-base-NER`) or as the link to its page
-   (`https://huggingface.co/dslim/bert-base-NER`).
+   (`https://huggingface.co/dslim/bert-base-NER`). For a custom model they may
+   also choose a **version** (a branch, a tag such as `v1.0`, a pull request
+   `refs/pr/3` or a commit), or paste a link to one
+   (`https://huggingface.co/dslim/bert-base-NER/tree/v1.0`). The version is
+   checked and deployed; without one, the current version is used.
 3. The platform checks a custom model before deploying it. If it is not
    suitable, the form says why (for example: *its task 'text-generation' is not
    supported; it has no safetensors weights*).
 4. The deployment opens a **web UI** (port 80) with the right input for the
-   model: an image upload, a text box or an audio upload, plus the task's options.
+   model: an image, audio or video upload or a text box, plus the task's
+   options.
    The same model is available through the **DEEPaaS API** (port 5000).
 
 Every answer names the exact model version that produced it:
@@ -49,7 +65,7 @@ Every answer names the exact model version that produced it:
                                                 │
                                                 ▼  Nomad job with MODEL_NAME,
                                                    MODEL_REVISION (commit), HF_TASK
- Container: checks the model again ─► downloads safetensors at that commit ─► pipeline()
+ Container: checks the model again ─► downloads safetensors at that commit ─► backend
             └─► DEEPaaS API :5000  +  Gradio web UI :80
 ```
 
@@ -64,8 +80,8 @@ A model is served only if **all** of these hold (`hfloader/hub.py`):
 
 | Rule | Why |
 |---|---|
-| Its task is one of the ten below | Each task needs an input form and an adapter (`hfloader/tasks.py`) |
-| Its library is `transformers` | `pipeline()` can load it with no extra code |
+| Its library is `transformers`, `timm` or `sentence-transformers` | Each library needs a backend that loads it with no extra code (`hfloader/backends.py`) |
+| Its task is one of those below, for its library | Each task needs an input form and an adapter (`hfloader/tasks.py`) |
 | It is public and not disabled | Gated models need a token (`HF_TOKEN`), not supported on the platform yet |
 | It needs no code from its repository | `trust_remote_code` is never enabled: that code would run unreviewed |
 | It has `safetensors` weights | Pickle weights (`.bin`, `.pt`) can run code when loaded; only safetensors are loaded |
@@ -73,22 +89,42 @@ A model is served only if **all** of these hold (`hfloader/hub.py`):
 | Its weights are at most 5 GB | Fits the platform's CPU/GPU nodes |
 | The Hub's security scans found nothing unsafe in its files | Malware and pickle scans (`unsafe` or `caution` on a loadable file) |
 
-| Task | Input | Options | Example model |
-|---|---|---|---|
-| image-classification | image | `top_k` | `google/vit-base-patch16-224` |
-| object-detection | image | `threshold` | `facebook/detr-resnet-50` |
-| image-segmentation | image | `threshold` (masks as base64 PNG) | `facebook/detr-resnet-50-panoptic` |
-| text-classification | text | `top_k` | `distilbert/distilbert-base-uncased-finetuned-sst-2-english` |
-| token-classification | text | `aggregation_strategy` | `dslim/bert-base-NER` |
-| fill-mask | text | `top_k` | `google-bert/bert-base-uncased` |
-| zero-shot-classification | text | `candidate_labels`, `multi_label` | `facebook/bart-large-mnli` |
-| feature-extraction | text | `pooling` | `sentence-transformers/all-MiniLM-L6-v2` |
-| automatic-speech-recognition | audio | `return_timestamps`, `chunk_length_s` | `openai/whisper-tiny` |
-| audio-classification | audio | `top_k` | `superb/wav2vec2-base-superb-ks` |
+| Task | Libraries | Input | Options | Example model |
+|---|---|---|---|---|
+| image-classification | transformers, timm | image | `top_k` | `google/vit-base-patch16-224`, `timm/resnet50.a1_in1k` |
+| object-detection | transformers | image | `threshold` | `facebook/detr-resnet-50` |
+| image-segmentation | transformers | image | `threshold` (masks as base64 PNG) | `facebook/detr-resnet-50-panoptic` |
+| zero-shot-image-classification | transformers | image | `candidate_labels`, `hypothesis_template` | `google/siglip-base-patch16-224` |
+| zero-shot-object-detection | transformers | image | `candidate_labels`, `threshold`, `top_k` | `google/owlvit-base-patch32` |
+| depth-estimation | transformers | image | – (depth map as base64 PNG + statistics) | `depth-anything/Depth-Anything-V2-Small-hf` |
+| image-feature-extraction | transformers | image | `pooling` | `facebook/dinov2-small` |
+| text-classification | transformers | text | `top_k` | `distilbert/distilbert-base-uncased-finetuned-sst-2-english` |
+| token-classification | transformers | text | `aggregation_strategy` | `dslim/bert-base-NER` |
+| fill-mask | transformers | text | `top_k` | `google-bert/bert-base-uncased` |
+| zero-shot-classification | transformers | text | `candidate_labels`, `multi_label` | `facebook/bart-large-mnli` |
+| feature-extraction | transformers, sentence-transformers | text | `pooling` | `sentence-transformers/all-MiniLM-L6-v2` |
+| sentence-similarity | sentence-transformers | text | `sentences` (one per line) | `sentence-transformers/all-MiniLM-L6-v2` |
+| automatic-speech-recognition | transformers | audio | `return_timestamps`, `chunk_length_s` | `openai/whisper-tiny` |
+| audio-classification | transformers | audio | `top_k` | `superb/wav2vec2-base-superb-ks` |
+| zero-shot-audio-classification | transformers | audio | `candidate_labels`, `hypothesis_template` | `laion/clap-htsat-fused` (tagged audio-classification on the Hub: set `HF_TASK`) |
+| table-question-answering | transformers | text (the question) | `table` (CSV) | `google/tapas-large-finetuned-wtq` (TAPAS only: transformers 5 removed TAPEX) |
+| document-question-answering | transformers | image | `question`, `top_k` (OCR with Tesseract for LayoutLM-like models) | `impira/layoutlm-document-qa` |
+| image-text-to-text | transformers | image | `prompt`, `max_new_tokens` | `HuggingFaceTB/SmolVLM-256M-Instruct` |
+| mask-generation | transformers | image | `points_per_batch`, `pred_iou_thresh`, `top_k` (masks as base64 PNG) | `facebook/sam-vit-base` |
+| text-to-audio | transformers | text | – (audio as base64 WAV, playable in the web UI) | `kakao-enterprise/vits-ljs` (tagged text-to-speech) |
+| video-classification | transformers | video | `top_k` | `facebook/vjepa2-vitl-fpc16-256-ssv2` |
 
-The example models illustrate each task; check them against the rules before
-relying on them. Chat models (text generation) are left out on purpose: the
-platform serves them with vLLM in its separate LLM tool.
+The example models passed the rules when this was written (they are the
+models of `scripts/try_tasks.py`). For a `sentence-transformers` model the embedding uses the
+model's own pooling. Not offered:
+
+* text generation (chat models): the platform serves them with vLLM in its
+  separate LLM tool;
+* any-to-any (general multimodal generation) and keypoint matching (it needs
+  two images per request);
+* summarization, translation and image captioning: transformers 5 removed
+  those pipelines (image-text-to-text covers captioning);
+* image generation (`diffusers`): planned, see below.
 
 ## The catalogue (`models/filtered_models.json`)
 
@@ -155,9 +191,6 @@ docker run --rm -p 5000:5000 -p 8080:80 -e MODEL_NAME=dslim/bert-base-NER \
 To run a model exactly as the platform would, also set `MODEL_REVISION` (the
 commit SHA) and `HF_TASK`.
 
-for the UI. The Docker image is a Linux/CUDA image and runs slowly under emulation
-on Apple Silicon.
-
 ## Configuration
 
 All settings are environment variables (`hfloader/config.py`).
@@ -170,7 +203,7 @@ All settings are environment variables (`hfloader/config.py`).
 | `HF_TOKEN` | none | Access token, for gated models and higher rate limits |
 | `HF_HOME` | `/srv/hf-cache` (Docker) | Download folder; on shared storage, each model downloads once |
 | `HFLOADER_DEVICE` | `auto` | `auto`, `cpu`, `cuda`, `cuda:1`, ... |
-| `HFLOADER_ALLOWED_LIBRARIES` | `transformers` | Comma-separated Hub library names |
+| `HFLOADER_ALLOWED_LIBRARIES` | `transformers,timm,sentence-transformers` | Comma-separated Hub library names |
 | `HFLOADER_ALLOWED_LICENSES` | permissive licences | Comma-separated Hub licence ids, `*` for any |
 | `HFLOADER_MAX_MODEL_SIZE_GB` | `5` | Largest weights accepted |
 | `HFLOADER_ENFORCE_ELIGIBILITY` | `true` | Refuse models that break the rules |
@@ -193,12 +226,13 @@ hfloader/            the loader
   config.py          settings from environment variables
   hub.py             model metadata and eligibility rules
   tasks.py           one adapter per task (to add a task: one function + one TaskSpec)
+  backends.py        one backend per Hub library (load + run)
   filter_models.py   builds models/filtered_models.json
   metadata.py        FAIR4ML record
   ui.py              Gradio web UI, a client of the API
   __init__.py        warm(), predict(), describe()
 api/                 DEEPaaS interface (installed as hfloader.api)
-tests/               offline tests: no network, torch, transformers or gradio
+tests/               offline tests: no network, torch, timm, transformers or gradio
 .sqa/                CI test configuration (Jenkins)
 ```
 
@@ -206,25 +240,10 @@ tests/               offline tests: no network, torch, transformers or gradio
 pytest tests          # or: tox
 ```
 
-The tests use fake Hub data and fake pipelines, so they check the logic, not
-real models: before a release, deploy at least one model per input type
-(image, text, audio).
+`scripts/try_tasks.py`  test at least one model per input type
+(image, text, audio, video) and per library (transformers, timm,
+sentence-transformers) locally: it downloads one small model per
+task (chosen to pass the rules) and runs a prediction through the same code
+a deployment uses. `python scripts/try_tasks.py --list` shows the cases;
+`python scripts/try_tasks.py depth-estimation timm` runs some of them.
 
-**CI/CD.** `Jenkinsfile` (shared with the AI4Life loader) runs the checks in
-`.sqa/config.yml` (flake8, pytest with coverage, bandit) in a test container
-built from the checkout, then, for `main`, `dev`, `release/*` and tags, builds
-`Dockerfile` for that branch (it clones the branch from GitHub) and pushes the
-image named after this repository (`latest` from `main`). `JenkinsConstants.groovy` sets the base image for the upstream
-AI4OS-Hub pipeline.
-
-## Status and next steps
-
-- Before the first release: make this repository public (the dashboard reads
-  `ai4-metadata.yml` and the catalogue from GitHub), have it registered in the
-  platform's Jenkins, and rebuild `models/filtered_models.json` with the current
-  rules.
-- Open the pull requests to `ai4os/ai4-papi` (`dev`) and `ai4os/tools-catalog`,
-  then test on [dashboard.dev.ai4eosc.eu](https://dashboard.dev.ai4eosc.eu).
-- Later: choosing a version of a custom model (TODO in `ai4-papi`), checking a
-  model's package requirements before deployment, a shared download cache,
-  gated models with a token.

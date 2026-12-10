@@ -83,6 +83,22 @@ def call_predict(info, data, options, api_url=API_URL, session=requests):
         return {"error": response.text, "status": response.status_code}
 
 
+def audio_file(result):
+    """Save the WAV of a text-to-audio answer to a temporary file.
+
+    Returns its path (for the audio player), or None if there is no audio.
+    """
+    import base64
+    import tempfile
+
+    audio = (result or {}).get("predictions")
+    if not isinstance(audio, dict) or audio.get("format") != "wav":
+        return None
+    with tempfile.NamedTemporaryFile(suffix=".wav", delete=False) as file:
+        file.write(base64.b64decode(audio["data"]))
+    return file.name
+
+
 def header_markdown(info):
     """Model, task, licence and exact revision, for the top of the page."""
     sha = info.get("sha") or ""
@@ -122,8 +138,11 @@ def build_app(info):
 
     names = list(info.get("options", {}))
 
+    speaks = info.get("task") == "text-to-audio"
+
     def run(data, *values):
-        return call_predict(info, data, dict(zip(names, values)))
+        result = call_predict(info, data, dict(zip(names, values)))
+        return (result, audio_file(result)) if speaks else result
 
     with gr.Blocks(title=info["model_id"]) as app:
         gr.Markdown(header_markdown(info))
@@ -133,6 +152,8 @@ def build_app(info):
                     data = gr.Image(type="filepath", label="Image")
                 elif info["input_kind"] == "audio":
                     data = gr.Audio(type="filepath", label="Audio")
+                elif info["input_kind"] == "video":
+                    data = gr.Video(label="Video")
                 else:
                     hint = ""
                     if info.get("mask_token"):
@@ -143,8 +164,11 @@ def build_app(info):
                     for name in names
                 ]
                 button = gr.Button("Run", variant="primary")
-            result = gr.JSON(label="Result")
-        button.click(run, inputs=[data, *options], outputs=result)
+            with gr.Column():
+                outputs = [gr.JSON(label="Result")]
+                if speaks:
+                    outputs.append(gr.Audio(label="Audio", type="filepath"))
+        button.click(run, inputs=[data, *options], outputs=outputs)
     return app
 
 

@@ -3,7 +3,9 @@
 One container image serves any eligible model of the Hugging Face Hub. The
 model is chosen when the container starts, through the ``MODEL_NAME``
 environment variable, exactly like the ai4life loader does for the
-BioImage Model Zoo.
+BioImage Model Zoo. How it is loaded and run depends on its library
+(``transformers``, ``timm`` or ``sentence-transformers``); see
+``hfloader.backends``.
 
 Public functions used by the API (``api/__init__.py``):
 
@@ -16,7 +18,7 @@ Public functions used by the API (``api/__init__.py``):
 import logging
 import threading
 
-from hfloader import config, hub, metadata, tasks
+from hfloader import backends, config, hub, metadata, tasks
 
 logger = logging.getLogger(__name__)
 logger.setLevel(config.LOG_LEVEL)
@@ -26,7 +28,7 @@ _PIPELINE = None
 
 
 def _device():
-    """Return the device to run on, in the form `pipeline()` accepts."""
+    """Return the device to run on ("cpu", "cuda:0", ...)."""
     if config.DEVICE != "auto":
         return config.DEVICE
     import torch
@@ -35,30 +37,22 @@ def _device():
 
 
 def _build_pipeline(spec):
-    """Download (if needed) and load the model of `spec`."""
-    from transformers import pipeline
+    """Download (if needed) and load the model of `spec`.
 
+    The backend of the model's library does the work: a transformers
+    pipeline, a timm model or a SentenceTransformer (hfloader.backends).
+    """
+    backend = backends.for_spec(spec)
     device = _device()
     logger.info(
-        "Loading '%s' (task %s, revision %s) on %s",
+        "Loading '%s' (%s, task %s, revision %s) on %s",
         spec.model_id,
+        backend.library,
         spec.task,
         spec.sha or config.MODEL_REVISION or "main",
         device,
     )
-    return pipeline(
-        task=spec.task,
-        model=spec.model_id,
-        # Pin the commit the eligibility rules were checked on.
-        revision=spec.sha or config.MODEL_REVISION,
-        token=config.HF_TOKEN,
-        device=device,
-        # Never run code that comes with a model repository.
-        trust_remote_code=False,
-        # Load safetensors weights only, never pickle files, even if the
-        # repository also has them.
-        model_kwargs={"use_safetensors": True},
-    )
+    return backend.load(spec, device)
 
 
 def get_pipeline():
@@ -108,7 +102,12 @@ def _load_input(spec, options):
     upload = options.get("input_file")
     if upload is None:
         raise ValueError("The 'input_file' input is missing.")
-    return _load_image(upload) if kind == tasks.IMAGE else _load_audio(upload)
+    if kind == tasks.IMAGE:
+        return _load_image(upload)
+    if kind == tasks.VIDEO:
+        # the pipeline opens the file itself (with PyAV)
+        return str(_file_path(upload))
+    return _load_audio(upload)
 
 
 def predict(**options):
@@ -124,8 +123,9 @@ def predict(**options):
     spec = hub.get_model_spec()
     pipe = get_pipeline()
     data = _load_input(spec, options)
+    backend = backends.for_spec(spec)
     with _LOCK:  # one inference at a time on the shared model
-        predictions = tasks.run_task(spec.task, pipe, data, options)
+        predictions = backend.run(spec.task, pipe, data, options)
     return {
         "model": spec.model_id,
         "revision": spec.sha,

@@ -108,11 +108,43 @@ def test_gated_allowed_with_token(make_info):
     assert hub.check_eligibility(spec, allow_gated=True) == []
 
 
-def test_other_library_can_be_allowed(make_info):
+def test_timm_and_sentence_transformers_are_allowed(make_info):
+    timm = hub.spec_from_info(
+        make_info(library_name="timm", pipeline_tag="image-classification")
+    )
+    st = hub.spec_from_info(
+        make_info(
+            library_name="sentence-transformers",
+            pipeline_tag="sentence-similarity",
+        )
+    )
+    assert hub.check_eligibility(timm) == []
+    assert hub.check_eligibility(st) == []
+
+
+def test_library_can_be_turned_off(make_info):
+    spec = hub.spec_from_info(
+        make_info(library_name="timm", pipeline_tag="image-classification")
+    )
+    only = {"transformers"}
+    assert hub.check_eligibility(spec, allowed_libraries=only) == [
+        "library 'timm' is not allowed"
+    ]
+
+
+def test_task_must_be_served_by_the_library(make_info):
     spec = hub.spec_from_info(make_info(library_name="timm"))
-    assert hub.check_eligibility(spec) == ["library 'timm' is not allowed"]
-    allowed = {"transformers", "timm"}
-    assert hub.check_eligibility(spec, allowed_libraries=allowed) == []
+    assert hub.check_eligibility(spec) == [
+        "task 'text-classification' is not supported for 'timm' models"
+    ]
+
+
+def test_library_without_backend_is_refused(make_info):
+    spec = hub.spec_from_info(make_info(library_name="keras"))
+    allowed = {"transformers", "keras"}
+    assert hub.check_eligibility(spec, allowed_libraries=allowed) == [
+        "library 'keras' is not allowed"
+    ]
 
 
 def test_any_licence_with_star(make_info):
@@ -254,3 +286,23 @@ def test_scan_findings_on_loadable_files(make_info, level):
     entry = {"path": "pytorch_model.bin", "level": level}
     info = make_info(security_repo_status={"filesWithIssues": [entry]})
     assert hub.spec_from_info(info).files_with_issues == ("pytorch_model.bin",)
+
+
+def test_text_to_speech_is_text_to_audio(make_info):
+    spec = hub.spec_from_info(make_info(pipeline_tag="text-to-speech"))
+    assert spec.task == "text-to-audio"
+    assert hub.check_eligibility(spec) == []
+
+
+def test_table_models_must_be_tapas(make_info):
+    tapex = make_info(
+        pipeline_tag="table-question-answering", config={"model_type": "bart"}
+    )
+    tapas = make_info(
+        pipeline_tag="table-question-answering", config={"model_type": "tapas"}
+    )
+    assert hub.check_eligibility(hub.spec_from_info(tapex)) == [
+        "only TAPAS models can answer questions on tables "
+        "(this is a 'bart' model)"
+    ]
+    assert hub.check_eligibility(hub.spec_from_info(tapas)) == []

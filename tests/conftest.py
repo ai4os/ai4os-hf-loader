@@ -63,7 +63,9 @@ def clean_state(monkeypatch, tmp_path):
     monkeypatch.setattr(config, "ENFORCE_ELIGIBILITY", True)
     monkeypatch.setattr(config, "MAX_MODEL_SIZE_GB", 5.0)
     monkeypatch.setattr(
-        config, "ALLOWED_LIBRARIES", frozenset({"transformers"})
+        config,
+        "ALLOWED_LIBRARIES",
+        frozenset({"transformers", "timm", "sentence-transformers"}),
     )
     monkeypatch.setattr(config, "DEVICE", "cpu")
     monkeypatch.setattr(

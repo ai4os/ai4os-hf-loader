@@ -191,13 +191,31 @@ def test_new_hub_client_without_direction(make_info):
     assert "direction" not in api.list_calls[0]
 
 
-def test_other_libraries_can_be_allowed(make_info, monkeypatch):
-    monkeypatch.setattr(
-        config, "ALLOWED_LIBRARIES", frozenset({"transformers", "timm"})
+def test_timm_models_are_listed(make_info):
+    image = {"pipeline_tag": "image-classification"}
+    api = FakeApi(
+        [make_info(**image), make_info(id="timm/x", library_name="timm", **image)]
     )
-    api = FakeApi([make_info(), make_info(id="timm/x", library_name="timm")])
-    eligible, _ = filter_models.filter_task(api, "text-classification", 5)
+    eligible, _ = filter_models.filter_task(api, "image-classification", 5)
     assert len(eligible) == 2
+
+
+def test_library_can_be_turned_off(make_info, monkeypatch):
+    monkeypatch.setattr(config, "ALLOWED_LIBRARIES", frozenset({"transformers"}))
+    image = {"pipeline_tag": "image-classification"}
+    api = FakeApi(
+        [make_info(**image), make_info(id="timm/x", library_name="timm", **image)]
+    )
+    eligible, _ = filter_models.filter_task(api, "image-classification", 5)
+    assert len(eligible) == 1
+
+
+def test_default_library_serves_the_task():
+    assert filter_models._default_library("image-classification") == "transformers"
+    assert (
+        filter_models._default_library("sentence-similarity")
+        == "sentence-transformers"
+    )
 
 
 def test_summarise_groups_reasons():
@@ -344,3 +362,19 @@ def test_main_collection_mode(make_info, tmp_path, monkeypatch):
     assert code == 0
     assert json.loads(out.read_text())["uc/text"]["note"] == "UC1"
     assert json.loads(rej.read_text()) == {}
+
+
+def test_text_to_speech_models_are_listed_as_text_to_audio(make_info):
+    api = FakeApi(
+        [
+            make_info(id="a/music", pipeline_tag="text-to-audio"),
+            make_info(id="a/voice", pipeline_tag="text-to-speech"),
+        ]
+    )
+    eligible, _ = filter_models.filter_task(api, "text-to-audio", 5)
+    assert sorted(spec.model_id for spec in eligible) == ["a/music", "a/voice"]
+    assert all(spec.task == "text-to-audio" for spec in eligible)
+    assert [call["pipeline_tag"] for call in api.list_calls] == [
+        "text-to-audio",
+        "text-to-speech",
+    ]

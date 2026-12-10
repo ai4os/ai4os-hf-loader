@@ -64,12 +64,12 @@ HF_TOKEN = os.getenv("HF_TOKEN") or None
 # Refuse to load a model that breaks the rules below. Disable only for
 # offline deployments or for models you have reviewed yourself.
 ENFORCE_ELIGIBILITY = _env_bool("HFLOADER_ENFORCE_ELIGIBILITY", True)
-# Libraries (the Hub `library_name`) a model may be made with. Many image
-# models of the Hub are "timm" models; recent transformers versions can
-# load them too, but that is not tested here, so it is opt-in:
-# HFLOADER_ALLOWED_LIBRARIES="transformers,timm"
+# Libraries (the Hub `library_name`) a model may be made with. Each one
+# needs a backend in hfloader/backends.py. Leave one out to turn it off,
+# e.g. HFLOADER_ALLOWED_LIBRARIES="transformers"
 ALLOWED_LIBRARIES = _env_list(
-    "HFLOADER_ALLOWED_LIBRARIES", default=("transformers",)
+    "HFLOADER_ALLOWED_LIBRARIES",
+    default=("transformers", "timm", "sentence-transformers"),
 )
 # Licences (Hub identifiers) a model may have. "*" accepts any licence.
 ALLOWED_LICENSES = _env_list(

@@ -29,6 +29,7 @@ _FIELD_TYPES = {
 _FILE_HELP = {
     aimodel.tasks.IMAGE: "Image file (png, jpg, tiff, bmp...).",
     aimodel.tasks.AUDIO: "Audio file (wav, flac, mp3, ogg...).",
+    aimodel.tasks.VIDEO: "Video file (mp4, avi, mov, webm...).",
 }
 
 

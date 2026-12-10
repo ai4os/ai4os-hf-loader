@@ -24,12 +24,15 @@ ARG branch=main
 # Install Ubuntu packages
 # - gcc is needed in Pytorch images because deepaas installation might break otherwise (see docs)
 # - ffmpeg decodes the audio files of the audio tasks
+# - tesseract-ocr reads the words of documents for document question
+#   answering with LayoutLM-like models
 RUN DEBIAN_FRONTEND=noninteractive apt-get update && \
     apt-get install -y --no-install-recommends \
     gcc \
     git \
     curl \
     ffmpeg \
+    tesseract-ocr \
     && rm -rf /var/lib/apt/lists/*
 
 # Update python packages

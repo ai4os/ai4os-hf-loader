@@ -6,8 +6,10 @@ The Hugging Face Hub has no such guarantee. This module therefore decides,
 from the metadata of a repository alone, whether the loader can serve a
 model safely:
 
-* the task is one of ``hfloader.tasks.TASKS``,
-* the model is made with an allowed library (``transformers``),
+* the model is made with an allowed library that has a backend
+  (``transformers``, ``timm``, ``sentence-transformers``; see
+  ``hfloader.backends``),
+* its task is one of ``hfloader.tasks.TASKS`` and that backend serves it,
 * the repository is public, not disabled and (by default) not gated,
 * it needs no code from the repository (``trust_remote_code`` stays off),
 * it ships ``safetensors`` weights (no pickle files),
@@ -27,7 +29,7 @@ import re
 from dataclasses import dataclass
 from typing import Optional, Tuple
 
-from hfloader import config, tasks
+from hfloader import backends, config, tasks
 
 logger = logging.getLogger(__name__)
 logger.setLevel(config.LOG_LEVEL)
@@ -59,6 +61,8 @@ class ModelSpec:
     likes: Optional[int] = None
     last_modified: Optional[str] = None
     tags: Tuple[str, ...] = ()
+    # The architecture family from the model's config.json (e.g. "bert")
+    model_type: Optional[str] = None
     # Files the Hub's malware/pickle scanners flagged (empty if none, or if
     # the scan status was not requested)
     files_with_issues: Tuple[str, ...] = ()
@@ -167,7 +171,7 @@ def spec_from_info(info):
 
     return ModelSpec(
         model_id=getattr(info, "id", None) or getattr(info, "modelId"),
-        task=getattr(info, "pipeline_tag", None),
+        task=tasks.canonical_task(getattr(info, "pipeline_tag", None)),
         sha=getattr(info, "sha", None),
         library=getattr(info, "library_name", None),
         license=_license_of(info, tags),
@@ -182,6 +186,7 @@ def spec_from_info(info):
         likes=getattr(info, "likes", None),
         last_modified=last_modified,
         tags=tags,
+        model_type=repo_config.get("model_type"),
         files_with_issues=_files_with_issues(info),
     )
 
@@ -211,10 +216,26 @@ def check_eligibility(
         ]
 
     reasons = []
+    backend = backends.BACKENDS.get(spec.library)
     if spec.task not in tasks.TASKS:
         reasons.append(f"task '{spec.task}' is not supported")
-    if spec.library not in allowed_libraries:
+    elif backend is not None and spec.task not in backend.tasks:
+        reasons.append(
+            f"task '{spec.task}' is not supported for "
+            f"'{spec.library}' models"
+        )
+    if spec.library not in allowed_libraries or backend is None:
         reasons.append(f"library '{spec.library}' is not allowed")
+    if (
+        spec.task == "table-question-answering"
+        and spec.library == "transformers"
+        and spec.model_type not in (None, "tapas")
+    ):
+        # transformers 5 removed TAPEX; its pipeline runs TAPAS models only
+        reasons.append(
+            f"only TAPAS models can answer questions on tables "
+            f"(this is a '{spec.model_type}' model)"
+        )
     if spec.private:
         reasons.append("the repository is private")
     if spec.disabled:
@@ -297,7 +318,9 @@ def _offline_spec(model_id):
         return ModelSpec.from_dict(entry)
     if config.TASK_OVERRIDE:
         return ModelSpec(
-            model_id=model_id, task=config.TASK_OVERRIDE, verified=False
+            model_id=model_id,
+            task=tasks.canonical_task(config.TASK_OVERRIDE),
+            verified=False,
         )
     return None
 
@@ -332,7 +355,9 @@ def get_model_spec():
         )
 
     if config.TASK_OVERRIDE:
-        spec = dataclasses.replace(spec, task=config.TASK_OVERRIDE)
+        spec = dataclasses.replace(
+            spec, task=tasks.canonical_task(config.TASK_OVERRIDE)
+        )
     if spec.task is None:
         raise RuntimeError(
             f"Model '{model_id}' declares no task (pipeline_tag). "
