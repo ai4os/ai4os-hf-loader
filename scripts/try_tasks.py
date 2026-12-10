@@ -166,8 +166,9 @@ CASES = [
         "text:Hello from the AI4EOSC platform.",
         {},
         lambda r: f"{r['duration_s']} s of audio at {r['sampling_rate']} Hz",
-        "Tagged 'text-to-speech' on the Hub. VITS models may need "
-        "phonemizer and espeak (pip install phonemizer; brew install espeak).",
+        "Tagged 'text-to-speech' on the Hub. VITS models need phonemizer "
+        "and espeak-ng (in the Docker image; on a Mac: brew install "
+        "espeak-ng).",
     ),
     (
         "video-classification",

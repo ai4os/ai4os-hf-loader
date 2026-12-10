@@ -25,3 +25,4 @@ av              # video-classification (PyAV decodes the video)
 torchcodec      # video-classification with models that have a video
                 # processor (e.g. V-JEPA 2); its version must match torch
 pytesseract     # document-question-answering (OCR; needs tesseract-ocr)
+phonemizer      # text-to-audio with VITS models (needs espeak-ng); GPL-3.0

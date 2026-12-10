@@ -10,10 +10,10 @@ def dockerfile = 'Dockerfile'
 
 
 @Field
-def base_cpu_tag = '2.7.1-cuda12.6-cudnn9-runtime'
+def base_cpu_tag = '2.14.1-cuda12.6-cudnn9-runtime'
 
 @Field
-def base_gpu_tag = '2.7.1-cuda12.6-cudnn9-runtime'
+def base_gpu_tag = '2.14.1-cuda12.6-cudnn9-runtime'
 
 
 

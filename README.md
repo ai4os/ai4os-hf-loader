@@ -111,7 +111,7 @@ A model is served only if **all** of these hold (`hfloader/hub.py`):
 | document-question-answering | transformers | image | `question`, `top_k` (OCR with Tesseract for LayoutLM-like models) | `impira/layoutlm-document-qa` |
 | image-text-to-text | transformers | image | `prompt`, `max_new_tokens` | `HuggingFaceTB/SmolVLM-256M-Instruct` |
 | mask-generation | transformers | image | `points_per_batch`, `pred_iou_thresh`, `top_k` (masks as base64 PNG) | `facebook/sam-vit-base` |
-| text-to-audio | transformers | text | – (audio as base64 WAV, playable in the web UI) | `kakao-enterprise/vits-ljs` (tagged text-to-speech) |
+| text-to-audio | transformers | text | – (audio as base64 WAV, playable in the web UI) | `kakao-enterprise/vits-ljs` (tagged text-to-speech; VITS models use espeak-ng) |
 | video-classification | transformers | video | `top_k` | `facebook/vjepa2-vitl-fpc16-256-ssv2` |
 
 The example models passed the rules when this was written (they are the
@@ -247,3 +247,12 @@ task (chosen to pass the rules) and runs a prediction through the same code
 a deployment uses. `python scripts/try_tasks.py --list` shows the cases;
 `python scripts/try_tasks.py depth-estimation timm` runs some of them.
 
+## Third-party software
+
+The loader's own code is under the MIT licence (see `LICENSE`). The
+Docker image also contains separate programs and libraries under their own
+licences, among them FFmpeg (built with GPL components in Ubuntu), espeak-ng
+and phonemizer (GPL-3.0), Tesseract OCR (Apache-2.0), PyTorch (BSD-3-Clause)
+and the Hugging Face libraries (Apache-2.0). They are used as they are, without
+changes. Each model keeps the licence shown on its Hugging Face page; the loader
+only serves models with a licence on its allow-list.
