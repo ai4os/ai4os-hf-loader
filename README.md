@@ -245,7 +245,9 @@ pytest tests          # or: tox
 sentence-transformers) locally: it downloads one small model per
 task (chosen to pass the rules) and runs a prediction through the same code
 a deployment uses. `python scripts/try_tasks.py --list` shows the cases;
-`python scripts/try_tasks.py depth-estimation timm` runs some of them.
+`python scripts/try_tasks.py depth-estimation timm` runs some of them. Add
+`--save results/` to keep each answer and its files (the WAV of text-to-audio,
+the depth map, the masks) to listen to or look at.
 
 ## Third-party software
 

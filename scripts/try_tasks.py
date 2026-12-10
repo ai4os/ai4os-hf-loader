@@ -13,6 +13,10 @@ release.
 Sample inputs are downloaded once into ~/.cache/hfloader-samples. Give
 your own files with --image, --audio, --document or --video.
 
+With --save DIR, each answer is also written to DIR: <case>.json, plus the
+files it holds as playable or viewable files (the WAV of text-to-audio, the
+depth map, the masks), so you can listen to and look at the results.
+
 The models were chosen to pass the loader's rules (licence, safetensors,
 no custom code). Each one is a few hundred MB; the video model is 1.5 GB.
 """
@@ -229,6 +233,35 @@ def sample(kind, given):
     return path
 
 
+def save(name, answer, folder):
+    """Write the answer as JSON, and its base64 files as real files."""
+    import base64
+    import json
+
+    folder = Path(folder)
+    folder.mkdir(parents=True, exist_ok=True)
+    written = []
+
+    def extract(value, where):
+        if isinstance(value, dict):
+            if value.get("encoding") == "base64" and "data" in value:
+                path = folder / f"{name}{where}.{value.get('format', 'bin')}"
+                path.write_bytes(base64.b64decode(value["data"]))
+                written.append(path)
+                return {**value, "data": f"saved as {path.name}"}
+            return {k: extract(v, f"{where}-{k}") for k, v in value.items()}
+        if isinstance(value, list):
+            return [extract(v, f"{where}-{i}") for i, v in enumerate(value)]
+        return value
+
+    answer = extract(answer, "")
+    path = folder / f"{name}.json"
+    path.write_text(json.dumps(answer, indent=2, default=str))
+    written.insert(0, path)
+    for path in written:
+        print(f"  saved {path}")
+
+
 def use_model(model, task):
     """Point the loader at another model, as a new deployment would."""
     config.MODEL_NAME = model
@@ -239,7 +272,7 @@ def use_model(model, task):
     gc.collect()
 
 
-def run(case, files):
+def run(case, files, folder=None):
     name, model, task, kind, options, summary, note = case
     print(f"\n=== {name}: {model}")
     if note:
@@ -254,6 +287,8 @@ def run(case, files):
             request["input_file"] = str(sample(kind, files.get(kind)))
         answer = hfloader.predict(**request)
         text = summary(answer["predictions"])
+        if folder:
+            save(name, answer, folder)
         ok = not text.startswith("!") and " !" not in text
         print(f"  revision {answer['revision'][:10]}  task {answer['task']}")
         print(f"  {'OK  ' if ok else 'ODD '} {text}")
@@ -270,6 +305,9 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     parser.add_argument("cases", nargs="*", help="cases to run (default: all)")
     parser.add_argument("--list", action="store_true", help="list the cases")
+    parser.add_argument(
+        "--save", metavar="DIR", help="also write each answer and its files"
+    )
     for kind in SAMPLES:
         parser.add_argument(f"--{kind}", help=f"your own {kind} file")
     args = parser.parse_args(argv)
@@ -285,7 +323,7 @@ def main(argv=None):
     chosen = [c for c in CASES if not args.cases or c[0] in args.cases]
     files = {kind: getattr(args, kind) for kind in SAMPLES}
 
-    results = {case[0]: run(case, files) for case in chosen}
+    results = {case[0]: run(case, files, args.save) for case in chosen}
     print("\nSummary:")
     for name, ok in results.items():
         print(f"  {'OK  ' if ok else 'FAIL'} {name}")
