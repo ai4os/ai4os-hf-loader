@@ -58,7 +58,7 @@ jobs:
       run: |
         git config user.name 'github-actions[bot]'
         git config user.email 'github-actions[bot]@users.noreply.github.com'
-        git add -f models/filtered_models.json models/rejected.json
+        git add -f models/filtered_models.json models/rejected.json models/supported_model_types.json
         git commit -m "Update filtered_models.json" || echo "No changes to commit"
 
     - name: Push changes
