@@ -195,6 +195,15 @@ CASES = [
         "",
     ),
     (
+        "timm-embedding",
+        "timm/vit_small_patch14_dinov2.lvd142m",
+        "image-feature-extraction",
+        "image",
+        {},
+        lambda r: f"embedding of shape {r['shape']} ({r['pooling']} pooling)",
+        "",
+    ),
+    (
         "sentence-similarity",
         "sentence-transformers/all-MiniLM-L6-v2",
         None,

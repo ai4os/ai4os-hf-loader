@@ -216,3 +216,91 @@ def test_predict_goes_through_the_backend(make_info, hub_returns, monkeypatch):
     result = hfloader.predict(top_k=1)
     assert result["predictions"] == [{"label": "cat", "score": 0.5}]
 
+
+
+# ----------------------------------------------------- timm embeddings
+
+
+class FakeTensor:
+    """The few torch.Tensor methods TimmModel.embed uses, over numpy."""
+
+    def __init__(self, array):
+        self.array = np.asarray(array, dtype="float32")
+
+    def __getitem__(self, index):
+        return FakeTensor(self.array[index])
+
+    def dim(self):
+        return self.array.ndim
+
+    def flatten(self, start):
+        return FakeTensor(self.array.reshape(*self.array.shape[:start], -1))
+
+    def transpose(self, a, b):
+        return FakeTensor(np.swapaxes(self.array, a, b))
+
+    def unsqueeze(self, axis):
+        return FakeTensor(np.expand_dims(self.array, axis))
+
+    def to(self, device):
+        return self
+
+    def cpu(self):
+        return self
+
+    def numpy(self):
+        return self.array
+
+
+class FakeEncoder:
+    """A timm model: features of shape (1, C, H, W), pooled by averaging."""
+
+    def forward_features(self, batch):
+        return FakeTensor(np.arange(2 * 2 * 3, dtype="float32").reshape(1, 3, 2, 2))
+
+    def forward_head(self, features, pre_logits=False):
+        assert pre_logits
+        return FakeTensor(features.array.mean(axis=(2, 3)))
+
+
+@pytest.fixture
+def fake_torch(monkeypatch):
+    import contextlib
+
+    monkeypatch.setitem(
+        sys.modules,
+        "torch",
+        types.SimpleNamespace(no_grad=contextlib.nullcontext),
+    )
+
+
+def timm_encoder():
+    return backends.TimmModel(
+        FakeEncoder(), lambda image: FakeTensor([[[0.0]]]), None, "cpu"
+    )
+
+
+def test_timm_serves_image_embeddings(make_info):
+    spec = spec_for(make_info, "timm", "image-feature-extraction")
+    assert backends.for_spec(spec).library == "timm"
+    assert hub.check_eligibility(spec) == []
+    assert "timm" in backends.libraries_for_task("image-feature-extraction")
+
+
+def test_timm_embedding_uses_the_model_pooling(fake_torch):
+    result = backends.BACKENDS["timm"].run(
+        "image-feature-extraction", timm_encoder(), "IMG", {}
+    )
+    assert result == {
+        "pooling": "model",
+        "shape": [3],
+        "embedding": [1.5, 5.5, 9.5],
+    }
+
+
+def test_timm_embedding_per_position(fake_torch):
+    result = backends.BACKENDS["timm"].run(
+        "image-feature-extraction", timm_encoder(), "IMG", {"pooling": "none"}
+    )
+    # a 2x2 feature map with 3 channels: 4 positions of 3 values
+    assert result["shape"] == [4, 3]

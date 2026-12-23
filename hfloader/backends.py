@@ -82,7 +82,7 @@ class TransformersBackend:
 
 
 class TimmModel:
-    """A loaded ``timm`` classifier with its preprocessing and labels."""
+    """A loaded ``timm`` model with its preprocessing and labels."""
 
     def __init__(self, model, transform, labels, device):
         self.model = model
@@ -102,6 +102,30 @@ class TimmModel:
             {"label": self.label(int(index)), "score": float(score)}
             for score, index in zip(scores, indices)
         ]
+
+    def embed(self, image, pooling="mean"):
+        """The image's embedding: the features before the classifier.
+
+        "mean" gives one vector, pooled as the model was trained (average or
+        class token); "none" gives the features of every patch or position.
+        """
+        import torch
+
+        batch = self.transform(image).unsqueeze(0).to(self.device)
+        with torch.no_grad():
+            features = self.model.forward_features(batch)
+            if pooling == "none":
+                vectors = features[0]
+                if vectors.dim() == 3:  # CNN feature map: channels x H x W
+                    vectors = vectors.flatten(1).transpose(0, 1)
+                return tasks.pooled(vectors.cpu().numpy(), "none")
+            vector = self.model.forward_head(features, pre_logits=True)[0]
+        vector = vector.cpu().numpy()
+        return {
+            "pooling": "model",
+            "shape": list(vector.shape),
+            "embedding": vector.tolist(),
+        }
 
     def label(self, index):
         if self.labels and index < len(self.labels):
@@ -136,10 +160,10 @@ def timm_labels(model):
 
 
 class TimmBackend:
-    """Image classifiers of the ``timm`` library."""
+    """Image classifiers and image encoders of the ``timm`` library."""
 
     library = "timm"
-    tasks = frozenset({"image-classification"})
+    tasks = frozenset({"image-classification", "image-feature-extraction"})
     # config.json describes the architecture; model.safetensors the weights
     files = ("*.safetensors", "*.json")
 
@@ -155,6 +179,8 @@ class TimmBackend:
 
     def run(self, task, runner, data, options):
         kwargs = tasks.task_options(task, options)
+        if task == "image-feature-extraction":
+            return tasks.to_jsonable(runner.embed(data, **kwargs))
         return tasks.to_jsonable(runner.classify(data, **kwargs))
 
 

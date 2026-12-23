@@ -76,7 +76,7 @@ def test_filter_task_keeps_most_downloaded_eligible(make_info):
         "pipeline_tag": "text-classification",
         "sort": "downloads",
         "direction": -1,
-        "limit": 500,
+        "limit": filter_models.DEFAULT_MAX_CANDIDATES,
     }
 
 

@@ -19,7 +19,7 @@ list the dashboard can offer in its model dropdown, and the counterpart of
 
 Usage::
 
-    # the 25 most downloaded eligible models of every task
+    # the 100 most downloaded eligible models of every task
     python -m hfloader.filter_models
 
     # every eligible model of one task (slow: scans the whole task)
@@ -46,7 +46,7 @@ from hfloader import backends, compat, config, hub, tasks
 logger = logging.getLogger(__name__)
 
 # Candidates examined per task when --per-task sets a target.
-DEFAULT_MAX_CANDIDATES = 500
+DEFAULT_MAX_CANDIDATES = 1500
 # How often to report progress, in examined models.
 PROGRESS_EVERY = 500
 # Waiting for the Hub rate limit: number of retries and default pause.
@@ -315,8 +315,8 @@ def main(argv=None):
     parser.add_argument(
         "--per-task",
         type=int,
-        default=25,
-        help="Eligible models to keep per task (default: 25). "
+        default=100,
+        help="Eligible models to keep per task (default: 100). "
         "0 keeps every eligible model, which scans the whole task.",
     )
     parser.add_argument(

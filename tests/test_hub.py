@@ -306,3 +306,42 @@ def test_table_models_must_be_tapas(make_info):
         "(this is a 'bart' model)"
     ]
     assert hub.check_eligibility(hub.spec_from_info(tapas)) == []
+
+
+@pytest.mark.parametrize(
+    "name",
+    [
+        "training_args.bin",
+        "rng_state.pth",
+        "rng_state_3.pth",
+        "optimizer.pt",
+        "scheduler.pt",
+        "checkpoint-400/rng_state.pth",
+        "checkpoint-120/pytorch_model.bin",
+        "checkpoints/training_state.pt",
+    ],
+)
+def test_training_leftovers_are_not_loadable(name):
+    assert hub.is_training_state(name)
+
+
+@pytest.mark.parametrize(
+    "name", ["pytorch_model.bin", "model.safetensors", "model.pt", "config.json"]
+)
+def test_model_files_are_loadable(name):
+    assert not hub.is_training_state(name)
+
+
+def test_scan_flags_on_training_leftovers_are_ignored(make_info):
+    status = {
+        "filesWithIssues": [
+            {"path": "training_args.bin", "level": "unsafe"},
+            {"path": "checkpoint-80/rng_state.pth", "level": "unsafe"},
+        ]
+    }
+    spec = hub.spec_from_info(make_info(security_repo_status=status))
+    assert spec.files_with_issues == ()
+    assert hub.check_eligibility(spec) == []
+    status["filesWithIssues"].append({"path": "model.pt", "level": "unsafe"})
+    spec = hub.spec_from_info(make_info(security_repo_status=status))
+    assert spec.files_with_issues == ("model.pt",)

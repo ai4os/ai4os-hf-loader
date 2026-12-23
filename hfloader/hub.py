@@ -122,6 +122,27 @@ def _license_of(info, tags):
 _BLOCKING_SCAN_LEVELS = frozenset({"unsafe", "caution"})
 # Files that are never loaded or executed: a scan finding there is no risk.
 _NOT_LOADED = (".md", ".png", ".jpg", ".jpeg", ".gif", ".svg", ".webp")
+# Training leftovers that some repositories keep (the Trainer's arguments,
+# optimizer, scheduler and random-number states, and whole intermediate
+# checkpoints). The loader never downloads or opens them: it loads only the
+# model's safetensors weights and its config and tokenizer files. The
+# scanners flag them because they are pickle files.
+_TRAINING_STATE = re.compile(
+    r"(^|/)("
+    r"training_args\.bin"
+    r"|trainer_state\.json"
+    r"|(optimizer|scheduler|scaler)\.(pt|bin)"
+    r"|rng_state(_\d+)?\.pth"
+    r"|training_state\.(pt|pth|bin)"
+    r")$"
+    r"|(^|/)checkpoint-\d+/",
+    re.IGNORECASE,
+)
+
+
+def is_training_state(name):
+    """True for a training leftover the loader never downloads or opens."""
+    return bool(_TRAINING_STATE.search(name))
 
 
 def _files_with_issues(info):
@@ -143,7 +164,7 @@ def _files_with_issues(info):
             level = item.get("level")
             item = item.get("path") or item.get("rfilename") or str(item)
         name = str(item)
-        if name.lower().endswith(_NOT_LOADED):
+        if name.lower().endswith(_NOT_LOADED) or is_training_state(name):
             continue
         blocking = str(level).lower() in _BLOCKING_SCAN_LEVELS
         if level is not None and not blocking:

@@ -88,7 +88,7 @@ A model is served only if **all** of these hold (`hfloader/hub.py`):
 | It has `safetensors` weights | Pickle weights (`.bin`, `.pt`) can run code when loaded; only safetensors are loaded |
 | Its licence is on the allow-list | Permissive licences only (Apache-2.0, MIT, BSD, CC-BY-4.0, ...) |
 | Its weights are at most 5 GB | Fits the platform's CPU/GPU nodes |
-| The Hub's security scans found nothing unsafe in its files | Malware and pickle scans (`unsafe` or `caution` on a loadable file) |
+| The Hub's security scans found nothing unsafe in its files | Malware and pickle scans (`unsafe` or `caution` on a loadable file). Training leftovers the loader never downloads or opens (`training_args.bin`, optimizer and `rng_state` files, `checkpoint-*/` folders) are not counted |
 
 | Task | Libraries | Input | Options | Example model |
 |---|---|---|---|---|
@@ -98,7 +98,7 @@ A model is served only if **all** of these hold (`hfloader/hub.py`):
 | zero-shot-image-classification | transformers | image | `candidate_labels`, `hypothesis_template` | `google/siglip-base-patch16-224` |
 | zero-shot-object-detection | transformers | image | `candidate_labels`, `threshold`, `top_k` | `google/owlvit-base-patch32` |
 | depth-estimation | transformers | image | – (depth map as base64 PNG + statistics) | `depth-anything/Depth-Anything-V2-Small-hf` |
-| image-feature-extraction | transformers | image | `pooling` | `facebook/dinov2-small` |
+| image-feature-extraction | transformers, timm | image | `pooling` (timm: the model's own pooling, or `none`) | `facebook/dinov2-small`, `timm/vit_small_patch14_dinov2.lvd142m` |
 | text-classification | transformers | text | `top_k` | `distilbert/distilbert-base-uncased-finetuned-sst-2-english` |
 | token-classification | transformers | text | `aggregation_strategy` | `dslim/bert-base-NER` |
 | fill-mask | transformers | text | `top_k` | `google-bert/bert-base-uncased` |
@@ -138,8 +138,8 @@ platform API reads from this repository's `main` branch. The workflow
 python -m hfloader.filter_models --collection <owner>/<collection-slug> \
     --rejected models/rejected.json
 
-# fallback: the 25 most downloaded eligible models of every task
-python -m hfloader.filter_models --per-task 25 --rejected models/rejected.json
+# fallback: the 100 most downloaded eligible models of every task
+python -m hfloader.filter_models --per-task 100 --rejected models/rejected.json
 ```
 
 In curated mode, the note of each collection item (for example, which use case
@@ -152,8 +152,8 @@ out, with the reasons, so the use cases can see why.
 |---|---|---|
 | `--collection SLUG` | none | Check only this collection's models (can be repeated) |
 | `--tasks` | all | Tasks to include (default mode) |
-| `--per-task` | `25` | Eligible models to keep per task; `0` keeps all |
-| `--max-candidates` | `500` | Most models to examine per task; `0` means no limit |
+| `--per-task` | `100` | Eligible models to keep per task; `0` keeps all |
+| `--max-candidates` | `1500` | Most models to examine per task; `0` means no limit |
 | `--output` | `models/filtered_models.json` | Catalogue file |
 | `--rejected` | none | File for the rejected models and the reasons |
 

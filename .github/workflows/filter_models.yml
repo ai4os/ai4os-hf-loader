@@ -48,7 +48,7 @@ jobs:
             --supported models/supported_model_types.json
         else
           # No collection yet: the 25 most downloaded eligible models per task
-          python -m hfloader.filter_models --per-task 25 \
+          python -m hfloader.filter_models --per-task 100 \
             --output models/filtered_models.json \
             --rejected models/rejected.json  \
             --supported models/supported_model_types.json
