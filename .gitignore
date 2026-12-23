@@ -9,3 +9,4 @@ flake8.log
 hf-cache/
 .venv/
 rejected.json
+results/

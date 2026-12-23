@@ -211,13 +211,38 @@ All settings are environment variables (`hfloader/config.py`).
 | `HFLOADER_UI_PORT` | `80` | Port of the web UI |
 | `HFLOADER_API_URL` | `http://127.0.0.1:5000/v2/models/hfloader` | API the web UI calls |
 
-## FAIR4ML record
+## Model metadata and the FAIR4ML record
 
-The metadata of a deployment includes a `fair4ml` entry (`hfloader/metadata.py`):
-a FAIR4ML / schema.org JSON-LD description of the model with its commit, licence
-(SPDX), task, base model, training datasets and eligibility result. It is meant
-for the FLUID-AI model registry (T11.3). The mapping is a first draft to agree
+The metadata of a deployment (DEEPaaS "metadata", also shown by the web UI)
+describes the model from three sources, all read at the pinned commit:
+
+| Source | What it gives |
+|---|---|
+| The Hub's API (`hfloader/hub.py`) | id, commit, task, library, licence, owner, size, number of parameters, downloads, tags (datasets, base model, papers), security scans, eligibility |
+| The model card, `README.md` (`hfloader/model_card.py`) | description, intended use, risks and limitations, authors ("Developed by"), papers (arXiv, DOI) and BibTeX citation, evaluation results (`model-index`), training hyperparameters (the Trainer's "Training hyperparameters" list) |
+| `config.json` (`hfloader/model_card.py`) | architecture and its hyperparameters (layers, hidden size, labels, input size; timm's `pretrained_cfg`), the library version it was saved with |
+
+From these the loader also derives the software the model needs (library,
+packages and system programs of its task) and a rough hardware estimate
+(memory about 1.2 x the weights; GPU recommended above 2 GB or for
+image-text-to-text, mask-generation and video). Model cards follow no strict
+format, so the card fields are best effort and may be empty. The loader never
+opens `training_args.bin` (a pickle file).
+
+`model_card` holds these fields as read; `fair4ml` maps everything to a FAIR4ML
+0.1.0 / schema.org JSON-LD record for the FLUID-AI model registry (T11.3):
+`description`, `author`, `citation`, `fair4ml:intendedUse`,
+`fair4ml:modelRisksBiasLimitations`, `fair4ml:modelCategory`,
+`fair4ml:sharedBy`, `fair4ml:hasEvaluation` (`fair4ml:MLModelEvaluation` with
+`evaluationMetrics`), `softwareRequirements`, `memoryRequirements`,
+`processorRequirements`. FAIR4ML has no hyperparameter
+property, so the architecture and training hyperparameters and the number of
+parameters are in `additionalProperty` for now. The mapping is a draft to agree
 with T11.1 (MLDCAT-AP, FAIR4ML).
+
+To get the FAIR4ML record of any model as a JSON file, without downloading
+its weights: `python scripts/model_metadata.py <owner/name> [--revision v1.0]
+[--out file.json]`; `--full` writes everything a deployment returns instead.
 
 ## Development
 
@@ -226,6 +251,7 @@ hfloader/            the loader
   config.py          settings from environment variables
   hub.py             model metadata and eligibility rules
   tasks.py           one adapter per task (to add a task: one function + one TaskSpec)
+  model_card.py      reads the model card and config.json (metadata)
   backends.py        one backend per Hub library (load + run)
   filter_models.py   builds models/filtered_models.json
   metadata.py        FAIR4ML record

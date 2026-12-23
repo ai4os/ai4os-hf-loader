@@ -8,7 +8,7 @@ import types
 import pytest
 
 import hfloader
-from hfloader import config, hub
+from hfloader import config, hub, model_card
 
 MODEL_ID = "acme/tiny-model"
 
@@ -72,9 +72,13 @@ def clean_state(monkeypatch, tmp_path):
         config, "FILTERED_MODELS_FILE", tmp_path / "filtered_models.json"
     )
     monkeypatch.setattr(hfloader, "_PIPELINE", None)
+    # the model card and config.json are never downloaded in the tests
+    monkeypatch.setattr(model_card, "_download", lambda *args: None)
     hub.get_model_spec.cache_clear()
+    model_card.fetch_repo_files.cache_clear()
     yield
     hub.get_model_spec.cache_clear()
+    model_card.fetch_repo_files.cache_clear()
 
 
 @pytest.fixture

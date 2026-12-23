@@ -18,7 +18,7 @@ Public functions used by the API (``api/__init__.py``):
 import logging
 import threading
 
-from hfloader import backends, config, hub, metadata, tasks
+from hfloader import backends, config, hub, metadata, model_card, tasks
 
 logger = logging.getLogger(__name__)
 logger.setLevel(config.LOG_LEVEL)
@@ -157,11 +157,14 @@ def describe():
     info["not_eligible_because"] = hub.check_eligibility(
         spec, allow_gated=bool(config.HF_TOKEN)
     )
+    # What the model card and config.json say (best effort, cached)
+    info["model_card"] = model_card.describe_repo(spec)
     # Description for the FLUID-AI model registry (FAIR4ML / schema.org)
     info["fair4ml"] = metadata.fair4ml_record(
         spec,
         eligible=not info["not_eligible_because"],
         reasons=info["not_eligible_because"],
+        repo=info["model_card"],
     )
     if task.name == "fill-mask" and _PIPELINE is not None:
         tokenizer = getattr(_PIPELINE, "tokenizer", None)

@@ -63,6 +63,10 @@ class ModelSpec:
     tags: Tuple[str, ...] = ()
     # The architecture family from the model's config.json (e.g. "bert")
     model_type: Optional[str] = None
+    # The user or organisation that shares the repository
+    author: Optional[str] = None
+    # Number of parameters, as the Hub counts them in the safetensors files
+    parameters: Optional[int] = None
     # Files the Hub's malware/pickle scanners flagged (empty if none, or if
     # the scan status was not requested)
     files_with_issues: Tuple[str, ...] = ()
@@ -187,6 +191,8 @@ def spec_from_info(info):
         last_modified=last_modified,
         tags=tags,
         model_type=repo_config.get("model_type"),
+        author=getattr(info, "author", None),
+        parameters=getattr(getattr(info, "safetensors", None), "total", None),
         files_with_issues=_files_with_issues(info),
     )
 
