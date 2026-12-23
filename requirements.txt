@@ -6,7 +6,10 @@ marshmallow==3.19.0
 
 # Module requirements
 # torch and torchvision come with the base Docker image
-transformers>=4.46
+# transformers is pinned: the version tested in the Docker image. The
+# weekly workflow installs the same one to publish the model types it
+# supports (models/supported_model_types.json), so change both together.
+transformers==5.24.1
 huggingface_hub>=0.26
 safetensors
 numpy

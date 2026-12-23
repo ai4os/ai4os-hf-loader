@@ -41,7 +41,7 @@ import re
 import sys
 import time
 
-from hfloader import backends, config, hub, tasks
+from hfloader import backends, compat, config, hub, tasks
 
 logger = logging.getLogger(__name__)
 
@@ -346,6 +346,13 @@ def main(argv=None):
         default=None,
         help="Optional file for the rejected models and the reasons.",
     )
+    parser.add_argument(
+        "--supported",
+        default=None,
+        help="Optional file for the model types and timm architectures the "
+        "installed libraries support (models/supported_model_types.json), "
+        "read by the platform API to check custom models.",
+    )
     args = parser.parse_args(argv)
     if args.per_task < 0 or (args.max_candidates or 0) < 0:
         parser.error("--per-task and --max-candidates cannot be negative")
@@ -365,6 +372,9 @@ def main(argv=None):
         _write_json(args.output, catalogue)
         if args.rejected:
             _write_json(args.rejected, rejected)
+
+    if args.supported:
+        compat.write_supported_table(args.supported)
 
     api = HfApi(token=config.HF_TOKEN)
     if args.collection:

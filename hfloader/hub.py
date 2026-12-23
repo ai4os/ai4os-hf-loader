@@ -29,7 +29,7 @@ import re
 from dataclasses import dataclass
 from typing import Optional, Tuple
 
-from hfloader import backends, config, tasks
+from hfloader import backends, compat, config, tasks
 
 logger = logging.getLogger(__name__)
 logger.setLevel(config.LOG_LEVEL)
@@ -63,6 +63,8 @@ class ModelSpec:
     tags: Tuple[str, ...] = ()
     # The architecture family from the model's config.json (e.g. "bert")
     model_type: Optional[str] = None
+    # A timm model's architecture, from its config.json (e.g. "resnet50")
+    architecture: Optional[str] = None
     # The user or organisation that shares the repository
     author: Optional[str] = None
     # Number of parameters, as the Hub counts them in the safetensors files
@@ -191,6 +193,7 @@ def spec_from_info(info):
         last_modified=last_modified,
         tags=tags,
         model_type=repo_config.get("model_type"),
+        architecture=repo_config.get("architecture"),
         author=getattr(info, "author", None),
         parameters=getattr(getattr(info, "safetensors", None), "total", None),
         files_with_issues=_files_with_issues(info),
@@ -242,6 +245,12 @@ def check_eligibility(
             f"only TAPAS models can answer questions on tables "
             f"(this is a '{spec.model_type}' model)"
         )
+    # The libraries of the image must know the architecture: a model can
+    # pass every other rule and still be newer than the image's
+    # transformers (hfloader.compat)
+    unsupported = compat.unsupported_reason(spec)
+    if unsupported:
+        reasons.append(unsupported)
     if spec.private:
         reasons.append("the repository is private")
     if spec.disabled:

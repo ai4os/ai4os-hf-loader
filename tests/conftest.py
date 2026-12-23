@@ -8,7 +8,7 @@ import types
 import pytest
 
 import hfloader
-from hfloader import config, hub, model_card
+from hfloader import compat, config, hub, model_card
 
 MODEL_ID = "acme/tiny-model"
 
@@ -74,6 +74,12 @@ def clean_state(monkeypatch, tmp_path):
     monkeypatch.setattr(hfloader, "_PIPELINE", None)
     # the model card and config.json are never downloaded in the tests
     monkeypatch.setattr(model_card, "_download", lambda *args: None)
+    # the architecture check sees no installed library, wherever the tests
+    # run (tests/test_compat.py gives it its own lists)
+    monkeypatch.setattr(
+        compat, "transformers_model_types", lambda: (None, None)
+    )
+    monkeypatch.setattr(compat, "timm_architectures", lambda: (None, None))
     hub.get_model_spec.cache_clear()
     model_card.fetch_repo_files.cache_clear()
     yield

@@ -82,6 +82,7 @@ A model is served only if **all** of these hold (`hfloader/hub.py`):
 |---|---|
 | Its library is `transformers`, `timm` or `sentence-transformers` | Each library needs a backend that loads it with no extra code (`hfloader/backends.py`) |
 | Its task is one of those below, for its library | Each task needs an input form and an adapter (`hfloader/tasks.py`) |
+| The image's libraries know its architecture (`model_type` for transformers and sentence-transformers, the architecture for timm) | A model newer than the image's transformers would fail on the first request (`hfloader/compat.py`). The weekly workflow publishes the known types in `models/supported_model_types.json`, which the platform API uses for custom models; `requirements.txt` pins transformers so the list matches the image |
 | It is public and not disabled | Gated models need a token (`HF_TOKEN`), not supported on the platform yet |
 | It needs no code from its repository | `trust_remote_code` is never enabled: that code would run unreviewed |
 | It has `safetensors` weights | Pickle weights (`.bin`, `.pt`) can run code when loaded; only safetensors are loaded |
